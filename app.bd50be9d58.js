@@ -50,7 +50,7 @@ document.documentElement.lang="es";const CR={"ebano-render":"RENDER","ebano-g1":
 
     <section class="hhero hh-scene"><div class="hh-pin">
 
-      <div class="hh-half">${PH("arte57-aerea","pano","Edificio Arte 57 al atardecer, Barranquilla","fill","hi")}<div class="hh-dof"></div><div class="hshade"></div><canvas class="hh-beam" aria-hidden="true"></canvas>
+      <div class="hh-half">${PH("arte57-aerea","pano","Edificio Arte 57 al atardecer, Barranquilla","fill","hi").replace("<picture>",'<picture><source type="image/avif" media="(max-width: 760px)" srcset="/fotos/m/cannon-portada.avif"><source type="image/webp" media="(max-width: 760px)" srcset="/fotos/m/cannon-portada.webp"><source media="(max-width: 760px)" srcset="/fotos/m/cannon-portada.jpg">')}<div class="hh-dof"></div><div class="hshade"></div><canvas class="hh-beam" aria-hidden="true"></canvas>
 
         <div class="wrap hh-in"><p class="hello" aria-hidden="true" style="--len:12">Estructuras.</p>
 

@@ -336,7 +336,7 @@ figcaption .credit{margin:0}
 
 .hh-fly{position:fixed;left:0;top:0;z-index:3;pointer-events:none}
 
-@media (max-width:760px){.hhero.hh-scene{--hhp:100svh}}
+@media (max-width:760px){.hhero.hh-scene{--hhp:100svh}.hhero .ph[style]::before{display:none}}
 
 .hh-pin{position:sticky;top:0;height:var(--hhp);overflow:hidden;pointer-events:none}
 
