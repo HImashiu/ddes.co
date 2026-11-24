@@ -334,7 +334,13 @@ figcaption .credit{margin:0}
 
 /* the beam's own layer above the section that rises over the hero, so the section can meet it and lift it */
 
-.hh-fly{position:fixed;left:0;top:0;z-index:3;pointer-events:none}
+/* The flying layer rides in the page itself: it sticks to the top of the screen (like the pinned hero) inside a box that ends
+
+   where the next section's edge reaches the bar's foot, so from there on the browser scrolls it away with that edge */
+
+.hh-flyw{position:absolute;left:0;top:0;width:100%;height:100vh;z-index:3;pointer-events:none}
+
+.hh-fly{position:sticky;top:0;display:block;pointer-events:none}
 
 @media (max-width:760px){.hhero.hh-scene{--hhp:100svh}.hhero .ph[style]::before{display:none}}
 
@@ -355,6 +361,10 @@ figcaption .credit{margin:0}
 .hhero.live .hello{opacity:0}
 
 .hhero .ph{transform-origin:50% 100%}
+
+/* while the scene plays, the photograph and its soft copy grow by up to 4%: they keep one rasterisation and are only scaled */
+
+.hhero.live .hh-half>.ph,.hhero.live .hh-dof{will-change:transform}
 
 .hhero .ph{background:#24211f}
 
