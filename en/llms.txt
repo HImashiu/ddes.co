@@ -1,13 +1,13 @@
 # DDES · Diseño de Estructuras y Soluciones S.A.S. (English)
 
-> Structural engineering firm based in Barranquilla, Colombia, founded in 2020. Structural design under the NSR-10 (Colombia's seismic-resistant building code), independent design review, technical supervision and construction oversight (Law 1796 of 2016), structural assessment and retrofit, and BIM coordination, in Colombia's Caribbean region and the rest of the country. The team works in Spanish.
+> Colombian structural engineering firm headquartered in Barranquilla, founded in 2020. Structural design under the NSR-10 (Colombia's seismic-resistant building code), independent design review, technical supervision and construction oversight (Law 1796 of 2016), structural assessment and retrofit, and BIM coordination, in Colombia's Caribbean region and the rest of the country. The team works in Spanish.
 
 Contact: gerencia@ddes.co · WhatsApp +57 324 216 5189 · https://ddes.co/en/contact/
 Spanish version (the original): https://ddes.co/llms.txt
 
 ## Main pages
-- [DDES | Structural engineering in Barranquilla, Colombia](https://ddes.co/en/): Structural engineering firm in Barranquilla working across Colombia: NSR-10 structural design, construction oversight, technical supervision and design review.
-- [About us: a structural engineering firm in Colombia](https://ddes.co/en/about/): DDES, Diseño de Estructuras y Soluciones S.A.S.: a structural engineering firm founded in Barranquilla in 2020, with more than 70 projects in 6 departments.
+- [DDES | Structural engineering in Barranquilla, Colombia](https://ddes.co/en/): Colombian structural engineering firm working nationwide: NSR-10 structural design, construction oversight, technical supervision and design review.
+- [About us: a structural engineering firm in Colombia](https://ddes.co/en/about/): DDES, Diseño de Estructuras y Soluciones S.A.S.: a Colombian structural engineering firm founded in 2020, with more than 70 projects in 6 departments.
 - [Structural engineering services in Colombia](https://ddes.co/en/services/): Structural engineering services in Colombia under the NSR-10: structural design, construction oversight, technical supervision, design review, retrofit and BIM.
 - [Law 1796: does your project need a design review?](https://ddes.co/en/law-1796/): Law 1796 requires an independent design review and technical supervision when the lot allows more than 2,000 m². Check online what your project needs.
 - [Free NSR-10 tools: seismic hazard and design spectrum](https://ddes.co/en/tools/): Look up the seismic hazard of all 1,117 municipalities in Colombia, calculate the NSR-10 design spectrum and check what Law 1796 requires of your project. Free.

@@ -1,6 +1,6 @@
 # DDES · Diseño de Estructuras y Soluciones S.A.S.
 
-> Firma de ingeniería estructural de Barranquilla, Colombia, fundada en 2020. Diseño estructural bajo la NSR-10, revisión independiente de diseños, supervisión técnica e interventoría (Ley 1796 de 2016), patología y reforzamiento, y coordinación BIM, en la región Caribe y el resto del país.
+> Firma colombiana de ingeniería estructural con sede en Barranquilla, fundada en 2020. Diseño estructural bajo la NSR-10, revisión independiente de diseños, supervisión técnica e interventoría (Ley 1796 de 2016), patología y reforzamiento, y coordinación BIM, en la región Caribe y el resto del país.
 
 Contacto: gerencia@ddes.co · WhatsApp +57 324 216 5189 · https://ddes.co/contacto/
 
@@ -12,8 +12,8 @@ Contacto: gerencia@ddes.co · WhatsApp +57 324 216 5189 · https://ddes.co/conta
 - Texto completo del sitio: https://ddes.co/llms-full.txt
 
 ## Páginas principales
-- [Inicio](https://ddes.co/): Firma de ingeniería estructural de Barranquilla con cobertura en Colombia: diseño estructural NSR-10, interventoría, supervisión técnica y revisión (Ley 1796).
-- [Nosotros: firma de ingeniería estructural en Colombia](https://ddes.co/nosotros/): DDES, Diseño de Estructuras y Soluciones S.A.S.: firma de ingeniería estructural de Barranquilla fundada en 2020, con más de 70 proyectos en 6 departamentos.
+- [Inicio](https://ddes.co/): Firma colombiana de ingeniería estructural con cobertura nacional: diseño estructural NSR-10, interventoría, supervisión técnica y revisión (Ley 1796).
+- [Nosotros: firma de ingeniería estructural en Colombia](https://ddes.co/nosotros/): DDES, Diseño de Estructuras y Soluciones S.A.S.: firma colombiana de ingeniería estructural fundada en 2020, con más de 70 proyectos en 6 departamentos.
 - [Servicios de ingeniería estructural en Colombia](https://ddes.co/servicios/): Servicios de ingeniería estructural en Colombia: diseño estructural, interventoría, supervisión técnica, revisión independiente, patología y BIM, bajo la NSR-10.
 - [Ley 1796: ¿necesita revisión y supervisión técnica?](https://ddes.co/ley/): La Ley 1796 exige revisión independiente y supervisión técnica si el lote permite más de 2.000 m². Calcule en línea qué necesita su proyecto.
 - [Herramientas NSR-10 gratis: amenaza sísmica y espectro](https://ddes.co/herramientas/): Consulte la amenaza sísmica de los 1.117 municipios de Colombia, calcule el espectro de diseño NSR-10 y verifique qué exige la Ley 1796 a su proyecto.
@@ -163,7 +163,7 @@ Contacto: gerencia@ddes.co · WhatsApp +57 324 216 5189 · https://ddes.co/conta
 
 ## English
 The whole site is also in English, under https://ddes.co/en/ (the team works in Spanish). English index for AI assistants: https://ddes.co/en/llms.txt
-- [DDES | Structural engineering in Barranquilla, Colombia](https://ddes.co/en/): Structural engineering firm in Barranquilla working across Colombia: NSR-10 structural design, construction oversight, technical supervision and design review.
+- [DDES | Structural engineering in Barranquilla, Colombia](https://ddes.co/en/): Colombian structural engineering firm working nationwide: NSR-10 structural design, construction oversight, technical supervision and design review.
 - [Structural engineering services in Colombia](https://ddes.co/en/services/): Structural engineering services in Colombia under the NSR-10: structural design, construction oversight, technical supervision, design review, retrofit and BIM.
 - [Free NSR-10 tools: seismic hazard and design spectrum](https://ddes.co/en/tools/): Look up the seismic hazard of all 1,117 municipalities in Colombia, calculate the NSR-10 design spectrum and check what Law 1796 requires of your project. Free.
 - [Contact: talk to a structural engineer in Colombia](https://ddes.co/en/contact/): Talk to DDES about a project in Colombia: WhatsApp, a short form or a call in Spanish. An engineer replies with a proposal. WhatsApp +57 324 216 5189

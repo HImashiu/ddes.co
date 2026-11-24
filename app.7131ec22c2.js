@@ -38,7 +38,7 @@ document.documentElement.lang="es";const CR={"ebano-render":"RENDER","ebano-g1":
 
   <div class="dt-mark" aria-hidden="true"><svg id="obra-svg" viewBox="-40 -30 2080 690" preserveAspectRatio="xMidYMid meet"></svg></div>
 
-  <div class="dt-center"><p class="label dt-k">Diseño de Estructuras y Soluciones S.A.S.</p><p class="dt-text">DDES es una firma de <em>ingeniería estructural</em> de Barranquilla.</p>
+  <div class="dt-center"><p class="label dt-k">Diseño de Estructuras y Soluciones S.A.S.</p><p class="dt-text">DDES es una firma colombiana de <em>ingeniería estructural</em>.</p>
 
   <div class="dt-stats"><div data-eq="Diseño de Estructuras y Soluciones S.A.S."><b class="yr">2020</b><span>fundada</span></div><div data-eq="en el archivo de diseño, año por año"><b>70+</b><span>proyectos</span></div><div data-eq="Solemio · Cannon · Centurión · Ébano · Galé · Casa Grande · Galapa"><b>7</b><span>interventorías</span></div><div data-eq="Atlántico · Bolívar · Córdoba · Sucre · La Guajira · Casanare"><b>6</b><span>departamentos</span></div></div><p class="dt-sub">Trabajamos en todo el país con un equipo que conoce los suelos, el clima y la forma de construir de cada región.</p><a class="btn" href="#nosotros">Quiénes somos</a><ul class="dt-logos" aria-label="Clientes">${CLI.map(([e,a,o])=>`<li><img src="/clientes/color/${a.replace(".png",".webp")}" alt="${e}" style="height:${Math.round(o*.8)}px" loading="lazy" decoding="async"></li>`).join("")}</ul></div><p class="dt-note">Han confiado su estructura en nosotros</p></div></section>`,CLI=[["Coca-Cola","cocacola.png",31],["Jamar","jamar.png",24],["Universidad de Córdoba","unicordoba.png",30],["Cannon","cannon.png",44],["Centurión","centurion.png",55],["Grupo Attia","attia.png",27],["Spatium Ingeniería","spatium.png",58],["H3 Arquitectura","h3.png",48],["AF Gym","afgym.png",42],["Grupo Avintia","avintia.png",34],["Al'fresco","alfresco.png",47],["Grama Construcciones","grama.png",55],["YDN","ydn.png",59]],clients=()=>`<section class="sec clients" aria-labelledby="cl-h"><div class="wrap"><p class="label" id="cl-h">Han confiado su estructura en nosotros</p>
 
@@ -78,7 +78,7 @@ document.documentElement.lang="es";const CR={"ebano-render":"RENDER","ebano-g1":
 
 
 
-    <div class="wrap intro home-ans"><p>DDES es una firma de ingeniería estructural de Barranquilla, fundada en 2020, que hace diseño estructural, revisión independiente de diseños, supervisión técnica e interventoría de obra bajo la NSR-10 y la Ley 1796 de 2016, en la región Caribe y el resto de Colombia.</p><dl><div><dt>Sede</dt><dd>Barranquilla</dd></div><div><dt>Cobertura</dt><dd><a href="#cobertura">Nacional</a></dd></div><div><dt>Norma</dt><dd>NSR-10</dd></div><div><dt>Herramientas</dt><dd><a href="#herramientas">NSR-10 en línea</a></dd></div></dl></div>
+    <div class="wrap intro home-ans"><p>DDES es una firma colombiana de ingeniería estructural, fundada en 2020, que hace diseño estructural, revisión independiente de diseños, supervisión técnica e interventoría de obra bajo la NSR-10 y la Ley 1796 de 2016, en la región Caribe y el resto de Colombia.</p><dl><div><dt>Sede</dt><dd>Barranquilla</dd></div><div><dt>Cobertura</dt><dd><a href="#cobertura">Nacional</a></dd></div><div><dt>Norma</dt><dd>NSR-10</dd></div><div><dt>Herramientas</dt><dd><a href="#herramientas">NSR-10 en línea</a></dd></div></dl></div>
 
 
 

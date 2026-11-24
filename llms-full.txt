@@ -1,6 +1,6 @@
 # DDES · Diseño de Estructuras y Soluciones S.A.S. (texto completo)
 
-> Firma de ingeniería estructural de Barranquilla, Colombia, fundada en 2020. Diseño estructural bajo la NSR-10, revisión independiente de diseños, supervisión técnica e interventoría (Ley 1796 de 2016), patología y reforzamiento, y coordinación BIM, en la región Caribe y el resto del país. Contacto: gerencia@ddes.co · WhatsApp +57 324 216 5189 · https://ddes.co/contacto/
+> Firma colombiana de ingeniería estructural con sede en Barranquilla, fundada en 2020. Diseño estructural bajo la NSR-10, revisión independiente de diseños, supervisión técnica e interventoría (Ley 1796 de 2016), patología y reforzamiento, y coordinación BIM, en la región Caribe y el resto del país. Contacto: gerencia@ddes.co · WhatsApp +57 324 216 5189 · https://ddes.co/contacto/
 
 Este archivo reúne el texto de los servicios, las herramientas, las páginas por ciudad y todas las notas técnicas de https://ddes.co, generado el 2026-10-06. Al final están los valores de Aa, Av, Ae y Ad de todos los municipios de Colombia según el Apéndice A-4 de la NSR-10.
 
