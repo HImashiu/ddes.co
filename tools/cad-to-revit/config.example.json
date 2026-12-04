@@ -1,0 +1,12 @@
+{
+  "beam_layers": ["S-VIGAS*", "S-CORREAS*", "S-VIGUETAS*"],
+  "column_layers": ["S-COLUMNAS*"],
+  "ignore_layers": ["*EJE*", "*COTA*", "*DIM*"],
+  "label_search_radius": 1500,
+  "split_beams_at_columns": true,
+  "default_beam_section": null,
+  "section_aliases": {
+    "TUBO100X100X3": "HSS100X100X3",
+    "PHRC160X60X2": "C160X60X2"
+  }
+}
