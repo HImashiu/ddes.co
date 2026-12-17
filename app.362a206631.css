@@ -3070,3 +3070,12 @@ html.is-scrolling .gl{-webkit-backdrop-filter:blur(6px) saturate(1.8) brightness
 /* Sombra de los textos del video sin borde: un degradado que se apaga antes del borde de la caja */
 .hvid-h{background:none}
 .hvid-h::before{content:"";position:absolute;left:0;right:0;bottom:0;height:220%;z-index:-1;pointer-events:none;background:radial-gradient(62% 100% at 0% 100%,rgba(0,0,0,.7),rgba(0,0,0,.42) 35%,rgba(0,0,0,.14) 58%,rgba(0,0,0,0) 76%),radial-gradient(46% 100% at 100% 100%,rgba(0,0,0,.58),rgba(0,0,0,.3) 35%,rgba(0,0,0,.1) 58%,rgba(0,0,0,0) 76%)}
+
+/* Flechas minimalistas: anillo fino y flecha de línea, sin relleno ni nombre */
+.hvid-ri{width:52px;height:52px;background:none;-webkit-backdrop-filter:none;backdrop-filter:none;border-color:rgba(255,255,255,.5)}
+.hvid-ri::after{display:none}
+.hvid-tg{display:none}
+.hvid-arw{width:18px;transition:width .45s var(--ease)}
+.hvid-ar:hover .hvid-ri,.hvid-ar:focus-visible .hvid-ri{background:rgba(255,255,255,.08);border-color:#fff}
+.hvid-ar:hover .hvid-arw,.hvid-ar:focus-visible .hvid-arw{width:24px}
+@media (max-width:760px){.hvid-ri{width:42px;height:42px}}
