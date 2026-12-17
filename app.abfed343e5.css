@@ -2999,8 +2999,8 @@ html.is-scrolling .gl{-webkit-backdrop-filter:blur(6px) saturate(1.8) brightness
 @keyframes d2mk{from{transform:translateX(5%)}to{transform:translateX(-5%)}}
 @keyframes d2ln{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
 @keyframes d2tr{from{transform:translateX(0)}to{transform:translateX(-34%)}}
-@keyframes d2up{from{transform:translateY(60px);opacity:.2}to{transform:none;opacity:1}}
-@keyframes d2up2{from{transform:translateY(120px);opacity:.2}to{transform:none;opacity:1}}
+@keyframes d2up{from{translate:0 60px;opacity:.2}to{translate:0 0;opacity:1}}
+@keyframes d2up2{from{translate:0 120px;opacity:.2}to{translate:0 0;opacity:1}}
 @media (max-width:860px){.d2-grid{grid-template-columns:1fr}.d2-mark{top:30px;width:150vw}}
 @media (max-width:760px){.d2-stats .d2-st:nth-child(even){margin-top:24px}.d2-stats b{font-size:40px!important}.d2-eq{display:none}.d2-c{width:62vw}.d2-row li{height:52px}}
 @media (prefers-reduced-motion:reduce){.d2-row{animation:none}.d2-mq{flex-wrap:wrap;justify-content:center;-webkit-mask:none;mask:none}.d2-row[aria-hidden]{display:none}.d2-row{flex-wrap:wrap;justify-content:center;padding-right:0;row-gap:24px;flex:1 1 auto}.d2-st,.d2-ph img{transition:none}}
