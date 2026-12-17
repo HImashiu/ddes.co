@@ -2963,3 +2963,6 @@ html.is-scrolling .gl{-webkit-backdrop-filter:blur(6px) saturate(1.8) brightness
 .hvid-v{object-position:50% 100%}
 /* "Estructuras." sube empujada por la tarjeta del video (el desplazamiento lo pone el script) */
 .hhero.stay .hello{will-change:translate}
+/* "Diseñadas para resistir" en pantalla completa: aire bajo la barra, la franja termina antes del borde de la sección siguiente (que se monta 36px) y cada tarjeta termina de aparecer cuando ya está entera en pantalla */
+@media (min-width:761px){.mani.m2{padding-block:calc(var(--hdr) + clamp(32px,6vh,72px)) calc(clamp(22px,4vh,44px) + 36px)}}
+@supports (animation-timeline:view()){@media (prefers-reduced-motion:no-preference){.ms{animation-range:entry 0% entry 65%}.ms:nth-child(2){animation-range:entry 4% entry 70%}.ms:nth-child(3){animation-range:entry 8% entry 75%}.ms:nth-child(4){animation-range:entry 12% entry 80%}.ms:nth-child(5){animation-range:entry 16% entry 85%}.ms:nth-child(6){animation-range:entry 20% entry 90%}}}
