@@ -2954,3 +2954,7 @@ html.is-scrolling .gl{-webkit-backdrop-filter:blur(6px) saturate(1.8) brightness
 /* "Diseñadas para resistir" cabe en una pantalla en computador: alto de 100svh, título y texto medidos también por el alto, y la franja ocupa lo que queda */
 @media (min-width:761px){.mani.m2{height:100vh;height:100svh;min-height:620px;max-height:1200px;padding-block:calc(var(--hdr) + 18px) clamp(22px,4vh,44px)}.mani.m2 .wrap{flex:1;display:flex!important;flex-direction:column;min-height:0}.mani.m2 .mani-h{font-size:min(var(--fs-d),8.6vh)}.mani.m2 .fill-text{font-size:min(clamp(22px,2.2vw,34px),3.4vh)}.mstrip{flex:1;height:auto;min-height:220px;margin-top:clamp(18px,4vh,52px)}}
 @supports (animation-timeline:view()){@media (prefers-reduced-motion:no-preference){.ms{animation-range:entry 0% cover 25%}.ms:nth-child(2){animation-range:entry 4% cover 29%}.ms:nth-child(3){animation-range:entry 8% cover 33%}.ms:nth-child(4){animation-range:entry 12% cover 37%}.ms:nth-child(5){animation-range:entry 16% cover 41%}.ms:nth-child(6){animation-range:entry 20% cover 45%}}}
+.hhero.hh-scene[data-mode=stay]{height:calc(2 * var(--hhp))}
+/* Textos del video de Al Fresco: con cursor aparecen al pasar sobre la tarjeta; en pantallas táctiles se ven siempre */
+@media (hover:hover) and (pointer:fine){.hvid-h{opacity:0;transform:translateY(10px);transition:opacity .45s var(--ease),transform .45s var(--ease)}.hvid-f:hover .hvid-h,.hvid-f:focus-within .hvid-h{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.hvid-h{transition:none}}
