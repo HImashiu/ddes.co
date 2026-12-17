@@ -3025,3 +3025,14 @@ html.is-scrolling .gl{-webkit-backdrop-filter:blur(6px) saturate(1.8) brightness
 .ms.on{flex-basis:calc((100cqw - 60px) * 4.4 / 10.4)}
 .ms.on.port{flex-basis:min(calc((100cqw - 60px) * 4.4 / 10.4),calc(100cqh * 2 / 3))}
 }
+
+/* "DDES es una firma colombiana": pulido */
+.dt-i.lg img{max-width:150px;mix-blend-mode:multiply}
+.dt-mark{opacity:.5}
+.dt-stats{position:relative;z-index:2;margin:10px 0 4px;padding-block:clamp(18px,2.6vh,28px);border-block:1px solid #d3cfc9}
+.dt-stats b{font-family:inherit;font-weight:300;font-size:clamp(40px,4.6vw,80px);letter-spacing:-.05em}
+.dt-stats span{color:#7a746d}
+.dt-note{display:flex;align-items:center;justify-content:center;gap:14px;font:500 11px/1 var(--fd);letter-spacing:.16em;text-transform:uppercase;color:#8a847d}
+.dt-note::before,.dt-note::after{content:"";width:48px;height:1px;background:#cfcac3}
+.dt-center .btn{margin-top:4px}
+@media (max-width:760px){.dt-stats{border-block:0;padding-block:0}.dt-note::before,.dt-note::after{width:28px}}
