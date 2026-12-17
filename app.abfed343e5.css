@@ -2915,3 +2915,5 @@ html.is-scrolling .gl{-webkit-backdrop-filter:blur(6px) saturate(1.8) brightness
 
 :lang(en) .checks .row::after{content:"✓ Released"}
 
+
+.pvid-f{margin:0}.pvid-f video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#24211f;border-radius:var(--r,0)}.pvid-f figcaption{display:flex;justify-content:space-between;gap:16px;margin-top:12px;font-size:.875rem;opacity:.75}
