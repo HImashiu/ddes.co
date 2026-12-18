@@ -3170,3 +3170,20 @@ html.is-scrolling .gl{-webkit-backdrop-filter:blur(6px) saturate(1.8) brightness
 .dt-ed .dt-stats div::after{text-align:center;font-size:12px}
 .dt-ed .dt-ph{width:100%;justify-content:center}
 }
+/* Texto en 3D: palabras en planos distintos, cifras dispersas que se acercan al enfocarse */
+.dt-ed{perspective:950px}
+.dt-ed .dt-text,.dt-ed .dt-stats{transform-style:preserve-3d}
+.dt-ed .dw{display:inline-block;will-change:transform,opacity;backface-visibility:hidden}
+.dt-ed .dt-stats div{will-change:transform,opacity}
+.dt-logos li{will-change:transform}
+@media (min-width:761px){
+.dt-ed .dt-stats{grid-template-columns:1.25fr 1fr}
+.dt-ed .dt-stats div:nth-child(1){left:-16%;top:-14px}
+.dt-ed .dt-stats div:nth-child(2){left:18%;top:46px}
+.dt-ed .dt-stats div:nth-child(3){left:6%;top:34px}
+.dt-ed .dt-stats div:nth-child(4){left:26%;top:-26px}
+}
+@media (max-width:760px){
+.dt-ed .dt-stats div:nth-child(odd){top:0}
+.dt-ed .dt-stats div:nth-child(even){top:26px}
+}
