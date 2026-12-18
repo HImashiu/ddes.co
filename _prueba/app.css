@@ -3568,3 +3568,4 @@ html.hvx .dt-spv,html.hvx .dt-pv{display:none!important}
 .gx-t .gx-a{display:none}
 .gx-t.pre .gx-c{opacity:1;transform:none}
 @media (max-width:760px){.gx-t[data-k] .gx-c{padding:20px 20px 14px}.gx-t .gx-tx h3,.gx-t[data-k] .gx-tx h3{font-size:26px}.gx-t .gx-m{font-size:14px}.gx-ct i{width:90px}}
+.dt-ed .dt-logo:not(.mg){margin-bottom:34px!important}
