@@ -3192,7 +3192,7 @@ html.is-scrolling .gl{-webkit-backdrop-filter:blur(6px) saturate(1.8) brightness
 /* Celular: la franja de 7 fotos ensanchaba la columna y empujaba todo el bloque fuera de la pantalla */
 @media (max-width:760px){.dt-ed .dt-stats{grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important}.dt-ed .dt-stats div{min-width:0}.dt-ed .dt-ph{max-width:100%;min-width:0}}
 /* "Estructuras." vuelve a doblarse con el código original de la portada: misma altura de portada que tenía entonces */
-.hhero.hh-scene[data-mode=stay]{height:calc(var(--hhp) + 90vh)}
+.hhero.hh-scene[data-mode=stay]{height:calc(2 * var(--hhp) + 40vh)}
 /* Fotos de las cifras: tarjeta que sigue al cursor (como las de los logos), sin franjas que alarguen la sección */
 .dt-ed .dt-ph{display:none!important}
 .dt-spv{position:fixed;left:0;top:0;z-index:300;width:clamp(220px,18vw,320px);aspect-ratio:4/3;margin:calc(clamp(220px,18vw,320px) * -.75 - 18px) 0 0 22px;border-radius:14px;overflow:hidden;pointer-events:none;opacity:0;scale:.8;rotate:-4deg;box-shadow:0 24px 48px -16px rgba(0,0,0,.45);transition:opacity .3s,scale .45s cubic-bezier(.22,1,.36,1),rotate .45s cubic-bezier(.22,1,.36,1)}
