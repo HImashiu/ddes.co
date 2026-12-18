@@ -3431,3 +3431,12 @@ html.hvx .dt-spv,html.hvx .dt-pv{display:none!important}
 .datos .dt-ed .dt-logo.mg.in.vid.done{transform:scale(1.04)}
 .dt-cols .dt-i.lg img{max-height:22px;max-width:38px}
 .xp-c.xp-m b{font-size:44px}}
+
+/* Celular: el video de portada como tarjeta 16:9 flotando sobre la foto, como en computador */
+@media (max-width:760px){.hvid-f{aspect-ratio:16/9!important;border-radius:18px}
+.hvid-h{padding:14px 16px!important;gap:2px 12px}
+.hvid-h h2{font-size:clamp(19px,5.4vw,26px)!important}
+.hvid-h .label{font-size:9px}
+.hvid-h p{font-size:11.5px}
+.hvid-ct{top:12px;right:14px;font-size:10px}
+.hvid-ct i{width:44px}}
