@@ -3231,3 +3231,9 @@ html.hvx .dt-spv,html.hvx .dt-pv{display:none!important}
 
 .dt-ed .dt-stats>div::after{position:relative;z-index:2}
 .dt-ed .dt-stats>div.hvx-on::after{color:#fff;text-shadow:0 1px 8px rgba(0,0,0,.6)}
+
+.dt-ed .dt-text.vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.dt-ed .dt-logo{width:min(620px,48vw);margin:6px auto 30px;color:#141210;opacity:0;transform:translateY(40px) scale(.94);filter:blur(10px);transition:opacity .9s cubic-bezier(.2,.8,.2,1),transform 1.1s cubic-bezier(.2,.8,.2,1),filter .9s}
+.dt-ed .dt-logo.in{opacity:1;transform:none;filter:none}
+.dt-ed .dt-logo svg{display:block;width:100%;height:auto}
+@media (max-width:760px){.dt-ed .dt-logo{width:78vw;margin:4px auto 22px}}
