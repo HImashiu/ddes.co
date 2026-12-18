@@ -3265,3 +3265,6 @@ html.hvx .dt-spv,html.hvx .dt-pv{display:none!important}
 .et-g.v2 .et-r{isolation:isolate}
 
 .hhero.stay .hh-half::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:#07080a;opacity:var(--dk,0)}
+
+.mani.m2{height:100vh;height:100svh;max-height:1200px;padding-bottom:calc(clamp(18px,3vh,36px) + 36px)}
+.mani.m2+.datos{margin-top:0}
