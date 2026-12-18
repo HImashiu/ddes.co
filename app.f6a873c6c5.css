@@ -3419,3 +3419,8 @@ html.hvx .dt-spv,html.hvx .dt-pv{display:none!important}
 .dt-ed .dt-stats div::after{font-size:11px}
 .dt-center{padding:20px 0}
 .dt-note{position:absolute!important;left:0;right:0;bottom:calc(92px + env(safe-area-inset-bottom));margin:0!important;font-size:9px}}
+
+.xp-c.xp-m .ph img{transform:none;filter:brightness(.32) saturate(.5);transition:filter .8s}
+.xp-c.xp-m:hover .ph img{filter:brightness(.45) saturate(.7)}
+.xp-p.solo .xp-c.xp-m .ph img{filter:brightness(.62)}
+.xp-c.xp-m .xp-sh{background:linear-gradient(180deg,rgba(20,18,16,0) 30%,rgba(20,18,16,.6))}
