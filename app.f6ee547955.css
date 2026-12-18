@@ -3144,3 +3144,20 @@ html.is-scrolling .gl{-webkit-backdrop-filter:blur(6px) saturate(1.8) brightness
 .dt-ed .dt-stats div:hover b,.dt-ed .dt-stats div:hover span,.dt-ed .dt-stats div:hover::after,.dt-ed .dt-stats div.open b,.dt-ed .dt-stats div.open span,.dt-ed .dt-stats div.open::after{color:#fff}
 @media (hover:none){.dt-ed .dt-stats div::after{opacity:.8;max-height:none;margin-top:auto}.dt-ed .dt-stats div>span:first-of-type::after{content:none}}
 @media (max-width:760px){.dt-fr{display:none}.dt-ed{width:100%}.dt-ed .dt-stats{grid-template-columns:1fr 1fr;gap:10px}.dt-ed .dt-stats div,.dt-ed .dt-stats div:hover{min-height:130px;padding:16px;border-radius:20px}.dt-ed .dt-stats b{font-size:38px}}
+/* el marco de la página (blanco sólido) se cierra, baja y se parte en las cifras; logos en cinta */
+.frame.fr-on{inset:0;border-radius:0;box-shadow:none}
+.frame .fr-svg{display:none}
+.frame.fr-on .fr-svg{display:block;position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.dt-fr{display:none}
+.datos .dt-cols{display:none}
+.dt-ed .dt-stats div,.dt-ed .dt-stats div:hover{background:transparent;box-shadow:none}
+.dt-mq{position:absolute;left:0;right:0;bottom:clamp(64px,10vh,104px);z-index:3;overflow:hidden;opacity:var(--mq,1);transform:translateY(calc((1 - var(--mq,1)) * 40px));pointer-events:auto;-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
+.dt-mt{display:flex;align-items:center;gap:clamp(48px,5vw,88px);width:max-content;animation:dtmq 48s linear infinite}
+.dt-mq:hover .dt-mt{animation-play-state:paused}
+.dt-mi{flex:0 0 auto;display:flex;align-items:center;filter:grayscale(1);opacity:.55;transition:filter .3s,opacity .3s}
+.dt-mi:hover{filter:none;opacity:1}
+.dt-mi.pv{cursor:pointer}
+.dt-mi img{display:block;width:auto}
+@keyframes dtmq{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.dt-mt{animation:none}}
+@media (max-width:760px){.dt-mq{display:none}.dt-ed .dt-stats div,.dt-ed .dt-stats div:hover{background:rgba(255,255,255,.5);box-shadow:inset 0 0 0 1px rgba(15,14,13,.16),inset 0 0 26px -8px rgba(15,14,13,.3)}}
