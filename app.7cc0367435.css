@@ -3116,3 +3116,15 @@ html.is-scrolling .gl{-webkit-backdrop-filter:blur(6px) saturate(1.8) brightness
 .datos .dt-mark{opacity:.28}
 @media (hover:none){.dt-ed .dt-stats div::after{opacity:1;max-height:3em;margin-top:4px}}
 @media (max-width:760px){.dt-ed{width:100%;padding:0 clamp(20px,6vw,32px);box-sizing:border-box}.dt-ed .dt-stats div{grid-template-columns:96px 1fr}.dt-ed .dt-logos{justify-self:stretch;margin-top:34px}}
+/* filas que se despliegan en fotos (ref. archivos de WA Studio y Pelizzari Studio en Awwwards) */
+.dt-ed{width:min(760px,64vw)}
+.dt-ed .dt-stats div{grid-template-columns:clamp(110px,8vw,140px) 1fr;cursor:pointer}
+.dt-ed .dt-ph{grid-column:2;display:flex;gap:8px;height:0;overflow:hidden;transition:height .55s cubic-bezier(.22,1,.36,1),margin .55s cubic-bezier(.22,1,.36,1)}
+.dt-ed .dt-ph img{flex:0 0 auto;height:100%;aspect-ratio:4/3;width:auto;object-fit:cover;border-radius:6px;transform:translateY(40%) scale(.92);opacity:0;transition:transform .6s cubic-bezier(.22,1,.36,1) calc(var(--i)*45ms),opacity .45s ease calc(var(--i)*45ms)}
+.dt-ed .dt-stats div:hover .dt-ph,.dt-ed .dt-stats div.open .dt-ph{height:clamp(56px,7vh,72px);margin-top:12px}
+.dt-ed .dt-stats div:hover .dt-ph img,.dt-ed .dt-stats div.open .dt-ph img{transform:none;opacity:1}
+.dt-ed .dt-stats div.open::after{opacity:1;max-height:3em;margin-top:6px}
+.dt-ed .dt-stats div.open b{color:var(--accent-text)}
+.dt-ed .dt-stats:hover div:not(:hover) b,.dt-ed .dt-stats:hover div:not(:hover) span{opacity:.45;transition:opacity .3s}
+@media (hover:none){.dt-ed .dt-stats div::after{opacity:0;max-height:0;margin-top:0}.dt-ed .dt-stats div.open::after{opacity:1;max-height:4em;margin-top:6px}.dt-ed .dt-stats div{position:relative}.dt-ed .dt-stats div>span:first-of-type::after{content:"+";position:absolute;right:0;top:clamp(12px,1.7vh,18px);font-size:22px;font-weight:300;line-height:1;color:#7a746d;transition:rotate .3s}.dt-ed .dt-stats div.open>span:first-of-type::after{rotate:45deg}}
+@media (max-width:760px){.dt-ed{width:100%}.dt-ed .dt-ph{gap:6px;overflow-x:auto;scrollbar-width:none}.dt-ed .dt-stats div.open .dt-ph{height:64px}}
