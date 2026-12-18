@@ -3137,3 +3137,5 @@ html.is-scrolling .gl{-webkit-backdrop-filter:blur(6px) saturate(1.8) brightness
 .dt-ed .dt-ph{grid-column:1/-1;justify-content:center;width:100%;max-width:100%;overflow:hidden}
 .dt-ed .dt-ph img{flex:0 1 96px;width:96px;min-width:0}
 .dt-ed .dt-stats div:hover b{translate:0 0}
+/* Celular: Chrome de Android no respeta la máscara del desenfoque bajo el encabezado y sobre la barra, y deja un corte recto; ahí solo queda el tinte suave */
+@media (pointer:coarse){.top .blur i,.vblur i{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}}
