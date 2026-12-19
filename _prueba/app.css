@@ -3611,3 +3611,7 @@ html.hvx .dt-spv,html.hvx .dt-pv{display:none!important}
 
 /* Las tarjetas anchas siguen al cursor con la misma inclinación que la tarjeta del video de la portada */
 @media (hover:hover) and (pointer:fine){.gx .gx-t[data-k="4"]{transform:perspective(1400px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:translate .6s cubic-bezier(.2,.8,.2,1),transform .7s var(--ease)}}
+
+/* Acomodo a la sección más cercana con el scroll nativo del navegador (sin script) */
+html.snapy{scroll-snap-type:y proximity}
+html.snapy #app>*,html.snapy body>footer{scroll-snap-align:start}
