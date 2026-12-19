@@ -3587,3 +3587,6 @@ html.hvx .dt-spv,html.hvx .dt-pv{display:none!important}
 @media (max-width:900px),(hover:none){.xp .sec-h{margin-bottom:14px;gap:4px 16px;align-items:baseline}.xp .sec-h .label{margin-bottom:6px}.xp .sec-h h2{font-size:clamp(26px,6.4vw,40px);letter-spacing:-.03em}.xp .sec-h p{margin-top:0;font-size:14px}.xp-f{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;gap:0 20px;margin:0 0 20px;padding-inline:0;border-bottom:1px solid var(--line)}.xp-f::-webkit-scrollbar{display:none}.xp-f button,.xp-f button:hover{flex:none;border:0;border-radius:0;background:none;padding:10px 0 11px;font-size:15px;color:var(--muted);box-shadow:inset 0 -2px 0 transparent;gap:4px}.xp-f button sup{color:var(--accent)}.xp-f button[aria-pressed="true"]{background:none;color:var(--ink);box-shadow:inset 0 -2px 0 var(--accent)}.xp-f button[aria-pressed="true"] sup{color:var(--accent)}}
 .gx-b{display:none!important}
 @media (hover:hover) and (min-width:761px){.gx .gx-t[data-k]{grid-column:1/-1;margin:0}.gx .gx-t[data-k] .gx-ph{aspect-ratio:21/9}.gx .gx-t[data-k] .gx-tx h3{font-size:clamp(28px,3vw,48px)}.gx{row-gap:clamp(40px,5vw,80px)}}
+.wk-top{padding:clamp(112px,12vw,176px) 0 clamp(4px,1vw,14px);background:var(--bg,#fff)}
+.wk-top .wk-big{color:var(--ink);margin:0 0 0 -.04em}
+.wk-top+.sec.wk{padding-top:clamp(12px,2vw,28px)}
