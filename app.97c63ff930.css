@@ -3597,7 +3597,7 @@ html.hvx .dt-spv,html.hvx .dt-pv{display:none!important}
 .wk .wk-f button[aria-pressed="true"],.wk .wk-f button:hover{color:var(--ink)}
 @media (max-width:900px){.wk .wk-f{gap:0 22px;margin-bottom:22px}.wk .wk-f button{font-size:15px;padding:6px 0 10px}}
 .wk-top+.sec.wk{padding-top:clamp(8px,1.2vw,18px)}
-.wk-ix{position:fixed;left:var(--frame,0px);top:50%;transform:translateY(-50%);z-index:40;display:flex;flex-direction:column;padding:6px 0;color:#fff;mix-blend-mode:difference;opacity:0;pointer-events:none;transition:opacity .4s var(--ease)}
+.wk-ix{position:fixed;left:var(--frame,0px);top:50%;transform:translateY(-50%);z-index:62;display:flex;flex-direction:column;padding:6px 0;color:#fff;mix-blend-mode:difference;opacity:0;pointer-events:none;transition:opacity .4s var(--ease)}
 .wk-ix.in{opacity:1;pointer-events:auto}
 .wk-ix button{display:flex;align-items:center;gap:10px;background:none;border:0;padding:6px 14px 6px 0;margin:0;cursor:pointer;color:inherit}
 .wk-ix i{display:block;flex:none;width:14px;height:2px;border-radius:0 2px 2px 0;background:currentColor;opacity:.35;transition:width .4s var(--ease),opacity .4s var(--ease)}
