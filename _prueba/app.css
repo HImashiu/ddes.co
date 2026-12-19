@@ -3608,3 +3608,6 @@ html.hvx .dt-spv,html.hvx .dt-pv{display:none!important}
 .wk-ix button:hover span,.wk-ix button:focus-visible span{opacity:1;transform:none}
 @media (hover:none),(max-width:760px){.wk-ix span{display:none}.wk-ix button{padding:7px 12px 7px 0}}
 @media (prefers-reduced-motion:reduce){.wk-ix,.wk-ix i,.wk-ix span{transition:none}}
+
+/* Las tarjetas anchas siguen al cursor con la misma inclinación que la tarjeta del video de la portada */
+@media (hover:hover) and (pointer:fine){.gx .gx-t[data-k="4"]{transform:perspective(1400px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:translate .6s cubic-bezier(.2,.8,.2,1),transform .7s var(--ease)}}
