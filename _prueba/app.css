@@ -1037,11 +1037,11 @@ a.card:focus-visible,.hs-card:focus-visible,.pill:focus-visible{outline:2px soli
 
 @supports (animation-timeline: view()){
 
-  .photo-bg::before{animation:pull linear both;animation-timeline:view()}
+  .photo-bg::before{animation:pull linear both;animation-timeline:view();filter:blur(30px) saturate(1.12)}
 
 }
 
-@keyframes pull{0%{filter:blur(52px) saturate(1.1);transform:translateY(-6%) scale(1.14)}50%{filter:blur(20px) saturate(1.15);transform:scale(1.08)}100%{filter:blur(52px) saturate(1.1);transform:translateY(6%) scale(1.14)}}
+@keyframes pull{0%{transform:translateY(-6%) scale(1.14)}50%{transform:scale(1.08)}100%{transform:translateY(6%) scale(1.14)}}
 
 
 
