@@ -190,7 +190,7 @@ document.documentElement.lang="es";const CR={"dron-casagrande-video":"DDES","gal
 
     <section class="psec"><div class="wrap pdet"><div class="story"><h2>Lo que hicimos</h2><ol class="scope">${a.scope.map(u=>`<li>${u}</li>`).join("")}</ol></div>${a.checks?`<div class="story"><h2>${a.checksH||"Controles y ensayos"}</h2><ul class="list">${a.checks.map(u=>`<li>${u}</li>`).join("")}</ul></div>`:""}</div></section>
 
-    ${l.length?`<section class="psec"><div class="wrap"><div class="sec-h"><div><h2>Registro fotográfico</h2>${a.gal2?"<p>Fotografías del registro de obra de la interventoría de DDES.</p>":""}</div></div><div class="pgal${l.length<3?" n2":""}">${l.map(([u,d,v])=>FIG(u,"std",v||a.name,(d?`<time>${d}</time>`:"")+(v||""))).join("")}</div></div></section>`:""}
+    ${l.length?`<section class="psec"><div class="wrap"><div class="sec-h"><div><h2>${l.every(([u])=>CR[u]==="RENDER")?"Imágenes del proyecto":"Registro fotográfico"}</h2>${a.gal2&&!l.every(([u])=>CR[u]==="RENDER")?"<p>Fotografías del registro de obra de la interventoría de DDES.</p>":""}</div></div><div class="pgal${l.length<3?" n2":""}">${l.map(([u,d,v])=>FIG(u,"std",v||a.name,(d?`<time>${d}</time>`:"")+(v||""))).join("")}</div></div></section>`:""}
 
     <section class="psec"><div class="wrap"><h2 class="psec-h">Qué incluyó cada servicio</h2><div class="psvc">${a.svc.map(u=>`<a href="#servicio-${u}"><b>${svc(u).name}</b><span>${svc(u).short}</span></a>`).join("")}</div></div></section>
 
