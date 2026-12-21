@@ -14,11 +14,11 @@ Contacto: gerencia@ddes.co · WhatsApp +57 324 216 5189 · https://ddes.co/conta
 ## Páginas principales
 - [Inicio](https://ddes.co/): Firma colombiana de ingeniería estructural con cobertura nacional: diseño estructural NSR-10, interventoría, supervisión técnica y revisión (Ley 1796).
 - [Nosotros: firma de ingeniería estructural en Colombia](https://ddes.co/nosotros/): DDES, Diseño de Estructuras y Soluciones S.A.S.: firma colombiana de ingeniería estructural fundada en 2020, con más de 70 proyectos en 6 departamentos.
-- [Servicios de ingeniería estructural en Colombia](https://ddes.co/servicios/): Servicios de ingeniería estructural en Colombia: diseño estructural, interventoría, supervisión técnica, revisión independiente, patología y BIM, bajo la NSR-10.
+- [Servicios de ingeniería estructural en Colombia](https://ddes.co/servicios/): Servicios de ingeniería estructural en Colombia: diseño, interventoría, supervisión técnica, revisión independiente, patología y BIM, bajo la NSR-10.
 - [Ley 1796: ¿necesita revisión y supervisión técnica?](https://ddes.co/ley/): La Ley 1796 exige revisión independiente y supervisión técnica si el lote permite más de 2.000 m². Calcule en línea qué necesita su proyecto.
 - [Herramientas NSR-10 gratis: amenaza sísmica y espectro](https://ddes.co/herramientas/): Consulte la amenaza sísmica de los 1.117 municipios de Colombia, calcule el espectro de diseño NSR-10 y verifique qué exige la Ley 1796 a su proyecto.
 - [Ingeniería estructural en el Caribe y toda Colombia](https://ddes.co/cobertura/): DDES trabaja desde Barranquilla con cobertura nacional: Barranquilla, Soledad, Cartagena, Santa Marta, Montería, Sincelejo, Valledupar, Riohacha y Yopal.
-- [Experiencia](https://ddes.co/experiencia/): Proyectos de DDES en Colombia: torres de vivienda, bodegas industriales, un hospital, una universidad y un puente, con diseño, revisión e interventoría.
+- [Experiencia](https://ddes.co/experiencia/): Proyectos de DDES en Colombia: torres de vivienda, bodegas y plantas industriales, comercio, salud e infraestructura, con diseño, revisión e interventoría.
 - [Perspectivas](https://ddes.co/perspectivas/): Notas técnicas de DDES sobre los problemas estructurales que vemos en obra en Colombia: durabilidad, suelos, normativa y obra.
 - [Contacto](https://ddes.co/contacto/): Hablemos de su proyecto. Un ingeniero de DDES le responde con una propuesta de alcance y honorarios. Cobertura nacional · WhatsApp +57 324 216 5189.
 
@@ -30,39 +30,47 @@ Contacto: gerencia@ddes.co · WhatsApp +57 324 216 5189 · https://ddes.co/conta
 - [Patología y reforzamiento](https://ddes.co/servicio-patologia/): Patología estructural, estudios de vulnerabilidad sísmica (NSR-10, capítulo A.10) y diseño de reforzamiento para edificaciones existentes en Colombia.
 - [BIM y coordinación](https://ddes.co/servicio-bim/): Coordinación BIM de estructura, arquitectura e instalaciones: las interferencias se resuelven en el modelo antes de la obra. Revit y Navisworks.
 - [Evaluación después de un sismo](https://ddes.co/evaluacion-despues-de-sismo/): Qué revisar en su casa o edificio después de un temblor, qué daños son serios, cuándo salir y cómo es la evaluación estructural de un ingeniero, con informe.
-- [Construir un segundo piso](https://ddes.co/segundo-piso/): Qué necesita para construir un segundo piso sobre su casa: evaluación de la estructura, ampliación en altura según la NSR-10 (A.10.8) y planos para la licencia.
+- [Construir un segundo piso](https://ddes.co/segundo-piso/): Qué necesita para construir un segundo piso sobre su casa: evaluación de la estructura, ampliación en altura (NSR-10, A.10.8) y planos para la licencia.
 - [Reforzamiento de vivienda](https://ddes.co/reforzamiento-de-vivienda/): Cuándo reforzar una casa o un edificio existente, qué exige el Capítulo A.10 de la NSR-10 y cómo se hace: evaluación, ensayos y diseño de la intervención.
 - [Peritaje de fisuras](https://ddes.co/peritaje-de-fisuras/): Fisuras en muros, vigas o placas: cuándo son graves, qué las causa y cómo se hace un peritaje estructural con diagnóstico, seguimiento y reparación.
 - [Diseño de bodegas](https://ddes.co/diseno-de-bodegas/): Diseño estructural de bodegas en Barranquilla y Colombia: pórticos, cubierta, viento (NSR-10 B.6), placa de piso y cimentación. Experiencia en Centurión y Cannon.
 - [Muros de contención](https://ddes.co/muros-de-contencion/): Diseño de muros de contención para sótanos, desniveles y lotes en pendiente: estudio de suelos, empujes, drenaje y Capítulo H.6 de la NSR-10.
 - [Tanques y piscinas](https://ddes.co/tanques-y-piscinas/): Diseño estructural de tanques enterrados y elevados, piscinas y cuartos de bombas según el Capítulo C.23 de la NSR-10: estanqueidad, fisuración y durabilidad.
 - [Mezzanine metálico](https://ddes.co/mezzanine-metalico/): Diseño de mezzanines metálicos para bodegas, logística e industria en Colombia: cargas de uso NSR-10, estanterías, placa, cimentación y planos de montaje.
-- [Licencia de construcción](https://ddes.co/licencia-de-construccion/): Qué documentos estructurales pide la curaduría para la licencia de construcción: estudio de suelos, planos y memorias firmados y revisión independiente (Ley 1796).
-- [Puntos de anclaje y líneas de vida](https://ddes.co/puntos-de-anclaje/): Diseño y aprobación de puntos de anclaje y líneas de vida según la Resolución 4272 de 2021: 5.000 libras por persona, factor de seguridad 2 y revisión de la estructura.
+- [Licencia de construcción](https://ddes.co/licencia-de-construccion/): Qué documentos estructurales pide la curaduría para la licencia de construcción: estudio de suelos, planos y memorias firmados y revisión independiente.
+- [Puntos de anclaje y líneas de vida](https://ddes.co/puntos-de-anclaje/): Diseño y aprobación de puntos de anclaje y líneas de vida según la Resolución 4272 de 2021: 5.000 libras por persona y revisión de la estructura.
 - [Paneles solares en cubierta](https://ddes.co/paneles-solares-en-cubierta/): Revisión estructural de cubiertas para paneles solares: peso del sistema, viento de la NSR-10 (B.6) con zonas de borde y esquina, correas, cerchas y refuerzo.
 - [Reconocimiento de edificación](https://ddes.co/reconocimiento-de-edificacion/): Peritaje técnico para legalizar una construcción hecha sin licencia en Colombia: quién lo firma, qué debe decir, qué pide la curaduría y dónde no procede.
 - [Quitar un muro](https://ddes.co/quitar-un-muro/): Antes de quitar un muro o remodelar un apartamento: cómo saber si carga, cuándo se necesita licencia, qué exige la NSR-10 y cómo se refuerza.
-- [Cuánto cuesta un diseño estructural](https://ddes.co/cuanto-cuesta-un-diseno-estructural/): Honorarios mínimos de referencia para diseño estructural, revisión y supervisión técnica en Colombia según la Resolución 0017 de 2017, y qué mueve el valor final.
+- [Cuánto cuesta un diseño estructural](https://ddes.co/cuanto-cuesta-un-diseno-estructural/): Honorarios mínimos de referencia para diseño estructural, revisión y supervisión técnica en Colombia, según la Resolución 0017 de 2017.
 - [Cambio de uso de una edificación](https://ddes.co/cambio-de-uso/): Qué exige la NSR-10 al cambiar el uso de una edificación en Colombia: cargas, grupo de uso, evaluación según A.10 y licencia en modalidad de adecuación.
-- [Equipos pesados sobre una placa](https://ddes.co/equipos-sobre-placa/): Antes de instalar chillers, tanques, generadores o máquinas: cargas de impacto de la NSR-10 (B.4.4), peso concentrado, vibración y refuerzo de placa o cubierta.
+- [Equipos pesados sobre una placa](https://ddes.co/equipos-sobre-placa/): Antes de instalar chillers, tanques, generadores o máquinas: cargas de impacto de la NSR-10 (B.4.4), peso concentrado, vibración y refuerzo.
 - [Hospitales y clínicas](https://ddes.co/diseno-de-hospitales/): Diseño y reforzamiento de hospitales y clínicas en Colombia: grupo de uso IV de la NSR-10, umbral de daño (A.12), elementos no estructurales y experiencia.
 
 ## Proyectos
-- [Altos de Solemio](https://ddes.co/proyecto-solemio/): Altos de Solemio (Interventoría y diseño). Interventoría por etapas de un desarrollo de torres de vivienda y un lote comercial, con el rediseño de sus obras exteriores.
-- [Industrias Cannon](https://ddes.co/proyecto-cannon/): Industrias Cannon (Diseño e interventoría). Diseño estructural e interventoría de una planta industrial, desde la licencia de construcción hasta la estructura.
-- [Bodegas Centurión](https://ddes.co/proyecto-centurion/): Bodegas Centurión (Interventoría, revisión y diseño). Interventoría de las bodegas C10 y C11 hasta su cierre, revisión de sus diseños y diseño de las bodegas C9 y C5.
-- [Edificio Ébano](https://ddes.co/proyecto-ebano/): Edificio Ébano (Interventoría y diseño). Interventoría de un edificio con el concreto controlado en laboratorio, pedido por pedido.
-- [Edificio Arte 57](https://ddes.co/proyecto-arte57/): Edificio Arte 57 (Diseño estructural). Diseño estructural de un edificio de vivienda en ladrillo a la vista, rematado por una losa de cubierta en voladizo con celosía de concreto.
-- [Edificio Galé](https://ddes.co/proyecto-gale/): Edificio Galé (Interventoría, supervisión técnica y revisión). Revisión del diseño estructural, interventoría y supervisión técnica del edificio, desde la preparación de la obra: pliego, presupuesto y comparativo de ofertas.
-- [Edificio Casa Grande](https://ddes.co/proyecto-casagrande/): Edificio Casa Grande (Diseño e interventoría). Diseño estructural e interventoría de la construcción del edificio.
-- [Bodega Al Fresco](https://ddes.co/proyecto-galapa/): Bodega Al Fresco (Galapa, Atlántico). Interventoría de la bodega de Al Fresco en Galapa, Atlántico, con revisión de planos estructurales y estudio de suelos.
+- [Altos de Solemio](https://ddes.co/proyecto-solemio/): Altos de Solemio: interventoría por etapas, desde 2021, de torres de vivienda y un lote comercial, con el rediseño de sus obras exteriores.
+- [Industrias Cannon](https://ddes.co/proyecto-cannon/): Industrias Cannon: diseño estructural e interventoría de una planta industrial, desde la licencia de construcción hasta la estructura metálica.
+- [Bodegas Centurión](https://ddes.co/proyecto-centurion/): Bodegas Centurión: interventoría de las bodegas C10 y C11 hasta su cierre, revisión de sus diseños y diseño estructural de las bodegas C9 y C5.
+- [Edificio Ébano](https://ddes.co/proyecto-ebano/): Edificio Ébano: interventoría de la obra con el concreto controlado en laboratorio, pedido por pedido, con fotos y video de la construcción.
+- [Edificio Arte 57](https://ddes.co/proyecto-arte57/): Diseño estructural del Edificio Arte 57: vivienda en ladrillo a la vista, rematada por una losa de cubierta en voladizo con celosía de concreto.
+- [Edificio Galé](https://ddes.co/proyecto-gale/): Edificio Galé: revisión del diseño estructural, interventoría y supervisión técnica, desde el pliego, el presupuesto y el comparativo de ofertas.
+- [Edificio Casa Grande](https://ddes.co/proyecto-casagrande/): Edificio Casa Grande: diseño estructural e interventoría de DDES, con revisión de planos y estudio de suelos, informes de obra y fotos.
+- [Bodega Al Fresco](https://ddes.co/proyecto-galapa/): Interventoría de la bodega industrial de Al Fresco en Galapa, Atlántico, con revisión de los planos estructurales y del estudio de suelos.
+- [Edificio Cisneros](https://ddes.co/proyecto-cisneros/): Revisión del diseño estructural del Edificio Cisneros, torre de vivienda de 21 niveles y 29.132 m² en Barranquilla, para Grupo Attia.
+
+## Proyectos por sector
+- [Edificaciones](https://ddes.co/experiencia-edificios/): Torres de vivienda y edificios en los que ha trabajado DDES: diseño estructural, revisión de diseños, supervisión técnica e interventoría, año por año.
+- [Industrial](https://ddes.co/experiencia-industrial/): Bodegas, naves y plantas industriales de DDES en Colombia: diseño estructural, revisión, interventoría y control de concreto y acero durante la obra.
+- [Infraestructura](https://ddes.co/experiencia-infraestructura/): Pavimentos, muros de contención y obras para empresas de servicios públicos del archivo de diseño de DDES, año por año, con sus guías técnicas.
+- [Comercial](https://ddes.co/experiencia-comercial/): Centros comerciales, locales y cubiertas comerciales del archivo de diseño de DDES, año por año: Jamar, Metropolitano, H3, Miramar y Americano.
+- [Institucional](https://ddes.co/experiencia-institucional/): Clínicas, hospitales y edificaciones de educación del archivo de diseño de DDES, y lo que la NSR-10 exige a los grupos de uso III y IV.
 
 ## Notas técnicas
 - [Construir en Colombia siendo una empresa extranjera: NSR-10, Ley 1796 y licencia](https://ddes.co/articulo-construir-en-colombia-empresa-extranjera/): Qué necesita una empresa extranjera para construir en Colombia: la NSR-10, quién firma los diseños, la revisión y supervisión de la Ley 1796 y la licencia.
 - [Sismo del 3 de noviembre de 2026 en Chaparral, Tolima: qué revisar en su edificación](https://ddes.co/articulo-sismo-chaparral-2026/): Sismo de magnitud 5,6 del 3 de noviembre de 2026 en Chaparral, Tolima: qué se sabe, qué daños revisar en su casa o edificio y cuándo llamar a un ingeniero.
 - [Interventoría de obra en Colombia: qué es, qué incluye y cuándo se exige](https://ddes.co/articulo-interventoria-de-obra/): Qué hace un interventor de obra: control técnico, administrativo y financiero en nombre del propietario, y en qué se diferencia de la supervisión técnica.
 - [Diseño estructural en Colombia: qué incluye y qué pide la NSR-10 para la licencia](https://ddes.co/articulo-diseno-estructural-colombia/): Diseño estructural en Colombia: quién lo firma, qué deben contener los planos y la memoria de cálculo según la NSR-10 (A.1.5) y qué va a la curaduría.
-- [Estudio de vulnerabilidad sísmica: qué es, cuándo lo exige la NSR-10 y qué incluye](https://ddes.co/articulo-vulnerabilidad-sismica/): Qué es un estudio de vulnerabilidad sísmica, cuándo lo exige la NSR-10 (capítulo A.10), qué incluye y cómo se leen sus índices de sobreesfuerzo y flexibilidad.
+- [Estudio de vulnerabilidad sísmica: qué es, cuándo lo exige la NSR-10 y qué incluye](https://ddes.co/articulo-vulnerabilidad-sismica/): Qué es un estudio de vulnerabilidad sísmica, cuándo lo exige la NSR-10 (capítulo A.10), qué incluye y cómo se leen sus índices de sobreesfuerzo.
 - [Perfil de suelo en la NSR-10: los tipos A a F y cómo cambian el sismo de diseño](https://ddes.co/articulo-perfil-de-suelo/): En la misma ciudad, el mismo edificio puede diseñarse para una aceleración tres veces mayor según el suelo. La tabla A.2.4-1, explicada.
 - [Pisos industriales: por qué el concreto se controla con viguetas y no solo con cilindros](https://ddes.co/articulo-pisos-industriales-viguetas/): Un piso sobre el terreno trabaja a flexión. En Bodegas Centurión se ensayaron 55 viguetas para medir su módulo de rotura.
 - [Un cilindro salió bajo: qué revisar antes de demoler](https://ddes.co/articulo-cilindro-bajo/): La edad del ensayo, el criterio de aceptación y los núcleos, en ese orden, con los 20 cilindros de Bodegas Centurión como ejemplo.
@@ -89,8 +97,9 @@ Contacto: gerencia@ddes.co · WhatsApp +57 324 216 5189 · https://ddes.co/conta
 
 ## Herramientas NSR-10 (gratuitas)
 - [Herramientas NSR-10 gratis: amenaza sísmica y espectro](https://ddes.co/herramientas/): Consulte la amenaza sísmica de los 1.117 municipios de Colombia, calcule el espectro de diseño NSR-10 y verifique qué exige la Ley 1796 a su proyecto.
-- [Zona y amenaza sísmica por municipio, NSR-10: Aa y Av](https://ddes.co/amenaza-sismica/): Busque cualquier municipio de Colombia y obtenga Aa, Av, Ae, Ad y su zona de amenaza sísmica según el Apéndice A-4 de la NSR-10, con el espectro de diseño listo.
-- [Espectro de diseño NSR-10: calculadora de Sa, Fa, Fv y TC](https://ddes.co/espectro-nsr10/): Calcule en línea el espectro elástico de aceleraciones de la NSR-10 (A.2.6) para cualquier municipio de Colombia: Fa, Fv, coeficiente de importancia, T0, TC, TL, Ta y Sa.
+- [Zona y amenaza sísmica por municipio, NSR-10: Aa y Av](https://ddes.co/amenaza-sismica/): Aa, Av, Ae, Ad y zona de amenaza sísmica de los 1.117 municipios de Colombia, según el Apéndice A-4 de la NSR-10. Consulte o descargue la tabla en Excel.
+- [Tabla de los 1.117 municipios en CSV](https://ddes.co/datos/amenaza-sismica-nsr10-municipios.csv): Departamento, municipio, código, Aa, Av, Ae, Ad y zona de amenaza sísmica (también en [Excel](https://ddes.co/datos/amenaza-sismica-nsr10-municipios.xlsx)).
+- [Espectro de diseño NSR-10: calculadora de Sa, Fa, Fv y TC](https://ddes.co/espectro-nsr10/): Calcule en línea el espectro elástico de aceleraciones de la NSR-10 (A.2.6) para cualquier municipio de Colombia: Fa, Fv, T0, TC, TL y Sa.
 - [Ley 1796: ¿necesita revisión y supervisión técnica?](https://ddes.co/ley/): La Ley 1796 exige revisión independiente y supervisión técnica si el lote permite más de 2.000 m². Calcule en línea qué necesita su proyecto.
 
 ## Ingeniería estructural por ciudad
