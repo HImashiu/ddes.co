@@ -837,7 +837,7 @@ Para licencia suele bastar un LOD 300. Para fabricar y cuantificar con precisió
 ---
 
 URL: https://ddes.co/evaluacion-despues-de-sismo/
-Última actualización: 2026-10-06
+Última actualización: 2026-12-21
 
 [Soluciones](https://ddes.co/soluciones/)
 
@@ -878,6 +878,14 @@ El capítulo A.10 trata las edificaciones existentes, e incluye la reparación d
 ## ¿Y si ya tenía fisuras de antes?
 
 Conviene decirlo en la visita. Una fisura vieja que creció después del temblor pesa distinto que una que sigue igual, y una estructura con daños previos tiene menos reserva frente al siguiente sismo.
+
+## ¿Puede la copropiedad pagar el estudio con el Fondo de Imprevistos?
+
+Sí, si el municipio está en la emergencia por el sismo del 10 de agosto de 2026 y el daño del edificio está acreditado. El artículo 10 del Decreto 1423 de 2026 permite, por dos años, pagar con ese fondo la reparación y el reforzamiento de los bienes comunes, y también sus estudios, diagnósticos y diseños. Basta la aprobación previa del consejo de administración, y el administrador rinde cuentas en la siguiente asamblea. Si no hay consejo, puede usar hasta la mitad del fondo la primera vez. Confirme con su abogado que el decreto siga vigente.
+
+## ¿Cómo es el trabajo en un edificio o conjunto?
+
+Por etapas. Primero, una visita con un informe que dice qué está dañado y qué es urgente. Si el informe lo pide, siguen el estudio de vulnerabilidad sísmica y el diseño del reforzamiento, con los planos para la licencia. Cada etapa se cotiza por separado, así el consejo decide una a la vez.
 
 ## Servicios de DDES para este caso
 
