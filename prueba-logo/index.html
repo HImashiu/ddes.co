@@ -15,7 +15,7 @@ button,select{font:inherit;padding:6px 12px}
 <script>
 (()=>{
 const qs=new URLSearchParams(location.search),FREEZE=qs.has("t")?+qs.get("t"):null,SPEED0=+(qs.get("s")||1),AUTO=!qs.has("noauto");
-const SL=[[0,29.55],[29.55,27.45],[57,24.25],[81.25,18.75]],U=["/video/dron-arte57-hover-hq.mp4","/video/dron-ebano-hover-hq.mp4","/video/dron-casagrande-hover-hq.mp4","/video/alfresco-hover.mp4"];
+const SL=[[0,29.55],[29.55,27.45],[57,24.25],[81.25,18.75]],U=["/video/dron-arte57-hover-hq.mp4","/video/dron-ebano-hover-hq.mp4","/video/dron-casagrande-hover-hq.mp4","/video/alfresco-hover60.mp4"];
 const lv=document.getElementById("lv"),cv=document.getElementById("cv"),st=document.getElementById("st"),sp=document.getElementById("sp");sp.value=String(SPEED0);
 const Q=U.map((s,i)=>{const v=document.createElement("video");v.muted=true;v.loop=true;v.playsInline=true;v.autoplay=true;v.src=s;v.style.left=SL[i][0]+"%";v.style.width=SL[i][1]+"%";lv.appendChild(v);v.play().catch(()=>{});return v});
 let slotVid=[0,1,2,3];
