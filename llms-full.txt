@@ -149,7 +149,7 @@ Estructuras eficientes, seguras y pensadas para construirse.
 
 **Lo hemos hecho en:** Edificio Di Milano (38.411 m²), Edificio Malibú (10.000 m²) e Industrias Cannon. [Ver experiencia](https://ddes.co/experiencia/)
 
-DDES diseña estructuras de concreto, acero y mampostería bajo la NSR-10 para edificios, bodegas e infraestructura en Barranquilla, la región Caribe y el resto de Colombia. Entrega memoria de cálculo y planos firmados, y acompaña el trámite en curaduría hasta la licencia.
+DDES es una firma de diseño estructural. Calcula estructuras de concreto, acero y mampostería bajo la NSR-10 para edificios, bodegas e infraestructura en toda Colombia. Entrega memoria de cálculo y planos firmados, y acompaña el trámite en curaduría hasta la licencia.
 
 - Norma: NSR-10
 - Entregables: 5
@@ -157,7 +157,7 @@ DDES diseña estructuras de concreto, acero y mampostería bajo la NSR-10 para e
 
 ## ¿Qué es el diseño estructural?
 
-El diseño estructural define el sistema que sostiene una edificación y calcula cada uno de sus elementos para las cargas y los sismos que exige la NSR-10. Lo hace un ingeniero civil facultado según la Ley 400 de 1997, y se entrega como planos estructurales y memoria de cálculo firmados (A.1.3.4 y A.1.5).
+El diseño estructural define el sistema que sostiene una edificación y calcula cada uno de sus elementos para las cargas y los sismos que exige la NSR-10. También se le llama cálculo estructural, y a quien lo firma, ingeniero calculista. Lo hace un ingeniero civil facultado según la Ley 400 de 1997, y se entrega como planos estructurales y memoria de cálculo firmados (A.1.3.4 y A.1.5).
 
 Diseñamos la estructura completa de edificaciones nuevas, desde el sistema estructural hasta los planos de despiece que usa el maestro de obra. Todo bajo la NSR-10 y pensado para el lugar: en la costa, suelos blandos, nivel freático alto y un ambiente marino que ataca el acero; en el interior, la amenaza sísmica alta de buena parte del país.
 
@@ -277,7 +277,7 @@ DDES es una empresa de interventoría de obras en Colombia: representa al propie
 
 ## ¿Qué es la interventoría de obra?
 
-Es el control que hace un profesional independiente, en nombre del propietario, para que la obra se construya según los planos, las especificaciones y las normas, con la calidad, el plazo y el costo pactados. La NSR-10 define al interventor como quien representa al propietario durante la construcción, e incluye en su trabajo la cuantificación de obra y tareas administrativas (A.13).
+Es el control que hace un profesional independiente, en nombre del propietario, para que la obra se construya según los planos, las especificaciones y las normas, con la calidad, el plazo y el costo pactados. La NSR-10 define al interventor como quien representa al propietario durante la construcción, e incluye en su trabajo la cuantificación de obra y tareas administrativas (A.13). El contrato define el alcance: interventoría técnica, administrativa y financiera, o solo una de ellas.
 
 Representamos al propietario en la obra. Controlamos que se construya lo contratado, con la calidad exigida, en el plazo y por el valor pactado, en proyectos públicos y privados.
 
@@ -2364,6 +2364,10 @@ El alcance por encima del mínimo: despiece completo, planos de taller, coordina
 
 ## Preguntas frecuentes
 
+**¿Cuál es el valor por m² de un diseño estructural?**
+
+Con el salario mínimo de 2026, la tarifa mínima de referencia es de unos $41.000 por m² para un edificio de cinco pisos sin sótano, $48.000 para uno de ocho pisos con un sótano y $61.000 para una bodega o planta industrial. No son los precios de DDES.
+
 **¿Cuál es el honorario mínimo de un diseño estructural?**
 
 Según la Resolución 0017 de 2017, el honorario básico es el 5,2 % del costo de la estructura, multiplicado por un porcentaje de complejidad que va del 60 % al 100 %.
@@ -3314,7 +3318,6 @@ DDES hace diseño estructural, revisión independiente, supervisión técnica e 
 - Ae / Ad: 0,05 / 0,03
 - Departamento: [Atlántico](https://ddes.co/amenaza-sismica-atlantico/)
 
-Vea nuestros servicios: [diseño estructural](https://ddes.co/servicio-diseno/), [revisión estructural independiente](https://ddes.co/servicio-revision/), [supervisión técnica independiente](https://ddes.co/servicio-supervision/), [interventoría de obras](https://ddes.co/servicio-interventoria/). ¿Tiene un proyecto allí? [Escríbanos por WhatsApp](https://wa.me/573242165189?text=Hola%2C%20tengo%20un%20proyecto%20en%20Barranquilla%20y%20quiero%20hablar%20con%20DDES.) y le responde un ingeniero.
 
 ## ¿Qué exige la NSR-10 para construir en Barranquilla?
 
@@ -3334,9 +3337,7 @@ El suelo cambia mucho de un sector a otro. En el suroccidente hay arcillas expan
 
 En los sectores expuestos a la brisa marina, el concreto expuesto a la humedad y a cloruros del agua de mar, la sal o sus salpicaduras pertenece a la clase de exposición C2 de la NSR-10, que exige una relación agua-material cementante máxima de 0,40, una resistencia mínima de 35 MPa y no más de 0,15 % de cloruros solubles en concreto reforzado (tablas C.4.2.1 y C.4.3.1). En bodegas y cubiertas livianas, el viento suele controlar el diseño más que el sismo (Título B, capítulo B.6). Vea [concreto cerca al mar](https://ddes.co/articulo-concreto-salitre/).
 
-## ¿Cuándo exige la Ley 1796 revisión y supervisión técnica en Barranquilla?
-
-La regla es la misma en todo el país: cuando el lote permite construir más de 2.000 m², sin importar el uso, la [Ley 1796 de 2016](https://ddes.co/ley/) exige revisión independiente de los diseños estructurales antes de la licencia y supervisión técnica independiente durante la obra. Las edificaciones de los grupos de uso III y IV, como colegios y hospitales, requieren supervisión técnica sin importar el área (A.1.3.9.1). Compruebe su caso en el [asistente de la Ley 1796](https://ddes.co/ley/).
+Si el lote permite construir más de 2.000 m², la [Ley 1796](https://ddes.co/ley/) exige además un revisor y un supervisor técnico independientes. [Compruebe su caso](https://ddes.co/planificador/).
 
 ## Servicios de DDES en Barranquilla
 
@@ -3383,7 +3384,7 @@ En amenaza sísmica baja, con Aa = 0,10 y Av = 0,10 según el Apéndice A-4 de l
 
 **¿DDES trabaja en Barranquilla?**
 
-Sí. DDES trabaja desde su oficina en Barranquilla con cobertura nacional y ha hecho proyectos en Atlántico. Para una propuesta, envíe los planos arquitectónicos y la ubicación del lote por el formulario de contacto o por WhatsApp.
+Sí. Nuestros ingenieros estructurales trabajan en todo el país desde Barranquilla y han hecho proyectos en Atlántico. Envíe los planos arquitectónicos y la ubicación del lote para recibir una propuesta.
 
 **¿Tiembla en Barranquilla?**
 
@@ -3422,7 +3423,6 @@ DDES hace diseño estructural, revisión independiente, supervisión técnica e 
 - Ae / Ad: 0,06 / 0,03
 - Departamento: [Atlántico](https://ddes.co/amenaza-sismica-atlantico/)
 
-Vea nuestros servicios: [diseño estructural](https://ddes.co/servicio-diseno/), [revisión estructural independiente](https://ddes.co/servicio-revision/), [supervisión técnica independiente](https://ddes.co/servicio-supervision/), [interventoría de obras](https://ddes.co/servicio-interventoria/). ¿Tiene un proyecto allí? [Escríbanos por WhatsApp](https://wa.me/573242165189?text=Hola%2C%20tengo%20un%20proyecto%20en%20Soledad%20y%20quiero%20hablar%20con%20DDES.) y le responde un ingeniero.
 
 ## ¿Qué exige la NSR-10 para construir en Soledad?
 
@@ -3442,9 +3442,7 @@ Soledad está a orillas del río Magdalena. En lotes cercanos al río, el estudi
 
 Cerca del río el nivel freático suele estar alto. La cimentación y los sótanos deben diseñarse para él: subpresión, impermeabilización y procedimientos de excavación que el estudio geotécnico debe recomendar al constructor (A.1.3.2).
 
-## ¿Cuándo exige la Ley 1796 revisión y supervisión técnica en Soledad?
-
-La regla es la misma en todo el país: cuando el lote permite construir más de 2.000 m², sin importar el uso, la [Ley 1796 de 2016](https://ddes.co/ley/) exige revisión independiente de los diseños estructurales antes de la licencia y supervisión técnica independiente durante la obra. Las edificaciones de los grupos de uso III y IV, como colegios y hospitales, requieren supervisión técnica sin importar el área (A.1.3.9.1). Compruebe su caso en el [asistente de la Ley 1796](https://ddes.co/ley/).
+Si el lote permite construir más de 2.000 m², la [Ley 1796](https://ddes.co/ley/) exige además un revisor y un supervisor técnico independientes. [Compruebe su caso](https://ddes.co/planificador/).
 
 ## Servicios de DDES en Soledad
 
@@ -3485,7 +3483,7 @@ En amenaza sísmica baja, con Aa = 0,10 y Av = 0,10 según el Apéndice A-4 de l
 
 **¿DDES trabaja en Soledad?**
 
-Sí. DDES trabaja desde su oficina en Barranquilla con cobertura nacional y ha hecho proyectos en Atlántico. Para una propuesta, envíe los planos arquitectónicos y la ubicación del lote por el formulario de contacto o por WhatsApp.
+Sí. Nuestros ingenieros estructurales trabajan en todo el país desde Barranquilla y han hecho proyectos en Atlántico. Envíe los planos arquitectónicos y la ubicación del lote para recibir una propuesta.
 
 ## Otras ciudades
 
@@ -3520,7 +3518,6 @@ DDES hace diseño estructural, revisión independiente, supervisión técnica e 
 - Ae / Ad: 0,04 / 0,03
 - Departamento: [Atlántico](https://ddes.co/amenaza-sismica-atlantico/)
 
-Vea nuestros servicios: [diseño estructural](https://ddes.co/servicio-diseno/), [revisión estructural independiente](https://ddes.co/servicio-revision/), [supervisión técnica independiente](https://ddes.co/servicio-supervision/), [interventoría de obras](https://ddes.co/servicio-interventoria/). ¿Tiene un proyecto allí? [Escríbanos por WhatsApp](https://wa.me/573242165189?text=Hola%2C%20tengo%20un%20proyecto%20en%20Puerto%20Colombia%20y%20quiero%20hablar%20con%20DDES.) y le responde un ingeniero.
 
 ## ¿Qué exige la NSR-10 para construir en Puerto Colombia?
 
@@ -3540,9 +3537,7 @@ Frente al mar, lo que más desgasta una estructura no es el sismo sino la corros
 
 Que la mezcla cumpla la relación agua-cemento especificada, no solo la resistencia; que los separadores garanticen el recubrimiento de los planos, y que el curado sea completo. Son puntos que la supervisión técnica verifica antes de cada fundida.
 
-## ¿Cuándo exige la Ley 1796 revisión y supervisión técnica en Puerto Colombia?
-
-La regla es la misma en todo el país: cuando el lote permite construir más de 2.000 m², sin importar el uso, la [Ley 1796 de 2016](https://ddes.co/ley/) exige revisión independiente de los diseños estructurales antes de la licencia y supervisión técnica independiente durante la obra. Las edificaciones de los grupos de uso III y IV, como colegios y hospitales, requieren supervisión técnica sin importar el área (A.1.3.9.1). Compruebe su caso en el [asistente de la Ley 1796](https://ddes.co/ley/).
+Si el lote permite construir más de 2.000 m², la [Ley 1796](https://ddes.co/ley/) exige además un revisor y un supervisor técnico independientes. [Compruebe su caso](https://ddes.co/planificador/).
 
 ## Servicios de DDES en Puerto Colombia
 
@@ -3583,7 +3578,7 @@ En amenaza sísmica baja, con Aa = 0,10 y Av = 0,10 según el Apéndice A-4 de l
 
 **¿DDES trabaja en Puerto Colombia?**
 
-Sí. DDES trabaja desde su oficina en Barranquilla con cobertura nacional y ha hecho proyectos en Atlántico. Para una propuesta, envíe los planos arquitectónicos y la ubicación del lote por el formulario de contacto o por WhatsApp.
+Sí. Nuestros ingenieros estructurales trabajan en todo el país desde Barranquilla y han hecho proyectos en Atlántico. Envíe los planos arquitectónicos y la ubicación del lote para recibir una propuesta.
 
 ## Otras ciudades
 
@@ -3618,7 +3613,6 @@ DDES hace diseño estructural, revisión independiente, supervisión técnica e 
 - Ae / Ad: 0,06 / 0,03
 - Departamento: [Atlántico](https://ddes.co/amenaza-sismica-atlantico/)
 
-Vea nuestros servicios: [diseño estructural](https://ddes.co/servicio-diseno/), [revisión estructural independiente](https://ddes.co/servicio-revision/), [supervisión técnica independiente](https://ddes.co/servicio-supervision/), [interventoría de obras](https://ddes.co/servicio-interventoria/). ¿Tiene un proyecto allí? [Escríbanos por WhatsApp](https://wa.me/573242165189?text=Hola%2C%20tengo%20un%20proyecto%20en%20Malambo%20y%20quiero%20hablar%20con%20DDES.) y le responde un ingeniero.
 
 ## ¿Qué exige la NSR-10 para construir en Malambo?
 
@@ -3638,9 +3632,7 @@ En amenaza sísmica baja, las naves de estructura metálica con cubiertas livian
 
 Una bodega tiene pocas columnas con cargas grandes y losas de piso que reciben montacargas y estanterías. El estudio de suelos debe dar los asentamientos esperados y su variabilidad en el tiempo (A.1.3.2): una losa industrial que se asienta de forma desigual deja de servir aunque la estructura siga en pie.
 
-## ¿Cuándo exige la Ley 1796 revisión y supervisión técnica en Malambo?
-
-La regla es la misma en todo el país: cuando el lote permite construir más de 2.000 m², sin importar el uso, la [Ley 1796 de 2016](https://ddes.co/ley/) exige revisión independiente de los diseños estructurales antes de la licencia y supervisión técnica independiente durante la obra. Las edificaciones de los grupos de uso III y IV, como colegios y hospitales, requieren supervisión técnica sin importar el área (A.1.3.9.1). Compruebe su caso en el [asistente de la Ley 1796](https://ddes.co/ley/).
+Si el lote permite construir más de 2.000 m², la [Ley 1796](https://ddes.co/ley/) exige además un revisor y un supervisor técnico independientes. [Compruebe su caso](https://ddes.co/planificador/).
 
 ## Servicios de DDES en Malambo
 
@@ -3689,7 +3681,7 @@ En amenaza sísmica baja, con Aa = 0,10 y Av = 0,10 según el Apéndice A-4 de l
 
 **¿DDES trabaja en Malambo?**
 
-Sí. DDES trabaja desde su oficina en Barranquilla con cobertura nacional y ha hecho proyectos en Atlántico. Para una propuesta, envíe los planos arquitectónicos y la ubicación del lote por el formulario de contacto o por WhatsApp.
+Sí. Nuestros ingenieros estructurales trabajan en todo el país desde Barranquilla y han hecho proyectos en Atlántico. Envíe los planos arquitectónicos y la ubicación del lote para recibir una propuesta.
 
 ## Otras ciudades
 
@@ -3724,7 +3716,6 @@ DDES hace diseño estructural, revisión independiente, supervisión técnica e 
 - Ae / Ad: 0,05 / 0,03
 - Departamento: [Atlántico](https://ddes.co/amenaza-sismica-atlantico/)
 
-Vea nuestros servicios: [diseño estructural](https://ddes.co/servicio-diseno/), [revisión estructural independiente](https://ddes.co/servicio-revision/), [supervisión técnica independiente](https://ddes.co/servicio-supervision/), [interventoría de obras](https://ddes.co/servicio-interventoria/). ¿Tiene un proyecto allí? [Escríbanos por WhatsApp](https://wa.me/573242165189?text=Hola%2C%20tengo%20un%20proyecto%20en%20Galapa%20y%20quiero%20hablar%20con%20DDES.) y le responde un ingeniero.
 
 ## ¿Qué exige la NSR-10 para construir en Galapa?
 
@@ -3744,9 +3735,7 @@ Antes de construir revisamos los planos estructurales y el estudio de suelos; en
 
 Galapa tiene los mismos coeficientes de Barranquilla, Aa = 0,10 y Av = 0,10. Eso no exime del diseño sismo resistente: el grupo de uso y el perfil de suelo siguen definiendo las fuerzas, y en estructuras livianas el viento suele pesar más que el sismo.
 
-## ¿Cuándo exige la Ley 1796 revisión y supervisión técnica en Galapa?
-
-La regla es la misma en todo el país: cuando el lote permite construir más de 2.000 m², sin importar el uso, la [Ley 1796 de 2016](https://ddes.co/ley/) exige revisión independiente de los diseños estructurales antes de la licencia y supervisión técnica independiente durante la obra. Las edificaciones de los grupos de uso III y IV, como colegios y hospitales, requieren supervisión técnica sin importar el área (A.1.3.9.1). Compruebe su caso en el [asistente de la Ley 1796](https://ddes.co/ley/).
+Si el lote permite construir más de 2.000 m², la [Ley 1796](https://ddes.co/ley/) exige además un revisor y un supervisor técnico independientes. [Compruebe su caso](https://ddes.co/planificador/).
 
 ## Servicios de DDES en Galapa
 
@@ -3793,7 +3782,7 @@ En amenaza sísmica baja, con Aa = 0,10 y Av = 0,10 según el Apéndice A-4 de l
 
 **¿DDES trabaja en Galapa?**
 
-Sí. DDES trabaja desde su oficina en Barranquilla con cobertura nacional y ha hecho proyectos en Atlántico. Para una propuesta, envíe los planos arquitectónicos y la ubicación del lote por el formulario de contacto o por WhatsApp.
+Sí. Nuestros ingenieros estructurales trabajan en todo el país desde Barranquilla y han hecho proyectos en Atlántico. Envíe los planos arquitectónicos y la ubicación del lote para recibir una propuesta.
 
 ## Otras ciudades
 
@@ -3828,7 +3817,6 @@ DDES hace diseño estructural, revisión independiente, supervisión técnica e 
 - Ae / Ad: 0,05 / 0,03
 - Departamento: [Bolívar](https://ddes.co/amenaza-sismica-bolivar/)
 
-Vea nuestros servicios: [diseño estructural](https://ddes.co/servicio-diseno/), [revisión estructural independiente](https://ddes.co/servicio-revision/), [supervisión técnica independiente](https://ddes.co/servicio-supervision/), [interventoría de obras](https://ddes.co/servicio-interventoria/). ¿Tiene un proyecto allí? [Escríbanos por WhatsApp](https://wa.me/573242165189?text=Hola%2C%20tengo%20un%20proyecto%20en%20Cartagena%20y%20quiero%20hablar%20con%20DDES.) y le responde un ingeniero.
 
 ## ¿Qué exige la NSR-10 para construir en Cartagena?
 
@@ -3848,9 +3836,7 @@ En una ciudad rodeada de mar, el concreto expuesto a la humedad y a cloruros del
 
 Para edificaciones declaradas patrimonio histórico, donde haya restricciones severas para alcanzar la seguridad de una edificación nueva, la NSR-10 permite un nivel menor de seguridad sísmica, justificado por el ingeniero, aceptado por el propietario y protocolizado en notaría; no aplica a los grupos de uso III y IV (A.10.9.2.5). En esos casos se usan los movimientos de seguridad limitada, con el parámetro Ae, que en Cartagena vale 0,05 (A.10.3). Nunca se usan para diseñar edificaciones nuevas (A.10.3.1).
 
-## ¿Cuándo exige la Ley 1796 revisión y supervisión técnica en Cartagena?
-
-La regla es la misma en todo el país: cuando el lote permite construir más de 2.000 m², sin importar el uso, la [Ley 1796 de 2016](https://ddes.co/ley/) exige revisión independiente de los diseños estructurales antes de la licencia y supervisión técnica independiente durante la obra. Las edificaciones de los grupos de uso III y IV, como colegios y hospitales, requieren supervisión técnica sin importar el área (A.1.3.9.1). Compruebe su caso en el [asistente de la Ley 1796](https://ddes.co/ley/).
+Si el lote permite construir más de 2.000 m², la [Ley 1796](https://ddes.co/ley/) exige además un revisor y un supervisor técnico independientes. [Compruebe su caso](https://ddes.co/planificador/).
 
 ## Servicios de DDES en Cartagena
 
@@ -3891,7 +3877,7 @@ En amenaza sísmica baja, con Aa = 0,10 y Av = 0,10 según el Apéndice A-4 de l
 
 **¿DDES trabaja en Cartagena?**
 
-Sí. DDES trabaja desde su oficina en Barranquilla con cobertura nacional y ha hecho proyectos en Bolívar. Para una propuesta, envíe los planos arquitectónicos y la ubicación del lote por el formulario de contacto o por WhatsApp.
+Sí. Nuestros ingenieros estructurales trabajan en todo el país desde Barranquilla y han hecho proyectos en Bolívar. Envíe los planos arquitectónicos y la ubicación del lote para recibir una propuesta.
 
 ## Otras ciudades
 
@@ -3926,7 +3912,6 @@ DDES hace diseño estructural, revisión independiente, supervisión técnica e 
 - Ae / Ad: 0,10 / 0,04
 - Departamento: [Magdalena](https://ddes.co/amenaza-sismica-magdalena/)
 
-Vea nuestros servicios: [diseño estructural](https://ddes.co/servicio-diseno/), [revisión estructural independiente](https://ddes.co/servicio-revision/), [supervisión técnica independiente](https://ddes.co/servicio-supervision/), [interventoría de obras](https://ddes.co/servicio-interventoria/). ¿Tiene un proyecto allí? [Escríbanos por WhatsApp](https://wa.me/573242165189?text=Hola%2C%20tengo%20un%20proyecto%20en%20Santa%20Marta%20y%20quiero%20hablar%20con%20DDES.) y le responde un ingeniero.
 
 ## ¿Qué exige la NSR-10 para construir en Santa Marta?
 
@@ -3946,9 +3931,7 @@ Porque está en amenaza sísmica intermedia: Aa = 0,15, frente a 0,10 en Barranq
 
 Los coeficientes de sitio Fa y Fv de la NSR-10 no incluyen los efectos de ladera. Donde los haya, deben considerarse con la reglamentación del municipio o con estudios particulares del ingeniero geotecnista (A.2.4.5.7). En una ciudad rodeada de cerros, conviene pedirlo desde el estudio de suelos.
 
-## ¿Cuándo exige la Ley 1796 revisión y supervisión técnica en Santa Marta?
-
-La regla es la misma en todo el país: cuando el lote permite construir más de 2.000 m², sin importar el uso, la [Ley 1796 de 2016](https://ddes.co/ley/) exige revisión independiente de los diseños estructurales antes de la licencia y supervisión técnica independiente durante la obra. Las edificaciones de los grupos de uso III y IV, como colegios y hospitales, requieren supervisión técnica sin importar el área (A.1.3.9.1). Compruebe su caso en el [asistente de la Ley 1796](https://ddes.co/ley/).
+Si el lote permite construir más de 2.000 m², la [Ley 1796](https://ddes.co/ley/) exige además un revisor y un supervisor técnico independientes. [Compruebe su caso](https://ddes.co/planificador/).
 
 ## Servicios de DDES en Santa Marta
 
@@ -3989,7 +3972,7 @@ En amenaza sísmica intermedia, con Aa = 0,15 y Av = 0,10 según el Apéndice A-
 
 **¿DDES trabaja en Santa Marta?**
 
-Sí. DDES trabaja desde su oficina en Barranquilla con cobertura nacional. Para una propuesta, envíe los planos arquitectónicos y la ubicación del lote por el formulario de contacto o por WhatsApp.
+Sí. Nuestros ingenieros estructurales trabajan en todo el país desde Barranquilla. Envíe los planos arquitectónicos y la ubicación del lote para recibir una propuesta.
 
 ## Otras ciudades
 
@@ -4024,7 +4007,6 @@ DDES hace diseño estructural, revisión independiente, supervisión técnica e 
 - Ae / Ad: 0,07 / 0,04
 - Departamento: [Córdoba](https://ddes.co/amenaza-sismica-cordoba/)
 
-Vea nuestros servicios: [diseño estructural](https://ddes.co/servicio-diseno/), [revisión estructural independiente](https://ddes.co/servicio-revision/), [supervisión técnica independiente](https://ddes.co/servicio-supervision/), [interventoría de obras](https://ddes.co/servicio-interventoria/). ¿Tiene un proyecto allí? [Escríbanos por WhatsApp](https://wa.me/573242165189?text=Hola%2C%20tengo%20un%20proyecto%20en%20Monter%C3%ADa%20y%20quiero%20hablar%20con%20DDES.) y le responde un ingeniero.
 
 ## ¿Qué exige la NSR-10 para construir en Montería?
 
@@ -4044,9 +4026,7 @@ La NSR-10 trae dos valores. La tabla A.2.3-2, de capitales, da Av = 0,15; el Ap�
 
 Montería está a orillas del río Sinú. En lotes cercanos al río, el estudio de suelos debe buscar arcillas blandas y arenas sueltas saturadas, que llevan el perfil a tipo E o F (A.2.4), y establecer el nivel freático para diseñar la cimentación.
 
-## ¿Cuándo exige la Ley 1796 revisión y supervisión técnica en Montería?
-
-La regla es la misma en todo el país: cuando el lote permite construir más de 2.000 m², sin importar el uso, la [Ley 1796 de 2016](https://ddes.co/ley/) exige revisión independiente de los diseños estructurales antes de la licencia y supervisión técnica independiente durante la obra. Las edificaciones de los grupos de uso III y IV, como colegios y hospitales, requieren supervisión técnica sin importar el área (A.1.3.9.1). Compruebe su caso en el [asistente de la Ley 1796](https://ddes.co/ley/).
+Si el lote permite construir más de 2.000 m², la [Ley 1796](https://ddes.co/ley/) exige además un revisor y un supervisor técnico independientes. [Compruebe su caso](https://ddes.co/planificador/).
 
 ## Servicios de DDES en Montería
 
@@ -4087,7 +4067,7 @@ En amenaza sísmica intermedia, con Aa = 0,10 y Av = 0,20 según el Apéndice A-
 
 **¿DDES trabaja en Montería?**
 
-Sí. DDES trabaja desde su oficina en Barranquilla con cobertura nacional y ha hecho proyectos en Córdoba. Para una propuesta, envíe los planos arquitectónicos y la ubicación del lote por el formulario de contacto o por WhatsApp.
+Sí. Nuestros ingenieros estructurales trabajan en todo el país desde Barranquilla y han hecho proyectos en Córdoba. Envíe los planos arquitectónicos y la ubicación del lote para recibir una propuesta.
 
 ## Otras ciudades
 
@@ -4122,7 +4102,6 @@ DDES hace diseño estructural, revisión independiente, supervisión técnica e 
 - Ae / Ad: 0,07 / 0,04
 - Departamento: [Sucre](https://ddes.co/amenaza-sismica-sucre/)
 
-Vea nuestros servicios: [diseño estructural](https://ddes.co/servicio-diseno/), [revisión estructural independiente](https://ddes.co/servicio-revision/), [supervisión técnica independiente](https://ddes.co/servicio-supervision/), [interventoría de obras](https://ddes.co/servicio-interventoria/). ¿Tiene un proyecto allí? [Escríbanos por WhatsApp](https://wa.me/573242165189?text=Hola%2C%20tengo%20un%20proyecto%20en%20Sincelejo%20y%20quiero%20hablar%20con%20DDES.) y le responde un ingeniero.
 
 ## ¿Qué exige la NSR-10 para construir en Sincelejo?
 
@@ -4142,9 +4121,7 @@ Sincelejo está en amenaza intermedia por su coeficiente de velocidad, Av = 0,15
 
 Sincelejo no está sobre la costa, así que la clase de exposición del concreto la define el ambiente real de cada elemento, como la humedad o el contacto con el suelo, y no la brisa marina (C.4.2.1). Eso puede bajar las exigencias de la mezcla frente a una obra en la playa, pero el recubrimiento del concreto vaciado contra el suelo sigue siendo de 75 mm (C.7.7.1).
 
-## ¿Cuándo exige la Ley 1796 revisión y supervisión técnica en Sincelejo?
-
-La regla es la misma en todo el país: cuando el lote permite construir más de 2.000 m², sin importar el uso, la [Ley 1796 de 2016](https://ddes.co/ley/) exige revisión independiente de los diseños estructurales antes de la licencia y supervisión técnica independiente durante la obra. Las edificaciones de los grupos de uso III y IV, como colegios y hospitales, requieren supervisión técnica sin importar el área (A.1.3.9.1). Compruebe su caso en el [asistente de la Ley 1796](https://ddes.co/ley/).
+Si el lote permite construir más de 2.000 m², la [Ley 1796](https://ddes.co/ley/) exige además un revisor y un supervisor técnico independientes. [Compruebe su caso](https://ddes.co/planificador/).
 
 ## Servicios de DDES en Sincelejo
 
@@ -4185,7 +4162,7 @@ En amenaza sísmica intermedia, con Aa = 0,10 y Av = 0,15 según el Apéndice A-
 
 **¿DDES trabaja en Sincelejo?**
 
-Sí. DDES trabaja desde su oficina en Barranquilla con cobertura nacional y ha hecho proyectos en Sucre. Para una propuesta, envíe los planos arquitectónicos y la ubicación del lote por el formulario de contacto o por WhatsApp.
+Sí. Nuestros ingenieros estructurales trabajan en todo el país desde Barranquilla y han hecho proyectos en Sucre. Envíe los planos arquitectónicos y la ubicación del lote para recibir una propuesta.
 
 ## Otras ciudades
 
@@ -4220,7 +4197,6 @@ DDES hace diseño estructural, revisión independiente, supervisión técnica e 
 - Ae / Ad: 0,05 / 0,03
 - Departamento: [Cesar](https://ddes.co/amenaza-sismica-cesar/)
 
-Vea nuestros servicios: [diseño estructural](https://ddes.co/servicio-diseno/), [revisión estructural independiente](https://ddes.co/servicio-revision/), [supervisión técnica independiente](https://ddes.co/servicio-supervision/), [interventoría de obras](https://ddes.co/servicio-interventoria/). ¿Tiene un proyecto allí? [Escríbanos por WhatsApp](https://wa.me/573242165189?text=Hola%2C%20tengo%20un%20proyecto%20en%20Valledupar%20y%20quiero%20hablar%20con%20DDES.) y le responde un ingeniero.
 
 ## ¿Qué exige la NSR-10 para construir en Valledupar?
 
@@ -4240,9 +4216,7 @@ Valledupar tiene los mismos coeficientes de Barranquilla y Cartagena, Aa = 0,10 
 
 En clima cálido, la NSR-10 pide atención a los materiales, la producción, la colocación, la protección y el curado del concreto para evitar temperaturas excesivas o la evaporación del agua, que pueden afectar su resistencia (C.5.13). En obra eso significa vaciar en horas frescas, curar temprano y sin interrupciones, y controlar la temperatura de la mezcla.
 
-## ¿Cuándo exige la Ley 1796 revisión y supervisión técnica en Valledupar?
-
-La regla es la misma en todo el país: cuando el lote permite construir más de 2.000 m², sin importar el uso, la [Ley 1796 de 2016](https://ddes.co/ley/) exige revisión independiente de los diseños estructurales antes de la licencia y supervisión técnica independiente durante la obra. Las edificaciones de los grupos de uso III y IV, como colegios y hospitales, requieren supervisión técnica sin importar el área (A.1.3.9.1). Compruebe su caso en el [asistente de la Ley 1796](https://ddes.co/ley/).
+Si el lote permite construir más de 2.000 m², la [Ley 1796](https://ddes.co/ley/) exige además un revisor y un supervisor técnico independientes. [Compruebe su caso](https://ddes.co/planificador/).
 
 ## Servicios de DDES en Valledupar
 
@@ -4283,7 +4257,7 @@ En amenaza sísmica baja, con Aa = 0,10 y Av = 0,10 según el Apéndice A-4 de l
 
 **¿DDES trabaja en Valledupar?**
 
-Sí. DDES trabaja desde su oficina en Barranquilla con cobertura nacional. Para una propuesta, envíe los planos arquitectónicos y la ubicación del lote por el formulario de contacto o por WhatsApp.
+Sí. Nuestros ingenieros estructurales trabajan en todo el país desde Barranquilla. Envíe los planos arquitectónicos y la ubicación del lote para recibir una propuesta.
 
 ## Otras ciudades
 
@@ -4318,7 +4292,6 @@ DDES hace diseño estructural, revisión independiente, supervisión técnica e 
 - Ae / Ad: 0,07 / 0,04
 - Departamento: [La Guajira](https://ddes.co/amenaza-sismica-la-guajira/)
 
-Vea nuestros servicios: [diseño estructural](https://ddes.co/servicio-diseno/), [revisión estructural independiente](https://ddes.co/servicio-revision/), [supervisión técnica independiente](https://ddes.co/servicio-supervision/), [interventoría de obras](https://ddes.co/servicio-interventoria/). ¿Tiene un proyecto allí? [Escríbanos por WhatsApp](https://wa.me/573242165189?text=Hola%2C%20tengo%20un%20proyecto%20en%20Riohacha%20y%20quiero%20hablar%20con%20DDES.) y le responde un ingeniero.
 
 ## ¿Qué exige la NSR-10 para construir en Riohacha?
 
@@ -4338,9 +4311,7 @@ Amenaza sísmica intermedia por el coeficiente de velocidad (Aa = 0,10; Av = 0,1
 
 En la costa, la corrosión del refuerzo por cloruros es la causa más común de daño en estructuras de concreto de más de treinta años. Una ampliación o un cambio de uso obliga además a evaluar la vulnerabilidad sísmica de la edificación existente (A.10.1.3).
 
-## ¿Cuándo exige la Ley 1796 revisión y supervisión técnica en Riohacha?
-
-La regla es la misma en todo el país: cuando el lote permite construir más de 2.000 m², sin importar el uso, la [Ley 1796 de 2016](https://ddes.co/ley/) exige revisión independiente de los diseños estructurales antes de la licencia y supervisión técnica independiente durante la obra. Las edificaciones de los grupos de uso III y IV, como colegios y hospitales, requieren supervisión técnica sin importar el área (A.1.3.9.1). Compruebe su caso en el [asistente de la Ley 1796](https://ddes.co/ley/).
+Si el lote permite construir más de 2.000 m², la [Ley 1796](https://ddes.co/ley/) exige además un revisor y un supervisor técnico independientes. [Compruebe su caso](https://ddes.co/planificador/).
 
 ## Servicios de DDES en Riohacha
 
@@ -4381,7 +4352,7 @@ En amenaza sísmica intermedia, con Aa = 0,10 y Av = 0,15 según el Apéndice A-
 
 **¿DDES trabaja en Riohacha?**
 
-Sí. DDES trabaja desde su oficina en Barranquilla con cobertura nacional y ha hecho proyectos en La Guajira. Para una propuesta, envíe los planos arquitectónicos y la ubicación del lote por el formulario de contacto o por WhatsApp.
+Sí. Nuestros ingenieros estructurales trabajan en todo el país desde Barranquilla y han hecho proyectos en La Guajira. Envíe los planos arquitectónicos y la ubicación del lote para recibir una propuesta.
 
 ## Otras ciudades
 
@@ -4416,7 +4387,6 @@ DDES hace diseño estructural, revisión independiente, supervisión técnica e 
 - Ae / Ad: 0,15 / 0,06
 - Departamento: [Casanare](https://ddes.co/amenaza-sismica-casanare/)
 
-Vea nuestros servicios: [diseño estructural](https://ddes.co/servicio-diseno/), [revisión estructural independiente](https://ddes.co/servicio-revision/), [supervisión técnica independiente](https://ddes.co/servicio-supervision/), [interventoría de obras](https://ddes.co/servicio-interventoria/). ¿Tiene un proyecto allí? [Escríbanos por WhatsApp](https://wa.me/573242165189?text=Hola%2C%20tengo%20un%20proyecto%20en%20Yopal%20y%20quiero%20hablar%20con%20DDES.) y le responde un ingeniero.
 
 ## ¿Qué exige la NSR-10 para construir en Yopal?
 
@@ -4436,9 +4406,7 @@ Yopal tiene Aa = 0,30 y Av = 0,20: amenaza sísmica alta, con un coeficiente de 
 
 Más acero de confinamiento y secciones que controlen las derivas, que no pueden pasar del 1 % de la altura de piso en estructuras de concreto y acero (A.6.4.1). La supervisión técnica es obligatoria en los grupos de uso III y IV sin importar el área (A.1.3.9.1), y en el resto cuando el lote permite más de 2.000 m² (Ley 1796).
 
-## ¿Cuándo exige la Ley 1796 revisión y supervisión técnica en Yopal?
-
-La regla es la misma en todo el país: cuando el lote permite construir más de 2.000 m², sin importar el uso, la [Ley 1796 de 2016](https://ddes.co/ley/) exige revisión independiente de los diseños estructurales antes de la licencia y supervisión técnica independiente durante la obra. Las edificaciones de los grupos de uso III y IV, como colegios y hospitales, requieren supervisión técnica sin importar el área (A.1.3.9.1). Compruebe su caso en el [asistente de la Ley 1796](https://ddes.co/ley/).
+Si el lote permite construir más de 2.000 m², la [Ley 1796](https://ddes.co/ley/) exige además un revisor y un supervisor técnico independientes. [Compruebe su caso](https://ddes.co/planificador/).
 
 ## Servicios de DDES en Yopal
 
@@ -4479,7 +4447,7 @@ En amenaza sísmica alta, con Aa = 0,30 y Av = 0,20 según el Apéndice A-4 de l
 
 **¿DDES trabaja en Yopal?**
 
-Sí. DDES trabaja desde su oficina en Barranquilla con cobertura nacional y ha hecho proyectos en Casanare. Para una propuesta, envíe los planos arquitectónicos y la ubicación del lote por el formulario de contacto o por WhatsApp.
+Sí. Nuestros ingenieros estructurales trabajan en todo el país desde Barranquilla y han hecho proyectos en Casanare. Envíe los planos arquitectónicos y la ubicación del lote para recibir una propuesta.
 
 ## Otras ciudades
 
@@ -4514,7 +4482,6 @@ DDES hace diseño estructural, revisión independiente, supervisión técnica e 
 - Ae / Ad: 0,14 / 0,06
 - Departamento: [Casanare](https://ddes.co/amenaza-sismica-casanare/)
 
-Vea nuestros servicios: [diseño estructural](https://ddes.co/servicio-diseno/), [revisión estructural independiente](https://ddes.co/servicio-revision/), [supervisión técnica independiente](https://ddes.co/servicio-supervision/), [interventoría de obras](https://ddes.co/servicio-interventoria/). ¿Tiene un proyecto allí? [Escríbanos por WhatsApp](https://wa.me/573242165189?text=Hola%2C%20tengo%20un%20proyecto%20en%20Aguazul%20y%20quiero%20hablar%20con%20DDES.) y le responde un ingeniero.
 
 ## ¿Qué exige la NSR-10 para construir en Aguazul?
 
@@ -4538,9 +4505,7 @@ Aguazul tiene los mismos requisitos de diseño sísmico que Yopal, la capital de
 
 Para evaluar edificaciones existentes con seguridad limitada, la NSR-10 usa Ae, que en Aguazul vale 0,14 (A.10.3). Las edificaciones indispensables de los grupos de uso III y IV se revisan además para el umbral de daño con Ad = 0,06 (A.12.2).
 
-## ¿Cuándo exige la Ley 1796 revisión y supervisión técnica en Aguazul?
-
-La regla es la misma en todo el país: cuando el lote permite construir más de 2.000 m², sin importar el uso, la [Ley 1796 de 2016](https://ddes.co/ley/) exige revisión independiente de los diseños estructurales antes de la licencia y supervisión técnica independiente durante la obra. Las edificaciones de los grupos de uso III y IV, como colegios y hospitales, requieren supervisión técnica sin importar el área (A.1.3.9.1). Compruebe su caso en el [asistente de la Ley 1796](https://ddes.co/ley/).
+Si el lote permite construir más de 2.000 m², la [Ley 1796](https://ddes.co/ley/) exige además un revisor y un supervisor técnico independientes. [Compruebe su caso](https://ddes.co/planificador/).
 
 ## Servicios de DDES en Aguazul
 
@@ -4581,7 +4546,7 @@ En amenaza sísmica alta, con Aa = 0,30 y Av = 0,20 según el Apéndice A-4 de l
 
 **¿DDES trabaja en Aguazul?**
 
-Sí. DDES trabaja desde su oficina en Barranquilla con cobertura nacional y ha hecho proyectos en Casanare. Para una propuesta, envíe los planos arquitectónicos y la ubicación del lote por el formulario de contacto o por WhatsApp.
+Sí. Nuestros ingenieros estructurales trabajan en todo el país desde Barranquilla y han hecho proyectos en Casanare. Envíe los planos arquitectónicos y la ubicación del lote para recibir una propuesta.
 
 ## Otras ciudades
 
@@ -4616,7 +4581,6 @@ DDES hace diseño estructural, revisión independiente, supervisión técnica e 
 - Ae / Ad: 0,06 / 0,03
 - Departamento: [Casanare](https://ddes.co/amenaza-sismica-casanare/)
 
-Vea nuestros servicios: [diseño estructural](https://ddes.co/servicio-diseno/), [revisión estructural independiente](https://ddes.co/servicio-revision/), [supervisión técnica independiente](https://ddes.co/servicio-supervision/), [interventoría de obras](https://ddes.co/servicio-interventoria/). ¿Tiene un proyecto allí? [Escríbanos por WhatsApp](https://wa.me/573242165189?text=Hola%2C%20tengo%20un%20proyecto%20en%20Villanueva%20y%20quiero%20hablar%20con%20DDES.) y le responde un ingeniero.
 
 ## ¿Qué exige la NSR-10 para construir en Villanueva?
 
@@ -4640,9 +4604,7 @@ Villanueva está en amenaza intermedia, un escalón por debajo de Yopal, que est
 
 Para evaluar edificaciones existentes con seguridad limitada, la NSR-10 usa Ae, que en Villanueva vale 0,06 (A.10.3). Las edificaciones indispensables de los grupos de uso III y IV se revisan además para el umbral de daño con Ad = 0,03 (A.12.2).
 
-## ¿Cuándo exige la Ley 1796 revisión y supervisión técnica en Villanueva?
-
-La regla es la misma en todo el país: cuando el lote permite construir más de 2.000 m², sin importar el uso, la [Ley 1796 de 2016](https://ddes.co/ley/) exige revisión independiente de los diseños estructurales antes de la licencia y supervisión técnica independiente durante la obra. Las edificaciones de los grupos de uso III y IV, como colegios y hospitales, requieren supervisión técnica sin importar el área (A.1.3.9.1). Compruebe su caso en el [asistente de la Ley 1796](https://ddes.co/ley/).
+Si el lote permite construir más de 2.000 m², la [Ley 1796](https://ddes.co/ley/) exige además un revisor y un supervisor técnico independientes. [Compruebe su caso](https://ddes.co/planificador/).
 
 ## Servicios de DDES en Villanueva
 
@@ -4683,7 +4645,7 @@ En amenaza sísmica intermedia, con Aa = 0,20 y Av = 0,20 según el Apéndice A-
 
 **¿DDES trabaja en Villanueva?**
 
-Sí. DDES trabaja desde su oficina en Barranquilla con cobertura nacional y ha hecho proyectos en Casanare. Para una propuesta, envíe los planos arquitectónicos y la ubicación del lote por el formulario de contacto o por WhatsApp.
+Sí. Nuestros ingenieros estructurales trabajan en todo el país desde Barranquilla y han hecho proyectos en Casanare. Envíe los planos arquitectónicos y la ubicación del lote para recibir una propuesta.
 
 ## Otras ciudades
 
@@ -4718,7 +4680,6 @@ DDES hace diseño estructural, revisión independiente, supervisión técnica e 
 - Ae / Ad: 0,06 / 0,03
 - Departamento: [Casanare](https://ddes.co/amenaza-sismica-casanare/)
 
-Vea nuestros servicios: [diseño estructural](https://ddes.co/servicio-diseno/), [revisión estructural independiente](https://ddes.co/servicio-revision/), [supervisión técnica independiente](https://ddes.co/servicio-supervision/), [interventoría de obras](https://ddes.co/servicio-interventoria/). ¿Tiene un proyecto allí? [Escríbanos por WhatsApp](https://wa.me/573242165189?text=Hola%2C%20tengo%20un%20proyecto%20en%20Tauramena%20y%20quiero%20hablar%20con%20DDES.) y le responde un ingeniero.
 
 ## ¿Qué exige la NSR-10 para construir en Tauramena?
 
@@ -4742,9 +4703,7 @@ Tauramena está en amenaza intermedia, un escalón por debajo de Yopal, que est�
 
 Para evaluar edificaciones existentes con seguridad limitada, la NSR-10 usa Ae, que en Tauramena vale 0,06 (A.10.3). Las edificaciones indispensables de los grupos de uso III y IV se revisan además para el umbral de daño con Ad = 0,03 (A.12.2).
 
-## ¿Cuándo exige la Ley 1796 revisión y supervisión técnica en Tauramena?
-
-La regla es la misma en todo el país: cuando el lote permite construir más de 2.000 m², sin importar el uso, la [Ley 1796 de 2016](https://ddes.co/ley/) exige revisión independiente de los diseños estructurales antes de la licencia y supervisión técnica independiente durante la obra. Las edificaciones de los grupos de uso III y IV, como colegios y hospitales, requieren supervisión técnica sin importar el área (A.1.3.9.1). Compruebe su caso en el [asistente de la Ley 1796](https://ddes.co/ley/).
+Si el lote permite construir más de 2.000 m², la [Ley 1796](https://ddes.co/ley/) exige además un revisor y un supervisor técnico independientes. [Compruebe su caso](https://ddes.co/planificador/).
 
 ## Servicios de DDES en Tauramena
 
@@ -4785,7 +4744,7 @@ En amenaza sísmica intermedia, con Aa = 0,15 y Av = 0,20 según el Apéndice A-
 
 **¿DDES trabaja en Tauramena?**
 
-Sí. DDES trabaja desde su oficina en Barranquilla con cobertura nacional y ha hecho proyectos en Casanare. Para una propuesta, envíe los planos arquitectónicos y la ubicación del lote por el formulario de contacto o por WhatsApp.
+Sí. Nuestros ingenieros estructurales trabajan en todo el país desde Barranquilla y han hecho proyectos en Casanare. Envíe los planos arquitectónicos y la ubicación del lote para recibir una propuesta.
 
 ## Otras ciudades
 
@@ -4820,7 +4779,6 @@ DDES hace diseño estructural, revisión independiente, supervisión técnica e 
 - Ae / Ad: 0,11 / 0,05
 - Departamento: [Casanare](https://ddes.co/amenaza-sismica-casanare/)
 
-Vea nuestros servicios: [diseño estructural](https://ddes.co/servicio-diseno/), [revisión estructural independiente](https://ddes.co/servicio-revision/), [supervisión técnica independiente](https://ddes.co/servicio-supervision/), [interventoría de obras](https://ddes.co/servicio-interventoria/). ¿Tiene un proyecto allí? [Escríbanos por WhatsApp](https://wa.me/573242165189?text=Hola%2C%20tengo%20un%20proyecto%20en%20Monterrey%20y%20quiero%20hablar%20con%20DDES.) y le responde un ingeniero.
 
 ## ¿Qué exige la NSR-10 para construir en Monterrey?
 
@@ -4844,9 +4802,7 @@ Monterrey tiene los mismos requisitos de diseño sísmico que Yopal, la capital 
 
 Para evaluar edificaciones existentes con seguridad limitada, la NSR-10 usa Ae, que en Monterrey vale 0,11 (A.10.3). Las edificaciones indispensables de los grupos de uso III y IV se revisan además para el umbral de daño con Ad = 0,05 (A.12.2).
 
-## ¿Cuándo exige la Ley 1796 revisión y supervisión técnica en Monterrey?
-
-La regla es la misma en todo el país: cuando el lote permite construir más de 2.000 m², sin importar el uso, la [Ley 1796 de 2016](https://ddes.co/ley/) exige revisión independiente de los diseños estructurales antes de la licencia y supervisión técnica independiente durante la obra. Las edificaciones de los grupos de uso III y IV, como colegios y hospitales, requieren supervisión técnica sin importar el área (A.1.3.9.1). Compruebe su caso en el [asistente de la Ley 1796](https://ddes.co/ley/).
+Si el lote permite construir más de 2.000 m², la [Ley 1796](https://ddes.co/ley/) exige además un revisor y un supervisor técnico independientes. [Compruebe su caso](https://ddes.co/planificador/).
 
 ## Servicios de DDES en Monterrey
 
@@ -4887,7 +4843,7 @@ En amenaza sísmica alta, con Aa = 0,30 y Av = 0,25 según el Apéndice A-4 de l
 
 **¿DDES trabaja en Monterrey?**
 
-Sí. DDES trabaja desde su oficina en Barranquilla con cobertura nacional y ha hecho proyectos en Casanare. Para una propuesta, envíe los planos arquitectónicos y la ubicación del lote por el formulario de contacto o por WhatsApp.
+Sí. Nuestros ingenieros estructurales trabajan en todo el país desde Barranquilla y han hecho proyectos en Casanare. Envíe los planos arquitectónicos y la ubicación del lote para recibir una propuesta.
 
 ## Otras ciudades
 
@@ -4922,7 +4878,6 @@ DDES hace diseño estructural, revisión independiente, supervisión técnica e 
 - Ae / Ad: 0,04 / 0,02
 - Departamento: [Casanare](https://ddes.co/amenaza-sismica-casanare/)
 
-Vea nuestros servicios: [diseño estructural](https://ddes.co/servicio-diseno/), [revisión estructural independiente](https://ddes.co/servicio-revision/), [supervisión técnica independiente](https://ddes.co/servicio-supervision/), [interventoría de obras](https://ddes.co/servicio-interventoria/). ¿Tiene un proyecto allí? [Escríbanos por WhatsApp](https://wa.me/573242165189?text=Hola%2C%20tengo%20un%20proyecto%20en%20Paz%20de%20Ariporo%20y%20quiero%20hablar%20con%20DDES.) y le responde un ingeniero.
 
 ## ¿Qué exige la NSR-10 para construir en Paz de Ariporo?
 
@@ -4946,9 +4901,7 @@ Paz de Ariporo está en amenaza intermedia, un escalón por debajo de Yopal, que
 
 Para evaluar edificaciones existentes con seguridad limitada, la NSR-10 usa Ae, que en Paz de Ariporo vale 0,04 (A.10.3). Las edificaciones indispensables de los grupos de uso III y IV se revisan además para el umbral de daño con Ad = 0,02 (A.12.2).
 
-## ¿Cuándo exige la Ley 1796 revisión y supervisión técnica en Paz de Ariporo?
-
-La regla es la misma en todo el país: cuando el lote permite construir más de 2.000 m², sin importar el uso, la [Ley 1796 de 2016](https://ddes.co/ley/) exige revisión independiente de los diseños estructurales antes de la licencia y supervisión técnica independiente durante la obra. Las edificaciones de los grupos de uso III y IV, como colegios y hospitales, requieren supervisión técnica sin importar el área (A.1.3.9.1). Compruebe su caso en el [asistente de la Ley 1796](https://ddes.co/ley/).
+Si el lote permite construir más de 2.000 m², la [Ley 1796](https://ddes.co/ley/) exige además un revisor y un supervisor técnico independientes. [Compruebe su caso](https://ddes.co/planificador/).
 
 ## Servicios de DDES en Paz de Ariporo
 
@@ -4989,7 +4942,7 @@ En amenaza sísmica intermedia, con Aa = 0,05 y Av = 0,15 según el Apéndice A-
 
 **¿DDES trabaja en Paz de Ariporo?**
 
-Sí. DDES trabaja desde su oficina en Barranquilla con cobertura nacional y ha hecho proyectos en Casanare. Para una propuesta, envíe los planos arquitectónicos y la ubicación del lote por el formulario de contacto o por WhatsApp.
+Sí. Nuestros ingenieros estructurales trabajan en todo el país desde Barranquilla y han hecho proyectos en Casanare. Envíe los planos arquitectónicos y la ubicación del lote para recibir una propuesta.
 
 ## Otras ciudades
 
@@ -5017,14 +4970,13 @@ URL: https://ddes.co/ingenieria-estructural-bogota/
 
 Diseño estructural, revisión y supervisión técnica en zona de amenaza sísmica intermedia.
 
-DDES hace diseño estructural, revisión independiente, supervisión técnica e interventoría para proyectos en Bogotá, Bogotá D. C., bajo la NSR-10 y la Ley 1796 de 2016. Bogotá está en zona de amenaza sísmica intermedia, con Aa = 0,15 y Av = 0,20. DDES trabaja desde Barranquilla con cobertura nacional.
+DDES hace diseño estructural, revisión independiente, supervisión técnica e interventoría para proyectos en Bogotá, bajo la NSR-10 y la Ley 1796 de 2016. Bogotá está en zona de amenaza sísmica intermedia, con Aa = 0,15 y Av = 0,20. DDES trabaja desde Barranquilla con cobertura nacional.
 
 - Amenaza sísmica: Intermedia
 - Aa / Av: 0,15 / 0,20
 - Ae / Ad: 0,13 / 0,06
 - Departamento: [Bogotá D. C.](https://ddes.co/amenaza-sismica-bogota/)
 
-Vea nuestros servicios: [diseño estructural](https://ddes.co/servicio-diseno/), [revisión estructural independiente](https://ddes.co/servicio-revision/), [supervisión técnica independiente](https://ddes.co/servicio-supervision/), [interventoría de obras](https://ddes.co/servicio-interventoria/). ¿Tiene un proyecto allí? [Escríbanos por WhatsApp](https://wa.me/573242165189?text=Hola%2C%20tengo%20un%20proyecto%20en%20Bogot%C3%A1%20y%20quiero%20hablar%20con%20DDES.) y le responde un ingeniero.
 
 ## ¿Qué exige la NSR-10 para construir en Bogotá?
 
@@ -5038,15 +4990,13 @@ Bogotá adoptó su microzonificación sísmica por el Decreto 523 de 2010. Donde
 
 ## ¿Cómo se compara con Barranquilla?
 
-El coeficiente de aceleración de Bogotá, Aa = 0,15, es una vez y media de Barranquilla (Aa = 0,10). Barranquilla está en amenaza baja y Bogotá en amenaza intermedia: en concreto reforzado, Bogotá ya no admite la disipación mínima (DMI) y exige al menos capacidad moderada (DMO).
+El coeficiente de aceleración de Bogotá, Aa = 0,15, es una vez y media el de Barranquilla (Aa = 0,10). Barranquilla está en amenaza baja y Bogotá en amenaza intermedia: en concreto reforzado, Bogotá ya no admite la disipación mínima (DMI) y exige al menos capacidad moderada (DMO).
 
 ## ¿Qué valores usa la NSR-10 para edificaciones existentes e indispensables?
 
 Para evaluar edificaciones existentes con seguridad limitada, la NSR-10 usa Ae, que en Bogotá vale 0,13 (A.10.3). Las edificaciones indispensables de los grupos de uso III y IV se revisan además para el umbral de daño con Ad = 0,06 (A.12.2).
 
-## ¿Cuándo exige la Ley 1796 revisión y supervisión técnica en Bogotá?
-
-La regla es la misma en todo el país: cuando el lote permite construir más de 2.000 m², sin importar el uso, la [Ley 1796 de 2016](https://ddes.co/ley/) exige revisión independiente de los diseños estructurales antes de la licencia y supervisión técnica independiente durante la obra. Las edificaciones de los grupos de uso III y IV, como colegios y hospitales, requieren supervisión técnica sin importar el área (A.1.3.9.1). Compruebe su caso en el [asistente de la Ley 1796](https://ddes.co/ley/).
+Si el lote permite construir más de 2.000 m², la [Ley 1796](https://ddes.co/ley/) exige además un revisor y un supervisor técnico independientes. [Compruebe su caso](https://ddes.co/planificador/).
 
 ## Servicios de DDES en Bogotá
 
@@ -5087,7 +5037,7 @@ En amenaza sísmica intermedia, con Aa = 0,15 y Av = 0,20 según el Apéndice A-
 
 **¿DDES trabaja en Bogotá?**
 
-Sí. DDES trabaja desde su oficina en Barranquilla con cobertura nacional. Para una propuesta, envíe los planos arquitectónicos y la ubicación del lote por el formulario de contacto o por WhatsApp.
+Sí. Nuestros ingenieros estructurales trabajan en todo el país desde Barranquilla. Envíe los planos arquitectónicos y la ubicación del lote para recibir una propuesta.
 
 ## Otras ciudades
 
@@ -5122,7 +5072,6 @@ DDES hace diseño estructural, revisión independiente, supervisión técnica e 
 - Ae / Ad: 0,13 / 0,07
 - Departamento: [Antioquia](https://ddes.co/amenaza-sismica-antioquia/)
 
-Vea nuestros servicios: [diseño estructural](https://ddes.co/servicio-diseno/), [revisión estructural independiente](https://ddes.co/servicio-revision/), [supervisión técnica independiente](https://ddes.co/servicio-supervision/), [interventoría de obras](https://ddes.co/servicio-interventoria/). ¿Tiene un proyecto allí? [Escríbanos por WhatsApp](https://wa.me/573242165189?text=Hola%2C%20tengo%20un%20proyecto%20en%20Medell%C3%ADn%20y%20quiero%20hablar%20con%20DDES.) y le responde un ingeniero.
 
 ## ¿Qué exige la NSR-10 para construir en Medellín?
 
@@ -5140,15 +5089,13 @@ El Área Metropolitana del Valle de Aburrá, con sus diez municipios, armonizó 
 
 ## ¿Cómo se compara con Barranquilla?
 
-El coeficiente de aceleración de Medellín, Aa = 0,15, es una vez y media de Barranquilla (Aa = 0,10). Barranquilla está en amenaza baja y Medellín en amenaza intermedia: en concreto reforzado, Medellín ya no admite la disipación mínima (DMI) y exige al menos capacidad moderada (DMO).
+El coeficiente de aceleración de Medellín, Aa = 0,15, es una vez y media el de Barranquilla (Aa = 0,10). Barranquilla está en amenaza baja y Medellín en amenaza intermedia: en concreto reforzado, Medellín ya no admite la disipación mínima (DMI) y exige al menos capacidad moderada (DMO).
 
 ## ¿Qué valores usa la NSR-10 para edificaciones existentes e indispensables?
 
 Para evaluar edificaciones existentes con seguridad limitada, la NSR-10 usa Ae, que en Medellín vale 0,13 (A.10.3). Las edificaciones indispensables de los grupos de uso III y IV se revisan además para el umbral de daño con Ad = 0,07 (A.12.2).
 
-## ¿Cuándo exige la Ley 1796 revisión y supervisión técnica en Medellín?
-
-La regla es la misma en todo el país: cuando el lote permite construir más de 2.000 m², sin importar el uso, la [Ley 1796 de 2016](https://ddes.co/ley/) exige revisión independiente de los diseños estructurales antes de la licencia y supervisión técnica independiente durante la obra. Las edificaciones de los grupos de uso III y IV, como colegios y hospitales, requieren supervisión técnica sin importar el área (A.1.3.9.1). Compruebe su caso en el [asistente de la Ley 1796](https://ddes.co/ley/).
+Si el lote permite construir más de 2.000 m², la [Ley 1796](https://ddes.co/ley/) exige además un revisor y un supervisor técnico independientes. [Compruebe su caso](https://ddes.co/planificador/).
 
 ## Servicios de DDES en Medellín
 
@@ -5189,7 +5136,7 @@ En amenaza sísmica intermedia, con Aa = 0,15 y Av = 0,20 según el Apéndice A-
 
 **¿DDES trabaja en Medellín?**
 
-Sí. DDES trabaja desde su oficina en Barranquilla con cobertura nacional. Para una propuesta, envíe los planos arquitectónicos y la ubicación del lote por el formulario de contacto o por WhatsApp.
+Sí. Nuestros ingenieros estructurales trabajan en todo el país desde Barranquilla. Envíe los planos arquitectónicos y la ubicación del lote para recibir una propuesta.
 
 ## Otras ciudades
 
@@ -5224,7 +5171,6 @@ DDES hace diseño estructural, revisión independiente, supervisión técnica e 
 - Ae / Ad: 0,15 / 0,09
 - Departamento: [Valle del Cauca](https://ddes.co/amenaza-sismica-valle-del-cauca/)
 
-Vea nuestros servicios: [diseño estructural](https://ddes.co/servicio-diseno/), [revisión estructural independiente](https://ddes.co/servicio-revision/), [supervisión técnica independiente](https://ddes.co/servicio-supervision/), [interventoría de obras](https://ddes.co/servicio-interventoria/). ¿Tiene un proyecto allí? [Escríbanos por WhatsApp](https://wa.me/573242165189?text=Hola%2C%20tengo%20un%20proyecto%20en%20Cali%20y%20quiero%20hablar%20con%20DDES.) y le responde un ingeniero.
 
 ## ¿Qué exige la NSR-10 para construir en Cali?
 
@@ -5242,15 +5188,13 @@ Cali adoptó su [microzonificación sísmica](https://www.cali.gov.co/publicacio
 
 ## ¿Cómo se compara con Barranquilla?
 
-El coeficiente de aceleración de Cali, Aa = 0,25, es dos veces y media de Barranquilla (Aa = 0,10). Barranquilla está en amenaza baja y Cali en amenaza alta: en concreto reforzado, un diseño de Barranquilla con disipación mínima (DMI) no sirve en Cali, que exige capacidad especial de disipación de energía (DES) y un control estricto de las derivas.
+El coeficiente de aceleración de Cali, Aa = 0,25, es dos veces y media el de Barranquilla (Aa = 0,10). Barranquilla está en amenaza baja y Cali en amenaza alta: en concreto reforzado, un diseño de Barranquilla con disipación mínima (DMI) no sirve en Cali, que exige capacidad especial de disipación de energía (DES) y un control estricto de las derivas.
 
 ## ¿Qué valores usa la NSR-10 para edificaciones existentes e indispensables?
 
 Para evaluar edificaciones existentes con seguridad limitada, la NSR-10 usa Ae, que en Cali vale 0,15 (A.10.3). Las edificaciones indispensables de los grupos de uso III y IV se revisan además para el umbral de daño con Ad = 0,09 (A.12.2).
 
-## ¿Cuándo exige la Ley 1796 revisión y supervisión técnica en Cali?
-
-La regla es la misma en todo el país: cuando el lote permite construir más de 2.000 m², sin importar el uso, la [Ley 1796 de 2016](https://ddes.co/ley/) exige revisión independiente de los diseños estructurales antes de la licencia y supervisión técnica independiente durante la obra. Las edificaciones de los grupos de uso III y IV, como colegios y hospitales, requieren supervisión técnica sin importar el área (A.1.3.9.1). Compruebe su caso en el [asistente de la Ley 1796](https://ddes.co/ley/).
+Si el lote permite construir más de 2.000 m², la [Ley 1796](https://ddes.co/ley/) exige además un revisor y un supervisor técnico independientes. [Compruebe su caso](https://ddes.co/planificador/).
 
 ## Servicios de DDES en Cali
 
@@ -5291,7 +5235,7 @@ En amenaza sísmica alta, con Aa = 0,25 y Av = 0,25 según el Apéndice A-4 de l
 
 **¿DDES trabaja en Cali?**
 
-Sí. DDES trabaja desde su oficina en Barranquilla con cobertura nacional. Para una propuesta, envíe los planos arquitectónicos y la ubicación del lote por el formulario de contacto o por WhatsApp.
+Sí. Nuestros ingenieros estructurales trabajan en todo el país desde Barranquilla. Envíe los planos arquitectónicos y la ubicación del lote para recibir una propuesta.
 
 ## Otras ciudades
 
@@ -5326,7 +5270,6 @@ DDES hace diseño estructural, revisión independiente, supervisión técnica e 
 - Ae / Ad: 0,15 / 0,09
 - Departamento: [Santander](https://ddes.co/amenaza-sismica-santander/)
 
-Vea nuestros servicios: [diseño estructural](https://ddes.co/servicio-diseno/), [revisión estructural independiente](https://ddes.co/servicio-revision/), [supervisión técnica independiente](https://ddes.co/servicio-supervision/), [interventoría de obras](https://ddes.co/servicio-interventoria/). ¿Tiene un proyecto allí? [Escríbanos por WhatsApp](https://wa.me/573242165189?text=Hola%2C%20tengo%20un%20proyecto%20en%20Bucaramanga%20y%20quiero%20hablar%20con%20DDES.) y le responde un ingeniero.
 
 ## ¿Qué exige la NSR-10 para construir en Bucaramanga?
 
@@ -5344,15 +5287,13 @@ Por el [nido sísmico de Bucaramanga](https://www2.sgc.gov.co/Noticias/Paginas/Q
 
 ## ¿Cómo se compara con Barranquilla?
 
-El coeficiente de aceleración de Bucaramanga, Aa = 0,25, es dos veces y media de Barranquilla (Aa = 0,10). Barranquilla está en amenaza baja y Bucaramanga en amenaza alta: en concreto reforzado, un diseño de Barranquilla con disipación mínima (DMI) no sirve en Bucaramanga, que exige capacidad especial de disipación de energía (DES) y un control estricto de las derivas.
+El coeficiente de aceleración de Bucaramanga, Aa = 0,25, es dos veces y media el de Barranquilla (Aa = 0,10). Barranquilla está en amenaza baja y Bucaramanga en amenaza alta: en concreto reforzado, un diseño de Barranquilla con disipación mínima (DMI) no sirve en Bucaramanga, que exige capacidad especial de disipación de energía (DES) y un control estricto de las derivas.
 
 ## ¿Qué valores usa la NSR-10 para edificaciones existentes e indispensables?
 
 Para evaluar edificaciones existentes con seguridad limitada, la NSR-10 usa Ae, que en Bucaramanga vale 0,15 (A.10.3). Las edificaciones indispensables de los grupos de uso III y IV se revisan además para el umbral de daño con Ad = 0,09 (A.12.2).
 
-## ¿Cuándo exige la Ley 1796 revisión y supervisión técnica en Bucaramanga?
-
-La regla es la misma en todo el país: cuando el lote permite construir más de 2.000 m², sin importar el uso, la [Ley 1796 de 2016](https://ddes.co/ley/) exige revisión independiente de los diseños estructurales antes de la licencia y supervisión técnica independiente durante la obra. Las edificaciones de los grupos de uso III y IV, como colegios y hospitales, requieren supervisión técnica sin importar el área (A.1.3.9.1). Compruebe su caso en el [asistente de la Ley 1796](https://ddes.co/ley/).
+Si el lote permite construir más de 2.000 m², la [Ley 1796](https://ddes.co/ley/) exige además un revisor y un supervisor técnico independientes. [Compruebe su caso](https://ddes.co/planificador/).
 
 ## Servicios de DDES en Bucaramanga
 
@@ -5393,7 +5334,7 @@ En amenaza sísmica alta, con Aa = 0,25 y Av = 0,25 según el Apéndice A-4 de l
 
 **¿DDES trabaja en Bucaramanga?**
 
-Sí. DDES trabaja desde su oficina en Barranquilla con cobertura nacional. Para una propuesta, envíe los planos arquitectónicos y la ubicación del lote por el formulario de contacto o por WhatsApp.
+Sí. Nuestros ingenieros estructurales trabajan en todo el país desde Barranquilla. Envíe los planos arquitectónicos y la ubicación del lote para recibir una propuesta.
 
 ## Otras ciudades
 
@@ -5428,7 +5369,6 @@ DDES hace diseño estructural, revisión independiente, supervisión técnica e 
 - Ae / Ad: 0,25 / 0,10
 - Departamento: [Norte de Santander](https://ddes.co/amenaza-sismica-norte-de-santander/)
 
-Vea nuestros servicios: [diseño estructural](https://ddes.co/servicio-diseno/), [revisión estructural independiente](https://ddes.co/servicio-revision/), [supervisión técnica independiente](https://ddes.co/servicio-supervision/), [interventoría de obras](https://ddes.co/servicio-interventoria/). ¿Tiene un proyecto allí? [Escríbanos por WhatsApp](https://wa.me/573242165189?text=Hola%2C%20tengo%20un%20proyecto%20en%20C%C3%BAcuta%20y%20quiero%20hablar%20con%20DDES.) y le responde un ingeniero.
 
 ## ¿Qué exige la NSR-10 para construir en Cúcuta?
 
@@ -5448,15 +5388,13 @@ El 18 de mayo de 1875, un sismo de magnitud 6,8 [destruyó la mayoría de las co
 
 ## ¿Cómo se compara con Barranquilla?
 
-El coeficiente de aceleración de Cúcuta, Aa = 0,35, es tres veces y media de Barranquilla (Aa = 0,10). Barranquilla está en amenaza baja y Cúcuta en amenaza alta: en concreto reforzado, un diseño de Barranquilla con disipación mínima (DMI) no sirve en Cúcuta, que exige capacidad especial de disipación de energía (DES) y un control estricto de las derivas.
+El coeficiente de aceleración de Cúcuta, Aa = 0,35, es tres veces y media el de Barranquilla (Aa = 0,10). Barranquilla está en amenaza baja y Cúcuta en amenaza alta: en concreto reforzado, un diseño de Barranquilla con disipación mínima (DMI) no sirve en Cúcuta, que exige capacidad especial de disipación de energía (DES) y un control estricto de las derivas.
 
 ## ¿Qué valores usa la NSR-10 para edificaciones existentes e indispensables?
 
 Para evaluar edificaciones existentes con seguridad limitada, la NSR-10 usa Ae, que en Cúcuta vale 0,25 (A.10.3). Las edificaciones indispensables de los grupos de uso III y IV se revisan además para el umbral de daño con Ad = 0,10 (A.12.2).
 
-## ¿Cuándo exige la Ley 1796 revisión y supervisión técnica en Cúcuta?
-
-La regla es la misma en todo el país: cuando el lote permite construir más de 2.000 m², sin importar el uso, la [Ley 1796 de 2016](https://ddes.co/ley/) exige revisión independiente de los diseños estructurales antes de la licencia y supervisión técnica independiente durante la obra. Las edificaciones de los grupos de uso III y IV, como colegios y hospitales, requieren supervisión técnica sin importar el área (A.1.3.9.1). Compruebe su caso en el [asistente de la Ley 1796](https://ddes.co/ley/).
+Si el lote permite construir más de 2.000 m², la [Ley 1796](https://ddes.co/ley/) exige además un revisor y un supervisor técnico independientes. [Compruebe su caso](https://ddes.co/planificador/).
 
 ## Servicios de DDES en Cúcuta
 
@@ -5497,7 +5435,7 @@ En amenaza sísmica alta, con Aa = 0,35 y Av = 0,25 según el Apéndice A-4 de l
 
 **¿DDES trabaja en Cúcuta?**
 
-Sí. DDES trabaja desde su oficina en Barranquilla con cobertura nacional. Para una propuesta, envíe los planos arquitectónicos y la ubicación del lote por el formulario de contacto o por WhatsApp.
+Sí. Nuestros ingenieros estructurales trabajan en todo el país desde Barranquilla. Envíe los planos arquitectónicos y la ubicación del lote para recibir una propuesta.
 
 ## Otras ciudades
 
@@ -5532,7 +5470,6 @@ DDES hace diseño estructural, revisión independiente, supervisión técnica e 
 - Ae / Ad: 0,20 / 0,07
 - Departamento: [Meta](https://ddes.co/amenaza-sismica-meta/)
 
-Vea nuestros servicios: [diseño estructural](https://ddes.co/servicio-diseno/), [revisión estructural independiente](https://ddes.co/servicio-revision/), [supervisión técnica independiente](https://ddes.co/servicio-supervision/), [interventoría de obras](https://ddes.co/servicio-interventoria/). ¿Tiene un proyecto allí? [Escríbanos por WhatsApp](https://wa.me/573242165189?text=Hola%2C%20tengo%20un%20proyecto%20en%20Villavicencio%20y%20quiero%20hablar%20con%20DDES.) y le responde un ingeniero.
 
 ## ¿Qué exige la NSR-10 para construir en Villavicencio?
 
@@ -5552,15 +5489,13 @@ Buena parte del área urbana está sobre un gran abanico aluvial, delimitado y c
 
 ## ¿Cómo se compara con Barranquilla?
 
-El coeficiente de aceleración de Villavicencio, Aa = 0,25, es dos veces y media de Barranquilla (Aa = 0,10). Barranquilla está en amenaza baja y Villavicencio en amenaza alta: en concreto reforzado, un diseño de Barranquilla con disipación mínima (DMI) no sirve en Villavicencio, que exige capacidad especial de disipación de energía (DES) y un control estricto de las derivas.
+El coeficiente de aceleración de Villavicencio, Aa = 0,25, es dos veces y media el de Barranquilla (Aa = 0,10). Barranquilla está en amenaza baja y Villavicencio en amenaza alta: en concreto reforzado, un diseño de Barranquilla con disipación mínima (DMI) no sirve en Villavicencio, que exige capacidad especial de disipación de energía (DES) y un control estricto de las derivas.
 
 ## ¿Qué valores usa la NSR-10 para edificaciones existentes e indispensables?
 
 Para evaluar edificaciones existentes con seguridad limitada, la NSR-10 usa Ae, que en Villavicencio vale 0,20 (A.10.3). Las edificaciones indispensables de los grupos de uso III y IV se revisan además para el umbral de daño con Ad = 0,07 (A.12.2).
 
-## ¿Cuándo exige la Ley 1796 revisión y supervisión técnica en Villavicencio?
-
-La regla es la misma en todo el país: cuando el lote permite construir más de 2.000 m², sin importar el uso, la [Ley 1796 de 2016](https://ddes.co/ley/) exige revisión independiente de los diseños estructurales antes de la licencia y supervisión técnica independiente durante la obra. Las edificaciones de los grupos de uso III y IV, como colegios y hospitales, requieren supervisión técnica sin importar el área (A.1.3.9.1). Compruebe su caso en el [asistente de la Ley 1796](https://ddes.co/ley/).
+Si el lote permite construir más de 2.000 m², la [Ley 1796](https://ddes.co/ley/) exige además un revisor y un supervisor técnico independientes. [Compruebe su caso](https://ddes.co/planificador/).
 
 ## Servicios de DDES en Villavicencio
 
@@ -5601,7 +5536,7 @@ En amenaza sísmica alta, con Aa = 0,25 y Av = 0,30 según el Apéndice A-4 de l
 
 **¿DDES trabaja en Villavicencio?**
 
-Sí. DDES trabaja desde su oficina en Barranquilla con cobertura nacional. Para una propuesta, envíe los planos arquitectónicos y la ubicación del lote por el formulario de contacto o por WhatsApp.
+Sí. Nuestros ingenieros estructurales trabajan en todo el país desde Barranquilla. Envíe los planos arquitectónicos y la ubicación del lote para recibir una propuesta.
 
 ## Otras ciudades
 
@@ -5636,7 +5571,6 @@ DDES hace diseño estructural, revisión independiente, supervisión técnica e 
 - Ae / Ad: 0,15 / 0,08
 - Departamento: [Tolima](https://ddes.co/amenaza-sismica-tolima/)
 
-Vea nuestros servicios: [diseño estructural](https://ddes.co/servicio-diseno/), [revisión estructural independiente](https://ddes.co/servicio-revision/), [supervisión técnica independiente](https://ddes.co/servicio-supervision/), [interventoría de obras](https://ddes.co/servicio-interventoria/). ¿Tiene un proyecto allí? [Escríbanos por WhatsApp](https://wa.me/573242165189?text=Hola%2C%20tengo%20un%20proyecto%20en%20Ibagu%C3%A9%20y%20quiero%20hablar%20con%20DDES.) y le responde un ingeniero.
 
 ## ¿Qué exige la NSR-10 para construir en Ibagué?
 
@@ -5660,9 +5594,7 @@ El coeficiente de aceleración de Ibagué, Aa = 0,20, es el doble del de Barranq
 
 Para evaluar edificaciones existentes con seguridad limitada, la NSR-10 usa Ae, que en Ibagué vale 0,15 (A.10.3). Las edificaciones indispensables de los grupos de uso III y IV se revisan además para el umbral de daño con Ad = 0,08 (A.12.2).
 
-## ¿Cuándo exige la Ley 1796 revisión y supervisión técnica en Ibagué?
-
-La regla es la misma en todo el país: cuando el lote permite construir más de 2.000 m², sin importar el uso, la [Ley 1796 de 2016](https://ddes.co/ley/) exige revisión independiente de los diseños estructurales antes de la licencia y supervisión técnica independiente durante la obra. Las edificaciones de los grupos de uso III y IV, como colegios y hospitales, requieren supervisión técnica sin importar el área (A.1.3.9.1). Compruebe su caso en el [asistente de la Ley 1796](https://ddes.co/ley/).
+Si el lote permite construir más de 2.000 m², la [Ley 1796](https://ddes.co/ley/) exige además un revisor y un supervisor técnico independientes. [Compruebe su caso](https://ddes.co/planificador/).
 
 ## Servicios de DDES en Ibagué
 
@@ -5703,7 +5635,7 @@ En amenaza sísmica intermedia, con Aa = 0,20 y Av = 0,20 según el Apéndice A-
 
 **¿DDES trabaja en Ibagué?**
 
-Sí. DDES trabaja desde su oficina en Barranquilla con cobertura nacional. Para una propuesta, envíe los planos arquitectónicos y la ubicación del lote por el formulario de contacto o por WhatsApp.
+Sí. Nuestros ingenieros estructurales trabajan en todo el país desde Barranquilla. Envíe los planos arquitectónicos y la ubicación del lote para recibir una propuesta.
 
 ## Otras ciudades
 
@@ -5738,7 +5670,6 @@ DDES hace diseño estructural, revisión independiente, supervisión técnica e 
 - Ae / Ad: 0,20 / 0,10
 - Departamento: [Risaralda](https://ddes.co/amenaza-sismica-risaralda/)
 
-Vea nuestros servicios: [diseño estructural](https://ddes.co/servicio-diseno/), [revisión estructural independiente](https://ddes.co/servicio-revision/), [supervisión técnica independiente](https://ddes.co/servicio-supervision/), [interventoría de obras](https://ddes.co/servicio-interventoria/). ¿Tiene un proyecto allí? [Escríbanos por WhatsApp](https://wa.me/573242165189?text=Hola%2C%20tengo%20un%20proyecto%20en%20Pereira%20y%20quiero%20hablar%20con%20DDES.) y le responde un ingeniero.
 
 ## ¿Qué exige la NSR-10 para construir en Pereira?
 
@@ -5756,15 +5687,13 @@ Que haber resistido el sismo de 1999 no era una garantía. El terremoto del 10 d
 
 ## ¿Cómo se compara con Barranquilla?
 
-El coeficiente de aceleración de Pereira, Aa = 0,25, es dos veces y media de Barranquilla (Aa = 0,10). Barranquilla está en amenaza baja y Pereira en amenaza alta: en concreto reforzado, un diseño de Barranquilla con disipación mínima (DMI) no sirve en Pereira, que exige capacidad especial de disipación de energía (DES) y un control estricto de las derivas.
+El coeficiente de aceleración de Pereira, Aa = 0,25, es dos veces y media el de Barranquilla (Aa = 0,10). Barranquilla está en amenaza baja y Pereira en amenaza alta: en concreto reforzado, un diseño de Barranquilla con disipación mínima (DMI) no sirve en Pereira, que exige capacidad especial de disipación de energía (DES) y un control estricto de las derivas.
 
 ## ¿Qué valores usa la NSR-10 para edificaciones existentes e indispensables?
 
 Para evaluar edificaciones existentes con seguridad limitada, la NSR-10 usa Ae, que en Pereira vale 0,20 (A.10.3). Las edificaciones indispensables de los grupos de uso III y IV se revisan además para el umbral de daño con Ad = 0,10 (A.12.2).
 
-## ¿Cuándo exige la Ley 1796 revisión y supervisión técnica en Pereira?
-
-La regla es la misma en todo el país: cuando el lote permite construir más de 2.000 m², sin importar el uso, la [Ley 1796 de 2016](https://ddes.co/ley/) exige revisión independiente de los diseños estructurales antes de la licencia y supervisión técnica independiente durante la obra. Las edificaciones de los grupos de uso III y IV, como colegios y hospitales, requieren supervisión técnica sin importar el área (A.1.3.9.1). Compruebe su caso en el [asistente de la Ley 1796](https://ddes.co/ley/).
+Si el lote permite construir más de 2.000 m², la [Ley 1796](https://ddes.co/ley/) exige además un revisor y un supervisor técnico independientes. [Compruebe su caso](https://ddes.co/planificador/).
 
 ## Servicios de DDES en Pereira
 
@@ -5805,7 +5734,7 @@ En amenaza sísmica alta, con Aa = 0,25 y Av = 0,25 según el Apéndice A-4 de l
 
 **¿DDES trabaja en Pereira?**
 
-Sí. DDES trabaja desde su oficina en Barranquilla con cobertura nacional. Para una propuesta, envíe los planos arquitectónicos y la ubicación del lote por el formulario de contacto o por WhatsApp.
+Sí. Nuestros ingenieros estructurales trabajan en todo el país desde Barranquilla. Envíe los planos arquitectónicos y la ubicación del lote para recibir una propuesta.
 
 ## Otras ciudades
 
@@ -5840,7 +5769,6 @@ DDES hace diseño estructural, revisión independiente, supervisión técnica e 
 - Ae / Ad: 0,20 / 0,10
 - Departamento: [Caldas](https://ddes.co/amenaza-sismica-caldas/)
 
-Vea nuestros servicios: [diseño estructural](https://ddes.co/servicio-diseno/), [revisión estructural independiente](https://ddes.co/servicio-revision/), [supervisión técnica independiente](https://ddes.co/servicio-supervision/), [interventoría de obras](https://ddes.co/servicio-interventoria/). ¿Tiene un proyecto allí? [Escríbanos por WhatsApp](https://wa.me/573242165189?text=Hola%2C%20tengo%20un%20proyecto%20en%20Manizales%20y%20quiero%20hablar%20con%20DDES.) y le responde un ingeniero.
 
 ## ¿Qué exige la NSR-10 para construir en Manizales?
 
@@ -5858,15 +5786,13 @@ La ceniza volcánica. La [zonificación sísmica de la Universidad Nacional](htt
 
 ## ¿Cómo se compara con Barranquilla?
 
-El coeficiente de aceleración de Manizales, Aa = 0,25, es dos veces y media de Barranquilla (Aa = 0,10). Barranquilla está en amenaza baja y Manizales en amenaza alta: en concreto reforzado, un diseño de Barranquilla con disipación mínima (DMI) no sirve en Manizales, que exige capacidad especial de disipación de energía (DES) y un control estricto de las derivas.
+El coeficiente de aceleración de Manizales, Aa = 0,25, es dos veces y media el de Barranquilla (Aa = 0,10). Barranquilla está en amenaza baja y Manizales en amenaza alta: en concreto reforzado, un diseño de Barranquilla con disipación mínima (DMI) no sirve en Manizales, que exige capacidad especial de disipación de energía (DES) y un control estricto de las derivas.
 
 ## ¿Qué valores usa la NSR-10 para edificaciones existentes e indispensables?
 
 Para evaluar edificaciones existentes con seguridad limitada, la NSR-10 usa Ae, que en Manizales vale 0,20 (A.10.3). Las edificaciones indispensables de los grupos de uso III y IV se revisan además para el umbral de daño con Ad = 0,10 (A.12.2).
 
-## ¿Cuándo exige la Ley 1796 revisión y supervisión técnica en Manizales?
-
-La regla es la misma en todo el país: cuando el lote permite construir más de 2.000 m², sin importar el uso, la [Ley 1796 de 2016](https://ddes.co/ley/) exige revisión independiente de los diseños estructurales antes de la licencia y supervisión técnica independiente durante la obra. Las edificaciones de los grupos de uso III y IV, como colegios y hospitales, requieren supervisión técnica sin importar el área (A.1.3.9.1). Compruebe su caso en el [asistente de la Ley 1796](https://ddes.co/ley/).
+Si el lote permite construir más de 2.000 m², la [Ley 1796](https://ddes.co/ley/) exige además un revisor y un supervisor técnico independientes. [Compruebe su caso](https://ddes.co/planificador/).
 
 ## Servicios de DDES en Manizales
 
@@ -5907,7 +5833,7 @@ En amenaza sísmica alta, con Aa = 0,25 y Av = 0,25 según el Apéndice A-4 de l
 
 **¿DDES trabaja en Manizales?**
 
-Sí. DDES trabaja desde su oficina en Barranquilla con cobertura nacional. Para una propuesta, envíe los planos arquitectónicos y la ubicación del lote por el formulario de contacto o por WhatsApp.
+Sí. Nuestros ingenieros estructurales trabajan en todo el país desde Barranquilla. Envíe los planos arquitectónicos y la ubicación del lote para recibir una propuesta.
 
 ## Otras ciudades
 
@@ -5942,7 +5868,6 @@ DDES hace diseño estructural, revisión independiente, supervisión técnica e 
 - Ae / Ad: 0,20 / 0,08
 - Departamento: [Huila](https://ddes.co/amenaza-sismica-huila/)
 
-Vea nuestros servicios: [diseño estructural](https://ddes.co/servicio-diseno/), [revisión estructural independiente](https://ddes.co/servicio-revision/), [supervisión técnica independiente](https://ddes.co/servicio-supervision/), [interventoría de obras](https://ddes.co/servicio-interventoria/). ¿Tiene un proyecto allí? [Escríbanos por WhatsApp](https://wa.me/573242165189?text=Hola%2C%20tengo%20un%20proyecto%20en%20Neiva%20y%20quiero%20hablar%20con%20DDES.) y le responde un ingeniero.
 
 ## ¿Qué exige la NSR-10 para construir en Neiva?
 
@@ -5960,15 +5885,13 @@ El 9 de febrero de 1967, un sismo de magnitud 7,0 sacudió el Huila. En Neiva ca
 
 ## ¿Cómo se compara con Barranquilla?
 
-El coeficiente de aceleración de Neiva, Aa = 0,25, es dos veces y media de Barranquilla (Aa = 0,10). Barranquilla está en amenaza baja y Neiva en amenaza alta: en concreto reforzado, un diseño de Barranquilla con disipación mínima (DMI) no sirve en Neiva, que exige capacidad especial de disipación de energía (DES) y un control estricto de las derivas.
+El coeficiente de aceleración de Neiva, Aa = 0,25, es dos veces y media el de Barranquilla (Aa = 0,10). Barranquilla está en amenaza baja y Neiva en amenaza alta: en concreto reforzado, un diseño de Barranquilla con disipación mínima (DMI) no sirve en Neiva, que exige capacidad especial de disipación de energía (DES) y un control estricto de las derivas.
 
 ## ¿Qué valores usa la NSR-10 para edificaciones existentes e indispensables?
 
 Para evaluar edificaciones existentes con seguridad limitada, la NSR-10 usa Ae, que en Neiva vale 0,20 (A.10.3). Las edificaciones indispensables de los grupos de uso III y IV se revisan además para el umbral de daño con Ad = 0,08 (A.12.2).
 
-## ¿Cuándo exige la Ley 1796 revisión y supervisión técnica en Neiva?
-
-La regla es la misma en todo el país: cuando el lote permite construir más de 2.000 m², sin importar el uso, la [Ley 1796 de 2016](https://ddes.co/ley/) exige revisión independiente de los diseños estructurales antes de la licencia y supervisión técnica independiente durante la obra. Las edificaciones de los grupos de uso III y IV, como colegios y hospitales, requieren supervisión técnica sin importar el área (A.1.3.9.1). Compruebe su caso en el [asistente de la Ley 1796](https://ddes.co/ley/).
+Si el lote permite construir más de 2.000 m², la [Ley 1796](https://ddes.co/ley/) exige además un revisor y un supervisor técnico independientes. [Compruebe su caso](https://ddes.co/planificador/).
 
 ## Servicios de DDES en Neiva
 
@@ -6009,7 +5932,7 @@ En amenaza sísmica alta, con Aa = 0,25 y Av = 0,25 según el Apéndice A-4 de l
 
 **¿DDES trabaja en Neiva?**
 
-Sí. DDES trabaja desde su oficina en Barranquilla con cobertura nacional. Para una propuesta, envíe los planos arquitectónicos y la ubicación del lote por el formulario de contacto o por WhatsApp.
+Sí. Nuestros ingenieros estructurales trabajan en todo el país desde Barranquilla. Envíe los planos arquitectónicos y la ubicación del lote para recibir una propuesta.
 
 ## Otras ciudades
 
@@ -6044,7 +5967,6 @@ DDES hace diseño estructural, revisión independiente, supervisión técnica e 
 - Ae / Ad: 0,15 / 0,08
 - Departamento: [Nariño](https://ddes.co/amenaza-sismica-narino/)
 
-Vea nuestros servicios: [diseño estructural](https://ddes.co/servicio-diseno/), [revisión estructural independiente](https://ddes.co/servicio-revision/), [supervisión técnica independiente](https://ddes.co/servicio-supervision/), [interventoría de obras](https://ddes.co/servicio-interventoria/). ¿Tiene un proyecto allí? [Escríbanos por WhatsApp](https://wa.me/573242165189?text=Hola%2C%20tengo%20un%20proyecto%20en%20Pasto%20y%20quiero%20hablar%20con%20DDES.) y le responde un ingeniero.
 
 ## ¿Qué exige la NSR-10 para construir en Pasto?
 
@@ -6062,15 +5984,13 @@ Puede cambiar el lote. El volcán está a unos 9 km al occidente de la ciudad, y
 
 ## ¿Cómo se compara con Barranquilla?
 
-El coeficiente de aceleración de Pasto, Aa = 0,25, es dos veces y media de Barranquilla (Aa = 0,10). Barranquilla está en amenaza baja y Pasto en amenaza alta: en concreto reforzado, un diseño de Barranquilla con disipación mínima (DMI) no sirve en Pasto, que exige capacidad especial de disipación de energía (DES) y un control estricto de las derivas.
+El coeficiente de aceleración de Pasto, Aa = 0,25, es dos veces y media el de Barranquilla (Aa = 0,10). Barranquilla está en amenaza baja y Pasto en amenaza alta: en concreto reforzado, un diseño de Barranquilla con disipación mínima (DMI) no sirve en Pasto, que exige capacidad especial de disipación de energía (DES) y un control estricto de las derivas.
 
 ## ¿Qué valores usa la NSR-10 para edificaciones existentes e indispensables?
 
 Para evaluar edificaciones existentes con seguridad limitada, la NSR-10 usa Ae, que en Pasto vale 0,15 (A.10.3). Las edificaciones indispensables de los grupos de uso III y IV se revisan además para el umbral de daño con Ad = 0,08 (A.12.2).
 
-## ¿Cuándo exige la Ley 1796 revisión y supervisión técnica en Pasto?
-
-La regla es la misma en todo el país: cuando el lote permite construir más de 2.000 m², sin importar el uso, la [Ley 1796 de 2016](https://ddes.co/ley/) exige revisión independiente de los diseños estructurales antes de la licencia y supervisión técnica independiente durante la obra. Las edificaciones de los grupos de uso III y IV, como colegios y hospitales, requieren supervisión técnica sin importar el área (A.1.3.9.1). Compruebe su caso en el [asistente de la Ley 1796](https://ddes.co/ley/).
+Si el lote permite construir más de 2.000 m², la [Ley 1796](https://ddes.co/ley/) exige además un revisor y un supervisor técnico independientes. [Compruebe su caso](https://ddes.co/planificador/).
 
 ## Servicios de DDES en Pasto
 
@@ -6111,7 +6031,7 @@ En amenaza sísmica alta, con Aa = 0,25 y Av = 0,25 según el Apéndice A-4 de l
 
 **¿DDES trabaja en Pasto?**
 
-Sí. DDES trabaja desde su oficina en Barranquilla con cobertura nacional. Para una propuesta, envíe los planos arquitectónicos y la ubicación del lote por el formulario de contacto o por WhatsApp.
+Sí. Nuestros ingenieros estructurales trabajan en todo el país desde Barranquilla. Envíe los planos arquitectónicos y la ubicación del lote para recibir una propuesta.
 
 ## Otras ciudades
 
@@ -6146,7 +6066,6 @@ DDES hace diseño estructural, revisión independiente, supervisión técnica e 
 - Ae / Ad: 0,20 / 0,10
 - Departamento: [Quindío](https://ddes.co/amenaza-sismica-quindio/)
 
-Vea nuestros servicios: [diseño estructural](https://ddes.co/servicio-diseno/), [revisión estructural independiente](https://ddes.co/servicio-revision/), [supervisión técnica independiente](https://ddes.co/servicio-supervision/), [interventoría de obras](https://ddes.co/servicio-interventoria/). ¿Tiene un proyecto allí? [Escríbanos por WhatsApp](https://wa.me/573242165189?text=Hola%2C%20tengo%20un%20proyecto%20en%20Armenia%20y%20quiero%20hablar%20con%20DDES.) y le responde un ingeniero.
 
 ## ¿Qué exige la NSR-10 para construir en Armenia?
 
@@ -6164,15 +6083,13 @@ El 25 de enero de 1999, un sismo de magnitud 6,1 con epicentro en Córdoba, Quin
 
 ## ¿Cómo se compara con Barranquilla?
 
-El coeficiente de aceleración de Armenia, Aa = 0,25, es dos veces y media de Barranquilla (Aa = 0,10). Barranquilla está en amenaza baja y Armenia en amenaza alta: en concreto reforzado, un diseño de Barranquilla con disipación mínima (DMI) no sirve en Armenia, que exige capacidad especial de disipación de energía (DES) y un control estricto de las derivas.
+El coeficiente de aceleración de Armenia, Aa = 0,25, es dos veces y media el de Barranquilla (Aa = 0,10). Barranquilla está en amenaza baja y Armenia en amenaza alta: en concreto reforzado, un diseño de Barranquilla con disipación mínima (DMI) no sirve en Armenia, que exige capacidad especial de disipación de energía (DES) y un control estricto de las derivas.
 
 ## ¿Qué valores usa la NSR-10 para edificaciones existentes e indispensables?
 
 Para evaluar edificaciones existentes con seguridad limitada, la NSR-10 usa Ae, que en Armenia vale 0,20 (A.10.3). Las edificaciones indispensables de los grupos de uso III y IV se revisan además para el umbral de daño con Ad = 0,10 (A.12.2).
 
-## ¿Cuándo exige la Ley 1796 revisión y supervisión técnica en Armenia?
-
-La regla es la misma en todo el país: cuando el lote permite construir más de 2.000 m², sin importar el uso, la [Ley 1796 de 2016](https://ddes.co/ley/) exige revisión independiente de los diseños estructurales antes de la licencia y supervisión técnica independiente durante la obra. Las edificaciones de los grupos de uso III y IV, como colegios y hospitales, requieren supervisión técnica sin importar el área (A.1.3.9.1). Compruebe su caso en el [asistente de la Ley 1796](https://ddes.co/ley/).
+Si el lote permite construir más de 2.000 m², la [Ley 1796](https://ddes.co/ley/) exige además un revisor y un supervisor técnico independientes. [Compruebe su caso](https://ddes.co/planificador/).
 
 ## Servicios de DDES en Armenia
 
@@ -6213,7 +6130,7 @@ En amenaza sísmica alta, con Aa = 0,25 y Av = 0,25 según el Apéndice A-4 de l
 
 **¿DDES trabaja en Armenia?**
 
-Sí. DDES trabaja desde su oficina en Barranquilla con cobertura nacional. Para una propuesta, envíe los planos arquitectónicos y la ubicación del lote por el formulario de contacto o por WhatsApp.
+Sí. Nuestros ingenieros estructurales trabajan en todo el país desde Barranquilla. Envíe los planos arquitectónicos y la ubicación del lote para recibir una propuesta.
 
 ## Otras ciudades
 
@@ -6248,7 +6165,6 @@ DDES hace diseño estructural, revisión independiente, supervisión técnica e 
 - Ae / Ad: 0,15 / 0,07
 - Departamento: [Boyacá](https://ddes.co/amenaza-sismica-boyaca/)
 
-Vea nuestros servicios: [diseño estructural](https://ddes.co/servicio-diseno/), [revisión estructural independiente](https://ddes.co/servicio-revision/), [supervisión técnica independiente](https://ddes.co/servicio-supervision/), [interventoría de obras](https://ddes.co/servicio-interventoria/). ¿Tiene un proyecto allí? [Escríbanos por WhatsApp](https://wa.me/573242165189?text=Hola%2C%20tengo%20un%20proyecto%20en%20Tunja%20y%20quiero%20hablar%20con%20DDES.) y le responde un ingeniero.
 
 ## ¿Qué exige la NSR-10 para construir en Tunja?
 
@@ -6272,9 +6188,7 @@ El coeficiente de aceleración de Tunja, Aa = 0,20, es el doble del de Barranqui
 
 Para evaluar edificaciones existentes con seguridad limitada, la NSR-10 usa Ae, que en Tunja vale 0,15 (A.10.3). Las edificaciones indispensables de los grupos de uso III y IV se revisan además para el umbral de daño con Ad = 0,07 (A.12.2).
 
-## ¿Cuándo exige la Ley 1796 revisión y supervisión técnica en Tunja?
-
-La regla es la misma en todo el país: cuando el lote permite construir más de 2.000 m², sin importar el uso, la [Ley 1796 de 2016](https://ddes.co/ley/) exige revisión independiente de los diseños estructurales antes de la licencia y supervisión técnica independiente durante la obra. Las edificaciones de los grupos de uso III y IV, como colegios y hospitales, requieren supervisión técnica sin importar el área (A.1.3.9.1). Compruebe su caso en el [asistente de la Ley 1796](https://ddes.co/ley/).
+Si el lote permite construir más de 2.000 m², la [Ley 1796](https://ddes.co/ley/) exige además un revisor y un supervisor técnico independientes. [Compruebe su caso](https://ddes.co/planificador/).
 
 ## Servicios de DDES en Tunja
 
@@ -6315,7 +6229,7 @@ En amenaza sísmica intermedia, con Aa = 0,20 y Av = 0,20 según el Apéndice A-
 
 **¿DDES trabaja en Tunja?**
 
-Sí. DDES trabaja desde su oficina en Barranquilla con cobertura nacional. Para una propuesta, envíe los planos arquitectónicos y la ubicación del lote por el formulario de contacto o por WhatsApp.
+Sí. Nuestros ingenieros estructurales trabajan en todo el país desde Barranquilla. Envíe los planos arquitectónicos y la ubicación del lote para recibir una propuesta.
 
 ## Otras ciudades
 
@@ -6350,7 +6264,6 @@ DDES hace diseño estructural, revisión independiente, supervisión técnica e 
 - Ae / Ad: 0,15 / 0,08
 - Departamento: [Cauca](https://ddes.co/amenaza-sismica-cauca/)
 
-Vea nuestros servicios: [diseño estructural](https://ddes.co/servicio-diseno/), [revisión estructural independiente](https://ddes.co/servicio-revision/), [supervisión técnica independiente](https://ddes.co/servicio-supervision/), [interventoría de obras](https://ddes.co/servicio-interventoria/). ¿Tiene un proyecto allí? [Escríbanos por WhatsApp](https://wa.me/573242165189?text=Hola%2C%20tengo%20un%20proyecto%20en%20Popay%C3%A1n%20y%20quiero%20hablar%20con%20DDES.) y le responde un ingeniero.
 
 ## ¿Qué exige la NSR-10 para construir en Popayán?
 
@@ -6368,15 +6281,13 @@ El 31 de marzo de 1983, un sismo de magnitud 5,6 y apenas 15 km de profundidad g
 
 ## ¿Cómo se compara con Barranquilla?
 
-El coeficiente de aceleración de Popayán, Aa = 0,25, es dos veces y media de Barranquilla (Aa = 0,10). Barranquilla está en amenaza baja y Popayán en amenaza alta: en concreto reforzado, un diseño de Barranquilla con disipación mínima (DMI) no sirve en Popayán, que exige capacidad especial de disipación de energía (DES) y un control estricto de las derivas.
+El coeficiente de aceleración de Popayán, Aa = 0,25, es dos veces y media el de Barranquilla (Aa = 0,10). Barranquilla está en amenaza baja y Popayán en amenaza alta: en concreto reforzado, un diseño de Barranquilla con disipación mínima (DMI) no sirve en Popayán, que exige capacidad especial de disipación de energía (DES) y un control estricto de las derivas.
 
 ## ¿Qué valores usa la NSR-10 para edificaciones existentes e indispensables?
 
 Para evaluar edificaciones existentes con seguridad limitada, la NSR-10 usa Ae, que en Popayán vale 0,15 (A.10.3). Las edificaciones indispensables de los grupos de uso III y IV se revisan además para el umbral de daño con Ad = 0,08 (A.12.2).
 
-## ¿Cuándo exige la Ley 1796 revisión y supervisión técnica en Popayán?
-
-La regla es la misma en todo el país: cuando el lote permite construir más de 2.000 m², sin importar el uso, la [Ley 1796 de 2016](https://ddes.co/ley/) exige revisión independiente de los diseños estructurales antes de la licencia y supervisión técnica independiente durante la obra. Las edificaciones de los grupos de uso III y IV, como colegios y hospitales, requieren supervisión técnica sin importar el área (A.1.3.9.1). Compruebe su caso en el [asistente de la Ley 1796](https://ddes.co/ley/).
+Si el lote permite construir más de 2.000 m², la [Ley 1796](https://ddes.co/ley/) exige además un revisor y un supervisor técnico independientes. [Compruebe su caso](https://ddes.co/planificador/).
 
 ## Servicios de DDES en Popayán
 
@@ -6417,7 +6328,7 @@ En amenaza sísmica alta, con Aa = 0,25 y Av = 0,20 según el Apéndice A-4 de l
 
 **¿DDES trabaja en Popayán?**
 
-Sí. DDES trabaja desde su oficina en Barranquilla con cobertura nacional. Para una propuesta, envíe los planos arquitectónicos y la ubicación del lote por el formulario de contacto o por WhatsApp.
+Sí. Nuestros ingenieros estructurales trabajan en todo el país desde Barranquilla. Envíe los planos arquitectónicos y la ubicación del lote para recibir una propuesta.
 
 ## Otras ciudades
 
@@ -7524,7 +7435,7 @@ Qué detecta, qué no y qué se concluyó en las tapas de los tanques de grasa d
 
 Obra · Lectura de 5 min · 7 de octubre de 2026 · Equipo técnico DDES
 
-El ferroescáner es un equipo que se pasa sobre la superficie del concreto y, con un campo electromagnético, ubica las barras de acero: su posición, su separación, la profundidad a la que están (el recubrimiento) y un diámetro aproximado. Sirve para revisar una losa o una columna existente sin perforarla. En marzo de 2025, en Bodegas Centurión, se usó para revisar las dos losas que tapan los tanques de grasa.
+El ferroescáner es un equipo que se pasa sobre la superficie del concreto y, con un campo electromagnético, ubica las barras de acero: su posición, su separación, la profundidad a la que están (el recubrimiento) y un diámetro aproximado. Este escaneo sirve para revisar losas de concreto y columnas existentes sin perforarlas. En marzo de 2025, en Bodegas Centurión, se usó para revisar las dos losas que tapan los tanques de grasa.
 
 ¿Necesita interventoría para su obra? [Escríbanos por WhatsApp](https://wa.me/573242165189?text=Hola%2C%20le%C3%AD%20la%20nota%20%C2%ABFerroesc%C3%A1ner%3A%20c%C3%B3mo%20revisar%20el%20refuerzo%20de%20una%20losa%20sin%20romperla%C2%BB%20en%20ddes.co%20y%20quiero%20consultar%20sobre%20mi%20proyecto.) y le responde un ingeniero. [Ver el servicio de interventoría de obras](https://ddes.co/servicio-interventoria/).
 
@@ -8743,6 +8654,16 @@ El Certificado Técnico de Ocupación es el documento con el que el supervisor t
 ## Cuándo se necesita
 
 En las edificaciones que deben tener supervisión técnica independiente: cuando el lote permite construir más de 2.000 m², sin importar el uso, y en las que la requieran por su complejidad. Aplica a los proyectos cuya licencia se radicó desde el 1 de julio de 2017.
+
+## ¿Es lo mismo que el certificado de ocupación?
+
+No siempre. Se les suele decir «certificado de ocupación» a dos documentos distintos, y cuál le corresponde depende de si su obra debía tener supervisión técnica independiente.
+
+**Con supervisión técnica:** el Certificado Técnico de Ocupación, que firma el supervisor. En ese caso no se exige el de la alcaldía.
+
+**Sin supervisión técnica:** la Autorización de Ocupación de Inmuebles, que antes se llamaba certificado de permiso de ocupación. La autoridad municipal o distrital de control urbano visita la obra, levanta un acta y tiene máximo 15 días hábiles desde la solicitud para expedirla, sin costo.
+
+Las dos reglas están en el artículo 2.2.6.1.4.1 del Decreto 1077 de 2015, modificado por los decretos 1203 de 2017 y 1783 de 2021.
 
 ## Quién lo firma y cuándo
 
