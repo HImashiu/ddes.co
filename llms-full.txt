@@ -2,7 +2,7 @@
 
 > Firma colombiana de ingeniería estructural con sede en Barranquilla, fundada en 2020. Diseño estructural bajo la NSR-10, revisión independiente de diseños, supervisión técnica e interventoría (Ley 1796 de 2016), patología y reforzamiento, y coordinación BIM, en la región Caribe y el resto del país. Contacto: gerencia@ddes.co · WhatsApp +57 324 216 5189 · https://ddes.co/contacto/
 
-Este archivo reúne el texto de los servicios, las herramientas, las páginas por ciudad y todas las notas técnicas de https://ddes.co, actualizado el 2026-12-21. Al final están los valores de Aa, Av, Ae y Ad de todos los municipios de Colombia según el Apéndice A-4 de la NSR-10.
+Este archivo reúne el texto de los servicios, las herramientas, las páginas por ciudad y todas las notas técnicas de https://ddes.co, actualizado el 2026-12-22. Al final están los valores de Aa, Av, Ae y Ad de todos los municipios de Colombia según el Apéndice A-4 de la NSR-10.
 
 # Empresa y servicios
 
@@ -6439,7 +6439,7 @@ Sí. DDES trabaja desde su oficina en Barranquilla con cobertura nacional. Para 
 ---
 
 URL: https://ddes.co/experiencia-edificios/
-Última actualización: 2026-12-21
+Última actualización: 2026-12-22
 
 # Edificios diseñados, revisados y supervisados.
 
@@ -6496,10 +6496,22 @@ Si el lote permite construir más de 2.000 m², la [Ley 1796](https://ddes.co/le
 - [Supervisión técnica](https://ddes.co/servicio-supervision/)
 - [Derivas: cuánto se puede mover un edificio durante un sismo](https://ddes.co/articulo-derivas/)
 
+## De qué tamaño son estos edificios
+
+DDES hizo el diseño estructural de Edificio Di Milano, de 38.411 m², y de Edificio Malibú, de 10.000 m². En Edificio Cisneros revisó 29.132 m² en 21 niveles. En interventoría, Edificio Ébano tiene 6.515 m² y Edificio Casa Grande, 5.500 m².
+
+## Qué se controla durante la obra
+
+En Edificio Ébano se ensayaron 170 muestras de concreto y se revisó el acero de cada losa antes de fundir. En Casa Grande cada vaciado tuvo su ensayo de asentamiento. En Altos de Solemio los muros se recibieron piso por piso, con más de 9.000 fotografías.
+
+## Qué estudio de suelos pide un edificio
+
+La NSR-10 pide como mínimo cuatro sondeos de 15 m entre 4 y 10 niveles, cuatro de 25 m entre 11 y 20, y cinco de 30 m para más de 20 (tabla H.3.2-1). Los sótanos cuentan como niveles, y la cimentación puede exigir más profundidad.
+
 ---
 
 URL: https://ddes.co/experiencia-industrial/
-Última actualización: 2026-12-21
+Última actualización: 2026-12-22
 
 # Bodegas y plantas industriales.
 
@@ -6540,10 +6552,22 @@ En amenaza sísmica baja, el viento suele controlar una nave de cubierta liviana
 - [Paneles solares en cubierta](https://ddes.co/paneles-solares-en-cubierta/)
 - [Pisos industriales: por qué el concreto se controla con viguetas y no solo con cilindros](https://ddes.co/articulo-pisos-industriales-viguetas/)
 
+## Qué se ha controlado en estas obras
+
+En Bodegas Centurión se ensayaron 20 cilindros de la estructura y 55 viguetas de pisos y patios. En la Bodega Al Fresco se revisó el refuerzo de cada zapata y pedestal, y se midió la pintura de la estructura metálica antes del montaje. En Industrias Cannon quedaron más de 1.200 fotografías del avance mes a mes.
+
+## Qué define el diseño de una bodega
+
+El uso, las luces libres, la altura y el peso de las estanterías. También si habrá puente grúa, muelles de carga o cuartos fríos. El acero cubre luces grandes con poco peso; el concreto sirve para luces menores o cuando el ambiente corrosivo lo aconseja.
+
+## Cuando la bodega ya funciona
+
+Un equipo con motor aumenta la carga en sus apoyos, y unos paneles solares agregan peso y viento a la cubierta. DDES revisa la estructura existente antes de cada cambio y, si no alcanza, diseña el refuerzo.
+
 ---
 
 URL: https://ddes.co/experiencia-infraestructura/
-Última actualización: 2026-12-21
+Última actualización: 2026-12-22
 
 # Obras de infraestructura.
 
@@ -6580,10 +6604,22 @@ Un muro de contención se diseña para el empuje del suelo, el agua y el sismo, 
 - [Interventoría de obra](https://ddes.co/servicio-interventoria/)
 - [Contratistas de obra](https://ddes.co/para-contratistas/)
 
+## Qué revisa el diseño de un muro
+
+Que no se vuelque, que no se deslice y que el suelo resista su peso, con el empuje del terreno, las sobrecargas y el sismo. Las fallas más comunes vienen del agua: un muro sin drenaje recibe su presión además de la del suelo.
+
+## Tanques que no filtran
+
+El capítulo C.23 de la NSR-10 limita las fisuras y los esfuerzos del acero en servicio, y pide más recubrimiento. En Altos de Solemio, DDES acompañó como interventoría la construcción de las piscinas y del tanque de agua, con pruebas de estanqueidad.
+
+## Puentes y pavimentos
+
+DDES revisó la capacidad estructural del Puente Tanela, un puente vehicular. En pavimentos, los patios de maniobras de Bodegas Centurión se controlaron por módulo de rotura, con viguetas ensayadas a flexión.
+
 ---
 
 URL: https://ddes.co/experiencia-comercial/
-Última actualización: 2026-12-21
+Última actualización: 2026-12-22
 
 # Edificaciones comerciales.
 
@@ -6621,10 +6657,22 @@ Un local cambia de uso con frecuencia, y con el uso cambia la carga viva que la 
 - [Estructuras en operación](https://ddes.co/estructuras-en-operacion/)
 - [Contratistas de obra](https://ddes.co/para-contratistas/)
 
+## Qué carga debe resistir un local
+
+La NSR-10 pide como mínimo 5,0 kN/m² en comercio minorista, 6,0 en mayorista y 5,0 en restaurantes, contra 2,0 en oficinas y 1,8 en vivienda (tabla B.4.2.1-1). Por eso una oficina o una casa no se vuelve local sin revisar la placa.
+
+## Cuándo un centro comercial se diseña para más sismo
+
+Los centros comerciales con más de 500 m² por piso son del grupo de uso II. Sus fuerzas sísmicas de diseño son un 10 % mayores que las de una edificación normal (A.2.5).
+
+## Equipos y cubiertas
+
+Los equipos de aire acondicionado, los tanques y los paneles apoyan en pocos puntos de una cubierta que quizá no se diseñó para ellos. Antes de subirlos hay que revisar correas, cerchas y conexiones, o llevar el peso a las columnas con una estructura propia.
+
 ---
 
 URL: https://ddes.co/experiencia-institucional/
-Última actualización: 2026-12-21
+Última actualización: 2026-12-22
 
 # Edificaciones institucionales.
 
@@ -6660,6 +6708,18 @@ Un colegio pertenece al grupo de uso III de la NSR-10 y un hospital con cirugía
 - [Estudio de vulnerabilidad sísmica: qué es, cuándo lo exige la NSR-10 y qué incluye](https://ddes.co/articulo-vulnerabilidad-sismica/)
 - [Supervisión técnica](https://ddes.co/servicio-supervision/)
 - [Estructuras en operación](https://ddes.co/estructuras-en-operacion/)
+
+## Hospitales, universidades y aulas
+
+DDES hizo el estudio de vulnerabilidad sísmica y rehabilitación del Hospital Universitario CARI, de 5.780 m², y el de la Universidad de Córdoba, en Montería. También hizo el diseño estructural de aulas educativas en Orocué, Casanare.
+
+## Muros, cielos y equipos también cuentan
+
+Un hospital puede quedar en pie y dejar de funcionar si fallan sus muros divisorios, cielos rasos o tuberías. Para los grupos de uso III y IV, la NSR-10 exige el grado de desempeño superior en esos elementos (tabla A.9.2-1).
+
+## Cuando el edificio ya existe
+
+El capítulo A.10 pide evaluar la estructura cuando se amplía, se modifica o cambia de uso. El estudio compara su resistencia y su rigidez con las de una edificación nueva, y dice si hay que reforzar.
 
 ---
 
@@ -8880,6 +8940,426 @@ Según el estudio de suelos: llevando la cimentación por debajo de la capa acti
 - [Sismo del 3 de noviembre de 2026 en Chaparral, Tolima: qué revisar en su edificación](https://ddes.co/articulo-sismo-chaparral-2026/): Magnitud 5,6, superficial, y sentido en Bogotá, Cali, Ibagué y Armenia. Qué daños justifican llamar a un ingeniero.
 
 **Aviso legal.** Este contenido es informativo y de carácter general. No constituye asesoría profesional ni reemplaza los estudios, diseños y cálculos de un ingeniero facultado, que debe evaluar cada proyecto en particular. Las referencias a la NSR-10 y a otras normas deben verificarse en su texto oficial vigente. DDES no asume responsabilidad por decisiones tomadas únicamente con base en esta información.
+
+---
+
+URL: https://ddes.co/para-constructoras/
+Última actualización: 2026-12-22
+
+# Ingeniería estructural para constructoras
+
+El diseño, la revisión y la supervisión de su edificio, desde el lote hasta la ocupación.
+
+Si el lote permite construir más de 2.000 m², su edificio necesita un diseño estructural firmado, un revisor independiente y un supervisor técnico. De esos tres contratos dependen la licencia y la ocupación. DDES puede hacer el diseño o la revisión, nunca ambos en el mismo proyecto, y acompañar la obra con supervisión técnica o interventoría.
+
+- Diseño de edificios: Hasta 38.411 m²
+- Propuesta: 1 a 5 días hábiles
+- Cobertura: Nacional
+
+## Qué contratar en cada etapa
+
+Así se reparte el trabajo en un proyecto de más de 2.000 m². Si el suyo es más pequeño, el [planificador de proyecto](https://ddes.co/planificador/) le dice qué aplica.
+
+| Etapa | Qué contratar | Qué recibe |
+|---|---|---|
+| Lote y anteproyecto | [Diseño estructural](https://ddes.co/servicio-diseno/) | Comparación de sistemas estructurales, con cantidades y tiempo de obra |
+| Licencia de construcción | [Diseño estructural](https://ddes.co/servicio-diseno/) y [revisión independiente](https://ddes.co/servicio-revision/) | Planos y memoria de cálculo firmados, y memorial del revisor |
+| Antes de la primera fundida | [Supervisión técnica](https://ddes.co/servicio-supervision/) | Revisión de los planos y plan de supervisión |
+| Obra | [Supervisión técnica](https://ddes.co/servicio-supervision/) e [interventoría](https://ddes.co/servicio-interventoria/) | Actas antes de cada fundida, control de concreto y acero, e informes mensuales |
+| Entrega del edificio | [Supervisión técnica](https://ddes.co/servicio-supervision/) | Informe final para el [Certificado Técnico de Ocupación](https://ddes.co/articulo-cto/) |
+
+## Qué puede contratar con DDES
+
+La revisión debe hacerla un profesional distinto del diseñador. Por eso hay dos caminos.
+
+- DDES diseña. Otra firma hace la revisión y DDES puede seguir en la obra. En [Edificio Casa Grande](https://ddes.co/proyecto-casagrande/) hizo el diseño estructural y la interventoría.
+- Otra firma diseña. DDES revisa el diseño y acompaña la obra. En [Edificio Galé](https://ddes.co/proyecto-gale/) hizo la revisión y tiene a cargo la interventoría y la supervisión técnica.
+
+## Cuánto cuesta
+
+La Resolución 0017 de 2017 da honorarios mínimos de referencia. Estos tres ejemplos, para vivienda, oficinas o comercio, están calculados con ella y con el salario mínimo de 2026. No son los precios de DDES: la propuesta depende del alcance.
+
+| Edificio | Diseño | Revisión |
+|---|---|---|
+| 5 pisos sin sótano, 3.000 m² | $122,9 millones | $31,0 millones |
+| 8 pisos y un sótano, 6.000 m² | $286,8 millones | $71,4 millones |
+| 12 pisos y dos sótanos, 12.000 m² | $655,5 millones | $163,9 millones |
+
+La referencia para la supervisión técnica es el 1,25 % del costo directo de la obra si es continua y el 0,5 % si es itinerante. Ponga los datos de su edificio en la [calculadora de honorarios mínimos](https://ddes.co/cuanto-cuesta-un-diseno-estructural/).
+
+## Cuánto tarda
+
+Son tiempos usuales. Cambian con el tamaño y con qué tan definida esté la arquitectura.
+
+| Trabajo | Tiempo usual |
+|---|---|
+| Diseño de un edificio de cinco pisos | 4 a 6 semanas |
+| Diseño de una torre de veinte pisos | 3 a 4 meses |
+| Primera ronda de la revisión independiente | 2 a 3 semanas |
+
+Conviene contratar al revisor desde el principio: así sus observaciones llegan antes de radicar la licencia.
+
+## Qué enviarnos
+
+Con esto se prepara la propuesta. Si algo falta, envíe lo que tenga.
+
+- Para diseño: proyecto arquitectónico en PDF o DWG, aunque sea preliminar, ubicación del lote, área, número de pisos y estudio de suelos si ya existe.
+- Para revisión: planos estructurales, memoria de cálculo, estudio de suelos y planos arquitectónicos.
+- Para supervisión o interventoría: licencia de construcción, planos estructurales aprobados y cronograma de obra.
+
+## Obras comparables
+
+DDES también hizo el diseño estructural de Edificio Di Milano, de 38.411 m², y de Edificio Malibú, de 10.000 m².
+
+- [Edificio Cisneros](https://ddes.co/proyecto-cisneros/)
+- [Altos de Solemio](https://ddes.co/proyecto-solemio/)
+- [Edificio Ébano](https://ddes.co/proyecto-ebano/)
+
+## Preguntas frecuentes
+
+### ¿Mi edificio necesita revisor independiente y supervisor técnico?
+
+Sí, si el lote o los lotes del proyecto permiten construir más de 2.000 m², sin importar el uso ([Ley 1796 de 2016](https://ddes.co/ley/)). Lo que cuenta es el área y no los pisos: cinco pisos de 450 m² ya suman 2.250 m².
+
+### ¿DDES puede diseñar y revisar el mismo edificio?
+
+No. El revisor debe ser un profesional distinto del diseñador y sin relación laboral con él ni con quien solicita la licencia. Si DDES diseña, la revisión la hace otra firma.
+
+### ¿Cuándo hay que contratar al supervisor técnico?
+
+Antes de la primera fundida. Lo que no se supervisó no se puede certificar después, y sin el Certificado Técnico de Ocupación el edificio no se puede ocupar.
+
+### ¿La supervisión técnica debe ser continua o itinerante?
+
+Depende del área y del uso. En concreto, acero o madera, y para los grupos de uso I y II, la NSR-10 recomienda supervisión itinerante entre 3.000 y 6.000 m² y continua por encima de 6.000 m² (tabla I.4.3-1). Lo explicamos en [la guía del Título I](https://ddes.co/articulo-supervision-titulo-i/).
+
+### Si construyo varias torres iguales, ¿pago el diseño completo de cada una?
+
+No, según la referencia oficial. La primera cuenta 1,0, la segunda 0,5, la tercera 0,3 y cada una de las siguientes 0,1. Cuatro torres iguales equivalen a 1,9 veces el honorario de una.
+
+### ¿Trabajan fuera de Barranquilla?
+
+Sí. La oficina está en Barranquilla y la [cobertura](https://ddes.co/cobertura/) es nacional. DDES ha hecho proyectos en Atlántico, Bolívar, Córdoba, Sucre, La Guajira y Casanare.
+
+---
+
+URL: https://ddes.co/para-arquitectos/
+Última actualización: 2026-12-22
+
+# Ingeniero estructural para arquitectos
+
+El calculista que entra temprano y explica.
+
+Las decisiones que más cuestan se toman en el esquema: la retícula, las luces, dónde van los muros y qué altura queda libre. DDES acompaña al arquitecto desde esa etapa, propone el sistema estructural que mejor sirve al proyecto y coordina en Revit con la arquitectura y las redes.
+
+- Modelos en Revit: LOD 300 a 400
+- Propuesta: 1 a 5 días hábiles
+- Cobertura: Nacional
+
+## Qué definir en el esquema
+
+Cada una de estas decisiones cambia el tamaño de la estructura. Cambiarlas con los planos avanzados cuesta más.
+
+| Decisión | Qué cambia en la estructura | Para consultar |
+|---|---|---|
+| Municipio y suelo | Las fuerzas sísmicas de diseño. En una misma ciudad, el suelo puede triplicarlas | [Amenaza sísmica por municipio](https://ddes.co/amenaza-sismica/) |
+| Uso de cada espacio | La carga viva: 1,8 kN/m² en vivienda, 2,0 en oficinas y 5,0 en comercio minorista | [Cargas vivas por uso](https://ddes.co/cargas-vivas-nsr10/) |
+| Retícula y luces | La altura de vigas y losas, y con ella la altura libre de cada piso | [Diseño estructural](https://ddes.co/servicio-diseno/) |
+| Muros y núcleos | La rigidez. La deriva no puede pasar del 1 % de la altura del piso en concreto y acero | [Derivas](https://ddes.co/articulo-derivas/) |
+| Fachadas y divisiones | Los anclajes, que también se diseñan para el sismo. Se exceptúan los grupos de uso I y II en amenaza baja | [Elementos no estructurales](https://ddes.co/articulo-elementos-no-estructurales/) |
+
+## Cómo trabajamos con su proyecto
+
+El ingeniero entra desde el esquema y sigue hasta la obra.
+
+- Esquema. Definimos con usted el sistema estructural y comparamos alternativas por cantidades y tiempo de obra.
+- Predimensionamiento. Usted recibe las secciones iniciales de columnas, vigas y losas para seguir dibujando.
+- Coordinación. Cruzamos el modelo estructural con arquitectura y redes, y entregamos las interferencias con responsable y fecha.
+- Planos y licencia. Entregamos memoria, planos y despieces firmados, y respondemos las observaciones de la curaduría.
+- Obra. Respondemos las consultas que salgan durante la construcción.
+
+## Cuánto tarda
+
+Son tiempos usuales. Cambian con el tamaño y con qué tan definida esté la arquitectura.
+
+| Trabajo | Tiempo usual |
+|---|---|
+| Diseño de un edificio de cinco pisos | 4 a 6 semanas |
+| Diseño de una torre de veinte pisos | 3 a 4 meses |
+
+## Qué enviarnos
+
+Con esto se prepara la propuesta. Si algo falta, envíe lo que tenga.
+
+- El proyecto arquitectónico, aunque sea un esquema, en PDF, DWG, RVT o IFC.
+- Municipio, área, número de pisos y sótanos, y uso de cada nivel.
+- El estudio de suelos, si ya existe. Si no, le ayudamos a definir qué pedirle al geotecnista.
+- Lo que no quiere perder: una luz, un voladizo, una altura libre o una fachada.
+
+## Obras comparables
+
+En Edificio Arte 57 la losa de cubierta sale en voladizo sobre la fachada, con una celosía de concreto, y cada piso tiene terrazas en voladizo.
+
+- [Edificio Arte 57](https://ddes.co/proyecto-arte57/)
+- [Edificio Casa Grande](https://ddes.co/proyecto-casagrande/)
+- [Edificio Cisneros](https://ddes.co/proyecto-cisneros/)
+
+## Preguntas frecuentes
+
+### ¿En qué momento conviene llamar al ingeniero estructural?
+
+Cuando tenga la retícula en borrador. En ese punto todavía se pueden mover columnas y muros sin rehacer planos.
+
+### ¿Qué nivel de detalle necesita el modelo BIM?
+
+Para la licencia suele bastar un LOD 300. Para fabricar y cuantificar con precisión, LOD 350 a 400.
+
+### ¿Pueden trabajar sobre mi modelo de Revit?
+
+Sí. Recibimos archivos RVT e IFC, y coordinamos en Navisworks. Vea [BIM y coordinación](https://ddes.co/servicio-bim/).
+
+### ¿Cuántos sondeos pide la norma para el estudio de suelos?
+
+Como mínimo, tres de 6 m hasta tres niveles, cuatro de 15 m entre 4 y 10 niveles y cuatro de 25 m entre 11 y 20 (tabla H.3.2-1). La cimentación puede exigir más profundidad. Lo explicamos en [estudio de suelos](https://ddes.co/articulo-estudio-de-suelos/).
+
+### ¿Cuánto cuesta el diseño estructural de mi proyecto?
+
+El mínimo de referencia oficial es el 5,2 % del costo de la estructura, ajustado por complejidad y repetición. Calcule el suyo en [cuánto cuesta un diseño estructural](https://ddes.co/cuanto-cuesta-un-diseno-estructural/). La propuesta de DDES depende del alcance.
+
+---
+
+URL: https://ddes.co/para-industria/
+Última actualización: 2026-12-22
+
+# Ingeniería estructural para industria y logística
+
+El diseño de su bodega o planta, y la revisión de cada cambio que venga después.
+
+DDES diseña bodegas, naves y plantas, revisa la estructura cuando la operación cambia y hace la interventoría cuando el propietario necesita a alguien en la obra. Un equipo nuevo, una estantería más alta o unos paneles en la cubierta cambian las cargas para las que se diseñó el edificio.
+
+- Planta diseñada y en interventoría: 8.000 m²
+- Propuesta: 1 a 5 días hábiles
+- Cobertura: Nacional
+
+## Qué hay que hacer en cada caso
+
+Estos son casos habituales en plantas, bodegas y centros logísticos.
+
+| Caso | Qué hay que hacer | Guía |
+|---|---|---|
+| Bodega o nave nueva | Diseñar pórticos, cubierta, piso y cimentación con las cargas reales de la operación | [Diseño de bodegas](https://ddes.co/diseno-de-bodegas/) |
+| Equipo pesado | Sumar el impacto: 20 % si es maquinaria liviana con motor eléctrico y no menos de 50 % si es de émbolo o motor a pistón (B.4.4) | [Equipos pesados sobre una placa](https://ddes.co/equipos-sobre-placa/) |
+| Paneles solares | Revisar correas, cerchas y conexiones con el peso de los paneles y el viento (B.6) | [Paneles solares en cubierta](https://ddes.co/paneles-solares-en-cubierta/) |
+| Trabajo en alturas | Hacer que una persona calificada diseñe y apruebe los anclajes (Resolución 4272 de 2021) | [Puntos de anclaje y líneas de vida](https://ddes.co/puntos-de-anclaje/) |
+| Cambio de uso o ampliación | Evaluar la estructura existente con las cargas nuevas (capítulo A.10) | [Cambio de uso de una edificación](https://ddes.co/cambio-de-uso/) |
+
+## Una bodega nueva
+
+Una nave es liviana y de cubierta grande. El viento puede levantar la cubierta y empujar las fachadas con más fuerza que el sismo, así que el diseño empieza por las cargas y no por los perfiles.
+
+- Estructura. El acero cubre luces grandes con poco peso y se monta rápido. El concreto sirve para luces menores o cuando el ambiente corrosivo lo aconseja.
+- Piso. Montacargas y estanterías concentran cargas grandes en puntos pequeños. El piso se diseña aparte y se controla con viguetas, porque trabaja a flexión.
+- Cimentación. Sale del estudio de suelos y de las cargas de cada columna.
+- Planos. La memoria y los planos firmados sirven para la licencia, y los despieces, para el montaje.
+
+## Cuánto cuesta el diseño
+
+La Resolución 0017 de 2017 da honorarios mínimos de referencia. Estos ejemplos, para una estructura industrial, usan el salario mínimo de 2026. No son los precios de DDES.
+
+| Área | Diseño | Revisión |
+|---|---|---|
+| 2.000 m² | $122,9 millones | $30,8 millones |
+| 5.000 m² | $307,3 millones | $77,0 millones |
+| 8.000 m² | $491,7 millones | $123,3 millones |
+
+La propuesta de DDES depende del alcance. Ponga los datos de su bodega en la [calculadora de honorarios mínimos](https://ddes.co/cuanto-cuesta-un-diseno-estructural/).
+
+## Qué hemos controlado en obra
+
+Tres obras industriales en el Atlántico, con lo que quedó registrado en cada una.
+
+- [Industrias Cannon](https://ddes.co/proyecto-cannon/): excavación, estructura, redes, muros y montaje de la cubierta con grúa, con más de 1.200 fotografías.
+- [Bodegas Centurión](https://ddes.co/proyecto-centurion/): 20 ensayos de cilindros de la estructura y 55 viguetas de pisos y patios.
+- [Bodega Al Fresco](https://ddes.co/proyecto-galapa/): refuerzo de cada zapata y pedestal, y pintura, pernos, soldadura y geometría de la estructura metálica antes del montaje.
+
+## Qué enviarnos
+
+Con esto se prepara la propuesta. Si algo falta, envíe lo que tenga.
+
+- Para una bodega nueva: ubicación del lote, luces libres, altura, uso, carga de estanterías y montacargas, y estudio de suelos si ya existe.
+- Para un equipo: ficha técnica con el peso en operación y los puntos de apoyo, ubicación prevista y planos del edificio si existen.
+- Para una evaluación: año de construcción, uso actual, fotos de la estructura y lo que pide la auditoría o la aseguradora.
+
+## Obras comparables
+
+Una planta y dos obras de bodegas, con diseño, revisión o interventoría de DDES.
+
+- [Industrias Cannon](https://ddes.co/proyecto-cannon/)
+- [Bodegas Centurión](https://ddes.co/proyecto-centurion/)
+- [Bodega Al Fresco](https://ddes.co/proyecto-galapa/)
+
+## Preguntas frecuentes
+
+### ¿Una bodega necesita revisor independiente y supervisor técnico?
+
+Sí, si el lote permite construir más de 2.000 m². La [Ley 1796 de 2016](https://ddes.co/ley/) mira el área y no el uso, así que aplica igual a una bodega que a un edificio de vivienda.
+
+### ¿Pueden revisar la estructura sin parar la planta?
+
+La visita y los ensayos se coordinan con la operación. El ferroescáner, por ejemplo, ubica el refuerzo de una placa sin perforarla.
+
+### ¿Y si no tengo planos del edificio?
+
+Se levanta en sitio lo necesario: dimensiones, apoyos y, si hace falta, el refuerzo de los elementos que reciben la carga.
+
+### ¿El proveedor puede certificar los puntos de anclaje?
+
+El fabricante certifica arneses, mosquetones y líneas. El anclaje fijo depende de la estructura donde se instala, y debe diseñarlo y aprobarlo una persona calificada.
+
+### ¿Pueden revisar un diseño que ya trae el fabricante de la bodega?
+
+Sí. DDES revisa diseños tipo y los ajusta a la amenaza sísmica y al viento de cada sitio. Si usted fabrica o construye bodegas, vea [fabricantes y constructores](https://ddes.co/aliados/).
+
+---
+
+URL: https://ddes.co/para-contratistas/
+Última actualización: 2026-12-22
+
+# Ingeniería estructural para contratistas
+
+Respuestas técnicas cuando la obra no puede parar.
+
+En obra los problemas llegan con fecha: un cilindro que no dio, un plano que no cuadra, una columna con el refuerzo mal puesto. DDES revisa el caso, dice qué exige la norma y propone cómo seguir, con los ensayos y el documento que respaldan la decisión.
+
+- Primera respuesta: Inmediata en horario de oficina
+- Propuesta: 1 a 5 días hábiles
+- Cobertura: Nacional
+
+## Qué revisar primero
+
+Antes de demoler o de seguir fundiendo, conviene descartar lo más simple.
+
+| Qué pasó | Qué revisar primero | Guía |
+|---|---|---|
+| Un cilindro salió bajo | La edad del ensayo. A 7 y 14 días es normal no llegar a la resistencia de diseño, que se mide a los 28 | [Cilindro bajo: qué hacer](https://ddes.co/articulo-cilindro-bajo/) |
+| A los 28 días tampoco dio | El criterio de aceptación: el promedio de tres ensayos y el margen de 3,5 MPa (C.5.6.3.3) | [Ensayo de cilindros](https://ddes.co/articulo-ensayo-cilindros/) |
+| Hay dudas del refuerzo ya fundido | La posición y el recubrimiento de las barras, con ferroescáner y sin romper | [Ferroescáner](https://ddes.co/articulo-ferroescaner-losa/) |
+| El plano no cuadra con la obra | Quién aprueba el cambio: el diseñador y el supervisor técnico, antes de construirlo | [Supervisión según el Título I](https://ddes.co/articulo-supervision-titulo-i/) |
+| Un piso industrial dio bajo | Que se haya medido con viguetas. El piso trabaja a flexión y se acepta por su módulo de rotura | [Pisos industriales: el control con viguetas](https://ddes.co/articulo-pisos-industriales-viguetas/) |
+
+## Un caso real: Bodegas Centurión
+
+De los 20 ensayos de cilindros de la estructura, 16 superaron la resistencia especificada a los 28 días. Los otros cuatro muestran por qué no se debe decidir con un solo número.
+
+- Las columnas dieron 26,15 MPa contra 28 MPa especificados. Estaban dentro del margen de la norma y a los 56 días llegaron a 31,65 MPa.
+- Los tres resultados realmente bajos fueron de concreto preparado en la obra, sin remisión de planta, para elementos puntuales.
+
+El caso completo, con la tabla de resultados, está en [un cilindro salió bajo](https://ddes.co/articulo-cilindro-bajo/).
+
+## Cómo evitar la discusión
+
+Muchas discusiones se resuelven con datos que se toman el día de la fundida. Esto es lo mínimo.
+
+- Al menos una muestra por día de cada clase de concreto, y una por cada 40 m³ o por cada 200 m² de losas o muros (C.5.6.2.1).
+- Cada ensayo es el promedio de dos cilindros de 150 x 300 mm o tres de 100 x 200 mm (C.5.6.2.4).
+- Los cilindros se curan. No se dejan al sol en la obra ni se toman del primer chorro del mixer.
+- Cada fundida queda registrada con fecha, elemento, remisión, asentamiento y fotos del refuerzo.
+
+## Qué enviarnos
+
+Con estos datos un ingeniero puede decirle si el caso es grave.
+
+- El resultado del laboratorio, con la edad del ensayo y la resistencia especificada.
+- El elemento y la fecha de la fundida, y la remisión del concreto.
+- El plano estructural del elemento y fotos de lo construido.
+- Lo que pide el interventor o el supervisor, y para cuándo.
+
+## Obras comparables
+
+En Edificio Ébano se ensayaron 170 muestras de concreto entre abril de 2024 y enero de 2025. Ninguna quedó más de 3,5 MPa por debajo de lo especificado.
+
+- [Edificio Ébano](https://ddes.co/proyecto-ebano/)
+- [Bodega Al Fresco](https://ddes.co/proyecto-galapa/)
+- [Bodegas Centurión](https://ddes.co/proyecto-centurion/)
+
+## Preguntas frecuentes
+
+### ¿Un cilindro bajo obliga a demoler?
+
+No por sí solo. Primero se revisa la edad del ensayo y el criterio de aceptación. Si la duda sigue y la capacidad puede verse afectada, se extraen tres núcleos por cada ensayo deficiente (C.5.6.5.2).
+
+### ¿Cuándo se acepta el concreto con núcleos?
+
+Cuando el promedio de los tres núcleos llega al 85 % de la resistencia especificada y ninguno baja del 75 % (C.5.6.5.4).
+
+### ¿El esclerómetro o el ultrasonido reemplazan los núcleos?
+
+No. Ayudan a delimitar la zona dudosa, pero no sirven para aceptar el concreto.
+
+### ¿El contratista puede supervisar su propia obra?
+
+No donde la Ley 1796 exige supervisión técnica. El supervisor debe ser independiente del constructor.
+
+### ¿Qué puede exigir el supervisor técnico?
+
+Puede pedir que se corrijan los planos, rechazar partes de la estructura y, si el constructor no cumple, recomendar que se suspenda la obra (I.2.3.1).
+
+---
+
+URL: https://ddes.co/estructuras-en-operacion/
+Última actualización: 2026-12-22
+
+# Estructuras en operación
+
+Plantas, bodegas, centros comerciales, clínicas y edificios de oficinas cambian todo el tiempo: llega un equipo, se instala un mezzanine, se suben paneles a la cubierta, cambia el uso o aparece una fisura. Cada cambio tiene una regla y alguien que debe firmar.
+
+## Qué exige la norma en cada cambio
+
+Los cambios menores que no afectan el sistema de resistencia sísmica ni la integridad estructural quedan fuera del capítulo A.10 (A.10.1.3.1). Los demás se evalúan.
+
+| Cambio | Qué exige | Dónde lo dice |
+|---|---|---|
+| Equipo con motor | Aumentar la carga en los apoyos: 20 % si es liviana y de motor eléctrico, 50 % o más si es de émbolo o pistón | NSR-10, B.4.4 |
+| Mezzanine o estanterías | Diseñar para el uso real: mínimo 2,0 kN/m² en oficinas y 6,0 o 12,0 en almacenamiento | NSR-10, tabla B.4.2.1-1 |
+| Paneles en la cubierta | Sumar el peso permanente y el viento, que es mayor en bordes y esquinas | NSR-10, B.3 y B.6 |
+| Anclajes para detener caídas | Resistir 22,2 kN por persona conectada, o la fuerza máxima de la caída con un factor de seguridad de 2 si una persona calificada diseña el sistema completo | Resolución 4272 de 2021 |
+| Otro uso | Evaluar cargas verticales, fuerzas horizontales y sismo, aunque la obra sea menor | NSR-10, A.10.1.3.2 |
+
+## Cómo se revisa sin parar la operación
+
+La visita y los ensayos se programan con quien maneja la planta o el edificio.
+
+- Se estudian los planos. Si no existen, se levanta en sitio lo que hace falta.
+- Se usan ensayos que no rompen, como el ferroescáner para ubicar el refuerzo o el ultrasonido para el concreto. Los dos se usaron en Bodegas Centurión.
+- Se calcula si la estructura resiste el cambio. Si no alcanza, se diseña el refuerzo.
+- Usted recibe la memoria de cálculo y los planos firmados, que son los que le pueden pedir una auditoría, la aseguradora o la curaduría.
+
+## Qué tener a mano
+
+Con estos datos se define el alcance.
+
+- Qué va a cambiar, dónde y cuándo.
+- Ficha técnica del equipo, los paneles o el sistema, con su peso.
+- Año de construcción, número de pisos y planos si existen.
+- Fotos del sitio y de la estructura que va a recibir la carga.
+
+## Preguntas frecuentes
+
+### ¿Y si no tengo planos del edificio?
+
+Se levanta en sitio lo necesario: dimensiones, apoyos y, si hace falta, el refuerzo de los elementos que reciben la carga.
+
+### ¿Estos cambios necesitan licencia?
+
+Depende del cambio. Cambiar el uso se tramita en la modalidad de adecuación, y un mezzanine agrega área construida, por lo que la curaduría suele exigir licencia. Confírmelo con su curaduría.
+
+### ¿El proveedor puede certificar los puntos de anclaje?
+
+El fabricante certifica arneses, mosquetones y líneas. El anclaje fijo depende de la estructura donde se instala, y debe diseñarlo y aprobarlo una persona calificada.
+
+### ¿Qué pasa si el cambio ya se hizo?
+
+Se evalúa igual. El ingeniero revisa la estructura con la carga que ya tiene y dice si resiste, si hay que reforzar o si conviene retirar peso mientras tanto.
 
 ---
 

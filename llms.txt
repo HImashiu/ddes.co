@@ -65,6 +65,12 @@ Contacto: gerencia@ddes.co · WhatsApp +57 324 216 5189 · https://ddes.co/conta
 - [Comercial](https://ddes.co/experiencia-comercial/): Centros comerciales, locales y cubiertas comerciales del archivo de diseño de DDES, año por año: Jamar, Metropolitano, H3, Miramar y Americano.
 - [Institucional](https://ddes.co/experiencia-institucional/): Clínicas, hospitales y edificaciones de educación del archivo de diseño de DDES, y lo que la NSR-10 exige a los grupos de uso III y IV.
 
+## Según quién contrata
+- [Diseño y revisión estructural para constructoras](https://ddes.co/para-constructoras/): Diseño estructural, revisión independiente y supervisión técnica para edificios en Colombia: qué contratar en cada etapa, cuánto cuesta y cuánto tarda.
+- [Ingeniería estructural para industria y bodegas](https://ddes.co/para-industria/): Diseño de bodegas y plantas, equipos sobre placa, paneles y anclajes: qué exige la norma en cada caso, cuánto cuesta el diseño y qué enviar.
+- [Ingeniero estructural para arquitectos](https://ddes.co/para-arquitectos/): Diseño estructural para arquitectos en Colombia: qué definir en el esquema, coordinación en Revit, tiempos y qué enviar para una propuesta.
+- [Apoyo de ingeniería estructural para contratistas](https://ddes.co/para-contratistas/): Cilindros bajos, planos que no cuadran y dudas del refuerzo ya fundido: qué revisar primero, qué exige la NSR-10 y qué enviar a un ingeniero.
+
 ## Notas técnicas
 - [Construir en Colombia siendo una empresa extranjera: NSR-10, Ley 1796 y licencia](https://ddes.co/articulo-construir-en-colombia-empresa-extranjera/): Qué necesita una empresa extranjera para construir en Colombia: la NSR-10, quién firma los diseños, la revisión y supervisión de la Ley 1796 y la licencia.
 - [Sismo del 3 de noviembre de 2026 en Chaparral, Tolima: qué revisar en su edificación](https://ddes.co/articulo-sismo-chaparral-2026/): Sismo de magnitud 5,6 del 3 de noviembre de 2026 en Chaparral, Tolima: qué se sabe, qué daños revisar en su casa o edificio y cuándo llamar a un ingeniero.
