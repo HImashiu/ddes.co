@@ -312,7 +312,7 @@ Recibo de obra, pólizas, manuales y liquidación del contrato. Cerramos el proy
 DDES representa al dueño de la obra en edificios, bodegas e industria. Controla la calidad, el plazo y el presupuesto, y deja actas, bitácora e informes de cada etapa.
 
 - [Altos de Solemio](https://ddes.co/proyecto-solemio/): interventoría por etapas de 6 torres de vivienda, con el rediseño de sus obras exteriores.
-- [Edificio Ébano](https://ddes.co/proyecto-ebano/): interventoría y revisión de diseño de 6.515 m²: sótano, semisótano y 10 pisos.
+- [Edificio Ébano](https://ddes.co/proyecto-ebano/): interventoría de 6.515 m²: sótano, semisótano y 10 pisos.
 - [Bodegas Centurión](https://ddes.co/proyecto-centurion/): interventoría de 4.500 m² de bodegas, además de revisión y diseño.
 - [Industrias Cannon](https://ddes.co/proyecto-cannon/): diseño, revisión e interventoría de una bodega de 8.000 m² con 5 frentes de obra.
 - [Edificio Casa Grande](https://ddes.co/proyecto-casagrande/): diseño estructural e interventoría de 5.500 m².
@@ -525,7 +525,7 @@ Una segunda firma revisa el diseño antes de la licencia.
 
 ¿Su proyecto necesita revisión independiente? [Escríbanos por WhatsApp](https://wa.me/573242165189?text=Hola%2C%20necesito%20una%20revisi%C3%B3n%20independiente%20del%20dise%C3%B1o%20estructural.) y le responde un ingeniero.
 
-**Lo hemos hecho en:** Edificio Terra, Edificio Ébano, Bodegas Centurión e Industrias Cannon. [Ver experiencia](https://ddes.co/experiencia/)
+**Lo hemos hecho en:** Edificio Terra, Bodegas Centurión e Industrias Cannon. [Ver experiencia](https://ddes.co/experiencia/)
 
 DDES hace revisión estructural independiente en Colombia: revisa diseños de otras firmas frente a la NSR-10, como exige la Ley 1796 de 2016 cuando el lote permite construir más de 2.000 m². Revisa modelo, memoria y planos, y firma el memorial que pide la curaduría.
 
@@ -6826,9 +6826,9 @@ Fotografías del registro de obra de la interventoría de DDES.
 ---
 
 URL: https://ddes.co/proyecto-ebano/
-Última actualización: 2026-12-21
+Última actualización: 2026-12-22
 
-Interventoría y diseño · 2023–2026
+Interventoría · 2023–2026
 
 # Edificio Ébano
 
@@ -6840,11 +6840,11 @@ Foto: DDES
 - Años: 2023–2026
 - Informes mensuales: Mar 2024 – Ene 2026
 - Altura: Sótano, semisótano y 10 pisos
-- Servicios: [Interventoría de obra](https://ddes.co/servicio-interventoria/); [Diseño estructural](https://ddes.co/servicio-diseno/)
+- Servicios: [Interventoría de obra](https://ddes.co/servicio-interventoria/)
 
 ## El encargo
 
-En el Edificio Ébano, DDES hizo la interventoría de la construcción y el diseño estructural de un edificio de sótano, semisótano y diez pisos.
+En el Edificio Ébano, DDES hizo la interventoría de la construcción de un edificio de sótano, semisótano y diez pisos.
 
 ## En obra
 
