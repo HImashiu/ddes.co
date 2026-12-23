@@ -44,7 +44,12 @@ export default async function(s,cv,shot){
   const [g,A,Bt,C,c0,c1,city]=await Promise.all([fetch(FILE('geo.bin')).then(r=>r.ok?r.arrayBuffer():Promise.reject(r.status)),tex('A'+z+'.webp',1),tex('B-1536.webp',1),tex('C-768.webp',1),tex('ch0-'+(narrow?1536:2048)+'.webp',1),tex('ch1-'+(narrow?1536:2048)+'.webp',1),tex(narrow?'ciudad-m.webp':'ciudad.webp')]);
   const vb=gl.createBuffer(),ib=gl.createBuffer();vo=PARTS.map(q=>{const o=gl.createVertexArray();gl.bindVertexArray(o);gl.bindBuffer(gl.ARRAY_BUFFER,vb);gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,ib);gl.enableVertexAttribArray(0);gl.vertexAttribPointer(0,3,gl.UNSIGNED_SHORT,true,12,q.v);gl.enableVertexAttribArray(1);gl.vertexAttribPointer(1,2,gl.UNSIGNED_SHORT,true,12,q.v+6);return o});gl.bindVertexArray(null);
   gl.bindBuffer(gl.ARRAY_BUFFER,vb);gl.bufferData(gl.ARRAY_BUFFER,g,gl.STATIC_DRAW);gl.bindVertexArray(vo[0]);gl.bufferData(gl.ELEMENT_ARRAY_BUFFER,g,gl.STATIC_DRAW);gl.bindVertexArray(null);
-  if(dead)return;T={A,B:Bt,C,chair:c0,c1,city};if(shot!=null)pos=shot;else measure(),pos=goal;draw();s.classList.add('live')};
+  if(dead)return;T={A,B:Bt,C,chair:c0,c1,city};if(shot!=null)pos=shot;else measure(),pos=goal;draw();
+  // some phones give back an empty scene: then the photograph stays
+  const pb=gl.createBuffer(),px=new Uint8Array(48);let n=0,ok=0;gl.bindBuffer(gl.PIXEL_PACK_BUFFER,pb);gl.bufferData(gl.PIXEL_PACK_BUFFER,48,gl.STREAM_READ);for(const v of[.12,.3,.5,.7])for(const h of[.2,.5,.8])gl.readPixels(cv.width*h|0,cv.height*v|0,1,1,gl.RGBA,gl.UNSIGNED_BYTE,4*n++);
+  gl.bindBuffer(gl.PIXEL_PACK_BUFFER,null);const f=gl.fenceSync(gl.SYNC_GPU_COMMANDS_COMPLETE,0);gl.flush();for(let w=0;w<200;w++){await new Promise(r=>setTimeout(r,30));if(dead)return;const z=gl.clientWaitSync(f,0,0);if(z===gl.ALREADY_SIGNALED||z===gl.CONDITION_SATISFIED)break}
+  gl.deleteSync(f);gl.bindBuffer(gl.PIXEL_PACK_BUFFER,pb);gl.getBufferSubData(gl.PIXEL_PACK_BUFFER,0,px);gl.bindBuffer(gl.PIXEL_PACK_BUFFER,null);gl.deleteBuffer(pb);for(let i=0;i<48;i+=4)if(Math.abs(px[i]-128)+Math.abs(px[i+1]-163)+Math.abs(px[i+2]-207)>24&&px[i]+px[i+1]+px[i+2]>24)ok++;
+  if(ok<3||gl.isContextLost())throw 0;s.classList.add('live')};
  const io=new IntersectionObserver(e=>{on=e[e.length-1].isIntersecting;go()});
  const size=()=>{if(!T||dead)return;if(narrow&&!phone())tex('ciudad.webp').then(t=>{T.city=t;narrow=false;draw()});draw();go()};
  const stop=()=>{if(dead)return;dead=1;io.disconnect();cancelAnimationFrame(raf);removeEventListener('scroll',go);removeEventListener('resize',size);s.classList.remove('live');const x=gl.getExtension('WEBGL_lose_context');x&&x.loseContext()};
