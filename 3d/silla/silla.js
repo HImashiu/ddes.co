@@ -24,10 +24,11 @@ export default async function(s,cv,shot){
  precision highp float;in vec2 t;uniform sampler2D m;out vec4 o;float g(vec2 p){return fract(sin(dot(floor(p),vec2(12.9898,78.233)))*43758.5453)-.5;}void main(){o=vec4(texture(m,t).rgb+g(gl_FragCoord.xy)*.018,1);}`);
  const U=(p,n)=>gl.getUniformLocation(p,n),u={};for(const n of['lo','sz','cam','rot','view','m0','m1','mx','lf'])u[n]=U(P,n);const ub={r:U(B,'r'),m:U(B,'m')};
  const an=gl.getExtension('EXT_texture_filter_anisotropic');
- const tex=async(f,mip)=>{const i=new Image;i.src=FILE(f);await i.decode();const t=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,t);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGB8,gl.RGB,gl.UNSIGNED_BYTE,i);for(const k of[gl.TEXTURE_WRAP_S,gl.TEXTURE_WRAP_T])gl.texParameteri(gl.TEXTURE_2D,k,gl.CLAMP_TO_EDGE);gl.generateMipmap(gl.TEXTURE_2D);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR_MIPMAP_LINEAR);if(f.startsWith('ch'))gl.texParameterf(gl.TEXTURE_2D,gl.TEXTURE_MAX_LOD,1.5);if(an)gl.texParameterf(gl.TEXTURE_2D,an.TEXTURE_MAX_ANISOTROPY_EXT,mip?8:1);return t};
- let T,vo,on=0,raf=0,last=0,pos=-1,goal=.5;
+ let q=Promise.resolve();const turn=()=>q=q.then(()=>new Promise(r=>setTimeout(r,34))); // one picture per frame goes to the graphics chip, so scrolling never waits for all of them
+ const tex=async(f,mip)=>{let i;try{i=await createImageBitmap(await(await fetch(FILE(f))).blob(),{premultiplyAlpha:'none',colorSpaceConversion:'none'})}catch(e){i=new Image;i.src=FILE(f);await i.decode()}await turn();const t=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,t);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGB8,gl.RGB,gl.UNSIGNED_BYTE,i);for(const k of[gl.TEXTURE_WRAP_S,gl.TEXTURE_WRAP_T])gl.texParameteri(gl.TEXTURE_2D,k,gl.CLAMP_TO_EDGE);gl.generateMipmap(gl.TEXTURE_2D);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR_MIPMAP_LINEAR);if(f.startsWith('ch'))gl.texParameterf(gl.TEXTURE_2D,gl.TEXTURE_MAX_LOD,1.5);if(an)gl.texParameterf(gl.TEXTURE_2D,an.TEXTURE_MAX_ANISOTROPY_EXT,mip?8:1);i.close&&i.close();return t};
+ let T,vo,on=0,raf=0,last=0,pos=-1,goal=.5,q0=1,sl=0; // q0 falls when the phone cannot keep up
  const W=()=>cv.clientWidth,H=()=>cv.clientHeight;
- const draw=()=>{const w=W(),hh=H(),r=phone()?3:Math.max(1.5,Math.min(devicePixelRatio||1,2)),pw=Math.round(w*r),ph=Math.round(hh*r);if(cv.width!==pw||cv.height!==ph){cv.width=pw;cv.height=ph}gl.viewport(0,0,pw,ph);
+ const draw=()=>{const w=W(),hh=H(),r=Math.max(1.5,q0*(phone()?Math.min(3,Math.max(2,devicePixelRatio||1)):Math.min(devicePixelRatio||1,2))),pw=Math.round(w*r),ph=Math.round(hh*r);if(cv.width!==pw||cv.height!==ph){cv.width=pw;cv.height=ph}gl.viewport(0,0,pw,ph);
   // the picture always fills the height; on wide screens it is centred, on phones the whole slab fits the width, with more sky above for the text
   const m=phone(),k=m?w/1900:Math.max(hh/2400,w/3840),vw=w/k,vh=hh/k,x0=m?732:(3840-vw)/2,y0=(m?2620:2400)-vh;
   const z=HI+(LO-HI)*pos,D=(z-.46)*F/4.9,hor=(m?0:DOWN)-CITY*D;
@@ -36,7 +37,7 @@ export default async function(s,cv,shot){
   gl.enable(gl.DEPTH_TEST);gl.useProgram(P);gl.uniform3f(u.cam,CX,CY,z);gl.uniform4f(u.rot,Math.cos(YAW),Math.sin(YAW),Math.cos(PITCH),Math.sin(PITCH));gl.uniform4f(u.view,x0,2/vw,2/vh,hor-y0);gl.uniform1f(u.lf,m?0:LEFT);gl.uniform1i(u.m0,0);gl.uniform1i(u.m1,1);
   PARTS.forEach((q,i)=>{gl.bindVertexArray(vo[i]);if(q.n==='chair')gl.enable(gl.CULL_FACE);gl.uniform3fv(u.lo,q.lo);gl.uniform3fv(u.sz,q.s);gl.activeTexture(gl.TEXTURE1);gl.bindTexture(gl.TEXTURE_2D,T.c1);gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,T[q.n]);gl.uniform1f(u.mx,q.n==='chair'?Math.max(0,Math.min(1,(.7-z)/.9)):0);gl.drawElements(gl.TRIANGLES,q.ni,gl.UNSIGNED_SHORT,q.i)});gl.disable(gl.CULL_FACE);gl.bindVertexArray(null)};
  const measure=()=>{const b=s.getBoundingClientRect(),v=innerHeight,d=v+b.height,p=(v-b.top)/d,left=document.documentElement.scrollHeight-v-scrollY,end=Math.min(.78,p+left/d)-.01;goal=Math.max(0,Math.min(1,(p-.2)/(end-.2)))};
- const tick=t=>{raf=0;const dt=Math.min(50,t-last||16);last=t;pos+=(goal-pos)*(1-Math.exp(-dt/110));if(Math.abs(goal-pos)<.0004)pos=goal;draw();if(pos!==goal)raf=requestAnimationFrame(tick)};
+ const tick=t=>{raf=0;const dt=Math.min(50,t-last||16);last=t;if(dt>25){if(++sl>5&&q0>.5){q0*=.75;sl=0}}else sl&&(sl-=.5);pos+=(goal-pos)*(1-Math.exp(-dt/110));if(Math.abs(goal-pos)<.0004)pos=goal;draw();if(pos!==goal)raf=requestAnimationFrame(tick)};
  const go=()=>{if(!on||!T||dead||shot!=null)return;measure();if(pos<0)pos=goal;if(!raf){last=performance.now();raf=requestAnimationFrame(tick)}};
  let narrow=false;
  const start=async()=>{narrow=phone();const z=innerWidth<1500?'-2048':'-3072';
